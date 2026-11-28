@@ -109,6 +109,7 @@ Phase 2 (`phase-2-brief.md` steps 2.1–2.7): the foundation commit plus the hom
 - Design check HOME-V02 (D-40): `templates/index.json` and `docs/redesign/index.live.json` add a `rings` block (collection `rings`, label "Rings") to `pb_categories` and append it to `block_order`. The tile renders only once the collection has a published product, so it stays hidden until The Brockton is live. The `index.live.json` header comment no longer says rings wait for D-12.
 - Design check GLOB-06 (D-61): `sections/header-group.json`, announcement bar `show_line_separator` changed from true to false (one key, merged against the pulled remote copy, whose only other difference was Shopify's generated comment). Archive-Home draws no rule under the bar.
 - Design check GLOB-12, COL-09: `locales/en.default.json` gains `pb.footer.policy_short.privacy`, `terms`, `refund` and `shipping` ("Privacy", "Terms", "Refunds", "Shipping") for the phone legal line, and `pb.collection.price_from_only` ("From {{ min }}") and `pb.collection.price_up_to` ("Up to {{ max }}") next to `price_range`. New keys only.
+- E-19 (2026-11-28): `templates/page.our-story.json` loses the preview-only `story_outline` text block (and its `block_order` entry). The approved story (B-05) is now in the page body in Shopify admin, so the block repeated it in the theme editor. Pushed to the preview theme only. Record: `docs/redesign/changes/E-19.md`.
 - `config/settings_data.json`: unchanged.
 
 ### Fixed
