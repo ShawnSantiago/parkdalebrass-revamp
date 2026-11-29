@@ -39,6 +39,10 @@
         "image_mobile": {
           "label": "Mobile image"
         },
+        "image_label": {
+          "label": "Image label",
+          "info": "A small label shown on the image, for example \"Concept render\" on a 3D render. Leave empty for real photography."
+        },
         "placeholder_note": {
           "label": "Placeholder caption",
           "info": "Describes the photo still needed. Shown only while no image is chosen."

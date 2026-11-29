@@ -80,6 +80,17 @@
   pointer-events: none;
 }
 
+/* The image label (pb-theme.css) on a 2-up phone card, 132px wide at 320: tighter tracking so it clears the edge. */
+.pb-concept__media .pb-image-label {
+  letter-spacing: 0.14em;
+}
+
+@media screen and (min-width: 750px) {
+  .pb-concept__media .pb-image-label {
+    letter-spacing: 0.24em;
+  }
+}
+
 /* 20px at 390, 24px at 1440 (02 §1.2: 24–26 [20]; the canvas uses 24) */
 .pb-featured :is(.pb-concept__name, .pb-pcard__name) {
   margin: 0;

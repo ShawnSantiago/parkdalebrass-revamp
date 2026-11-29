@@ -6,6 +6,8 @@ This policy explains how Parkdale Brass collects, uses, shares and protects pers
 
 Personal information is information about an identifiable person, such as your name, email address or delivery address.
 
+Our jewelry isn't on sale yet. The parts of this policy about orders apply from the day it goes on sale.
+
 ## At a glance
 
 - We collect what we need to take and deliver your order, run your account and answer your messages. If you subscribe, we also use your email address to send you our newsletter.
@@ -18,12 +20,12 @@ Personal information is information about an identifiable person, such as your n
 
 ## Who we are and how to reach us
 
-[legal name], operating as Parkdale Brass, runs the online jewelry store at parkdalebrass.com. We're based in Toronto, Ontario, and we ship to addresses in Canada, except Quebec. We're responsible for the personal information we collect, including information that our service providers handle for us.
+Parkdale Brass Inc., operating as Parkdale Brass, runs the online jewelry store at parkdalebrass.com. We're based in Hamilton, Ontario, and we ship to addresses in Canada, except Quebec. We're responsible for the personal information we collect, including information that our service providers handle for us.
 
 Our privacy contact is accountable for how we handle personal information. You can reach them:
 
 - by email at shawns@parkdalebrass.com; or
-- by mail at [legal name], Attention: Privacy contact, [mailing address], Toronto, ON [postal code].
+- by mail at Parkdale Brass Inc., Attention: Privacy contact, 76 Cheever St, Hamilton, Ontario L8L 5R7.
 
 ## What we collect
 
@@ -32,7 +34,7 @@ Our privacy contact is accountable for how we handle personal information. You c
 - Your name, email address, and shipping and billing addresses, and your phone number if you give one.
 - What you order (the piece, the finish and, for The Brockton, the ring size), the prices, tax and shipping charged, and your order number.
 - Delivery details from Canada Post, such as tracking updates and when your parcel was delivered.
-- Payment details. You enter them in Shopify's checkout, and [payment processor] processes them. We're told whether the payment went through, and we see the details the processor gives us about it, such as the payment method.
+- Payment details. You enter them in Shopify's checkout, and Shopify Payments processes them. We're told whether the payment went through, and we see the details the processor gives us about it, such as the payment method.
 - Information used to screen orders for fraud, such as your IP address and the device and browser you used.
 
 If you return or exchange a piece, we keep a record of your request, what you sent back, and any exchange or refund. If you report a damaged, faulty or wrong piece, this includes the photos you send.
@@ -47,7 +49,7 @@ We collect your email address and keep a record of your consent, such as when yo
 
 Subscribing is always your choice, and it's separate from buying. Our sign-up form shows this wording under the email field:
 
-> By subscribing, you agree to get emails from Parkdale Brass about new collections and releases. You can unsubscribe at any time. Parkdale Brass, [mailing address], Toronto, ON [postal code] · Contact: shawns@parkdalebrass.com · [Privacy policy](https://parkdalebrass.com/policies/privacy-policy)
+> By subscribing, you agree to get emails from Parkdale Brass about new collections and releases. You can unsubscribe at any time. Parkdale Brass Inc., 76 Cheever St, Hamilton, ON L8L 5R7 · Contact: shawns@parkdalebrass.com · [Privacy policy](https://parkdalebrass.com/policies/privacy-policy)
 
 No sign-up box is ever ticked for you in advance, on our site or at checkout.
 
@@ -63,7 +65,7 @@ When you visit, Shopify automatically collects information about your device and
 
 ### Information we get from others
 
-- From [payment processor]: whether your payment was approved, and any refund or chargeback.
+- From Shopify Payments: whether your payment was approved, and any refund or chargeback.
 - From Canada Post: tracking updates, and whether and when your parcel was delivered.
 
 ### Records from before [launch date]
@@ -119,7 +121,7 @@ We share personal information with service providers that help us run the store,
 | Service provider | What it does for us | What it receives |
 | --- | --- | --- |
 | Shopify | Runs our website, checkout, customer accounts, site search, order emails, our newsletter (through Shopify Email), store reports and fraud screening | All the information described above |
-| [payment processor] | Processes payments and refunds | Payment details, the order amount, your billing address and email address |
+| Shopify Payments | Processes payments and refunds | Payment details, the order amount, your billing address and email address |
 | Canada Post | Delivers orders, and return parcels sent with our prepaid labels | Your name and address, and the phone number or email address needed for delivery and tracking notices |
 | The company that hosts our email inbox | Holds the emails you send us, including messages from our contact form, and our replies | Your messages and anything you attach |
 | [Any other app still connected at launch: name it, or delete this row] | [What it does for us] | [What it receives] |
@@ -211,9 +213,9 @@ We may update this policy when our practices or the law change. We post the new 
 
 ## Contact us
 
-[legal name], operating as Parkdale Brass
+Parkdale Brass Inc., operating as Parkdale Brass
 Attention: Privacy contact
-[mailing address], Toronto, ON [postal code]
+76 Cheever St, Hamilton, Ontario L8L 5R7
 Email: shawns@parkdalebrass.com
 Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pages/contact-us)
 
@@ -229,7 +231,8 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 - Keep the text manual. Don't turn on Shopify's automated privacy policy over it, because that replaces custom text (requirements SHOP-02).
 - Shopify prints the policy title itself, so drop the H1. Keep the "Effective" line with the date filled in. Convert to rich text or HTML. The two tables can become short lists if the policy editor doesn't keep tables.
 - Fill every `[bracket]`. The policy can't go live with one in it. The ones left are listed under "Placeholders left".
-- The policy is only true once the store matches it (requirements §5). The store follow-ups it depends on: the cookie banner on for Canada and tested; the GTM pixel, Ordersify, UpPromote, Concierge and Triple Whale removed, Sezzle off and Judge.me's pixel off (D-56, D-27); Klaviyo disconnected before launch (owner, in chat, 2026-11-28), so it isn't listed; Printful, ShipStation, Flow and the staff AI apps either disconnected or added to the placeholder row; the footer "Do not sell or share my personal information" link and its page `/pages/ccpa-opt-out` removed or rewritten, because that page says the store shares data with advertising partners; the checkout email box never pre-ticked for Canada; abandoned-checkout emails to subscribers only; pre-launch subscribers kept out of every Shopify Email audience (D-04); markets and shipping narrowed to Canada without Quebec (D-57).
+- **Coming-soon launch (D-70, 2026-11-29).** The first launch publishes the theme with nothing for sale. One sentence was added under the introduction for that period: "Our jewelry isn't on sale yet. The parts of this policy about orders apply from the day it goes on sale." Take it out, and re-read the whole text, when the jewelry goes on sale. `[launch date]` is the day the new theme is published (the coming-soon launch): the old products come off sale that day, so "before [launch date]" still means the old orders. The owner hasn't confirmed that reading. The sign-up form is public from that day, so the subscription sections are true from the first day.
+- The policy is only true once the store matches it (requirements §5). The store follow-ups it depends on: the cookie banner on for Canada and tested; the GTM pixel, Ordersify, UpPromote, Concierge and Triple Whale removed, Sezzle off (D-56, D-27) and Judge.me uninstalled after its reviews are exported (D-70); Klaviyo disconnected before launch (owner, in chat, 2026-11-28), so it isn't listed; Printful, ShipStation, Flow and the staff AI apps either disconnected or added to the placeholder row; the footer "Do not sell or share my personal information" link and its page `/pages/ccpa-opt-out` removed or rewritten, because that page says the store shares data with advertising partners; the checkout email box never pre-ticked for Canada; abandoned-checkout emails to subscribers only; pre-launch subscribers kept out of every Shopify Email audience (D-04); markets and shipping narrowed to Canada without Quebec (D-57).
 - The consent line quoted under "When you subscribe to our emails" must match the live form word for word. It's the line in [`newsletter-consent.md`](newsletter-consent.md), with the contact email filled and the privacy-policy link (D-55).
 - Keep the four policies in step. *Cross-policy pass (2026-11-28):* the four policies were read together and brought into line; see [`README.md`](README.md) "Cross-policy fixes".
 - Store links are full `https://parkdalebrass.com/...` URLs, so the repo's docs check doesn't read them as repo paths.
@@ -238,7 +241,7 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 
 | Statement | Source |
 | --- | --- |
-| `[legal name]`, operating as Parkdale Brass; a corporation; based in Toronto, Ontario; parkdalebrass.com; founder not named | B-05, D-53, D-57 |
+| Parkdale Brass Inc., operating as Parkdale Brass; a corporation; based in Hamilton, Ontario (the premises address); parkdalebrass.com; founder not named | B-05, D-53, D-57, D-70 |
 | Ships to addresses in Canada, except Quebec | D-44, D-57 |
 | Contact and privacy email shawns@parkdalebrass.com | Owner, 2026-11-27 (`owner-inputs.md` D-03); the task brief for this pass |
 | Order contents include the finish and, for The Brockton, the ring size | D-44 |
@@ -247,7 +250,7 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 | Klaviyo is disconnected before launch, so it isn't named as a provider or a script | Owner, in chat, 2026-11-28 (README "Answered by the owner" 5) |
 | Consent wording under the email field, no box ticked in advance | D-03, D-53 (contact email filled); privacy-policy link added under D-55 |
 | Cookie banner on for Canadian visitors | D-57 |
-| Launch service providers: Shopify, the payment processor (placeholder), Canada Post, the email host. Removed or off: GTM pixel, Ordersify, UpPromote, Concierge, Clarity, Sezzle, Judge.me, Triple Whale. Shop sign-in off; Online Store the only sales channel | D-56, D-27, D-57 |
+| Launch service providers: Shopify, Shopify Payments (owner, 2026-11-29), Canada Post, the email host. Removed or off: GTM pixel, Ordersify, UpPromote, Concierge, Clarity, Sezzle, Judge.me (uninstalled, D-70), Triple Whale. Shop sign-in off; Online Store the only sales channel | D-56, D-27, D-57, D-70 |
 | Legacy records used only for past orders and obligations; legacy subscribers not emailed about jewelry | D-04, D-06, D-53 |
 | The contact form collects name, email, phone and message (only email is required) | Repo: `sections/contact-form.liquid`, `templates/page.contact.json` |
 | Shopify collects activity on merchant stores for its own purposes (Shop, Shop Pay, security, ads for Shopify and merchants), with an opt-out at its privacy portal | Shopify Consumer Privacy Policy, last updated 2026-03-02, ss. 2, 3, 6 (read 2026-11-27) |
@@ -263,11 +266,10 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 | Placeholder | Needed from | Why |
 | --- | --- | --- |
 | `[launch date]` | Owner | Effective date, and the lines on records and subscribers from before launch (D-04, D-06) |
-| `[legal name]` | Owner | The corporation's legal name (D-57); PIPEDA principle 4.8.2(a), Business Names Act s. 2(6) |
-| `[mailing address]`, `[postal code]` | Owner | The CASL mailing address (a P.O. box is fine), in the consent line, the privacy contact and the contact block. Same names as [`newsletter-consent.md`](newsletter-consent.md) |
-| `[payment processor]` (three places) | Owner | Not in the store export; the plan is paused (F-05) |
 | `[Any other app still connected at launch …]` (provider row) and `[Any other app still on the site at launch …]` (cookies note) | Owner and store state | For example Printful's script, ShipStation, Flow workflows or the staff AI apps. Klaviyo isn't a candidate: it's disconnected before launch (owner, 2026-11-28). Delete both once none is left |
 | `[how long records from before launch are kept]` (retention row) | Owner | The six-year tax period has passed for the oldest records, and deleting legacy records needs the owner's approval and an export first (`AGENTS.md`) |
+
+Filled on 2026-11-29 (owner, D-70): the legal name is **Parkdale Brass Inc.**; the mailing address is the business street address, **76 Cheever St, Hamilton, Ontario L8L 5R7** (no P.O. box), written "76 Cheever St, Hamilton, ON L8L 5R7" in the quoted consent line; the payment processor is **Shopify Payments** (three places).
 
 ### Not carried over from the 2019 text
 
@@ -283,7 +285,7 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 Each point from this file's earlier "For the lawyer" list, with the matching items in [`README.md`](README.md) "Questions for the lawyer". "Verified" means the agent read the cited text on the official site on 2026-11-27: Justice Laws (PIPEDA, CASL, Competition Act and CCPSA current to 2026-11-12), e-Laws, the OPC site and Shopify's legal pages. Not legal advice. These hosts couldn't be reached, so anything resting on them is marked not verified: `help.shopify.com` (not allowed), `www.canada.ca` (CRA and Health Canada; the connection failed), `crtc.gc.ca` and `www.legisquebec.gouv.qc.ca` (HTTP 403) and `www.parl.ca` (not allowed).
 
 1. **Which privacy laws apply** (README 53, 40). *Applied:* PIPEDA Part 1 governs, because the store collects personal information in the course of commercial activities. Quebec is excluded at launch (D-57), so the text says "we ship to addresses in Canada, except Quebec" and adds nothing from Quebec's private-sector act. The BC and Alberta acts aren't relied on. *Source:* [PIPEDA](https://laws-lois.justice.gc.ca/eng/acts/P-8.6/FullText.html) s. 4(1)(a). **Verified.** Quebec's P-40.1, P-39.1 and C-11 (the reasons D-55 and D-57 give for leaving Quebec out): **not verified**, LégisQuébec returned 403.
-2. **Privacy contact by title only** (README 6, 4). *Applied:* the title "Privacy contact", with the mailing address and the owner's email. The person's identity is given on request. The seller is a corporation (D-57), so the legal name appears as "[legal name], operating as Parkdale Brass", as in the Returns policy, with no B-05 conflict. *Source:* PIPEDA Sch. 1 clauses 4.1, 4.1.1, 4.1.2, 4.8.2(a); [Business Names Act](https://www.ontario.ca/laws/statute/90b17) s. 2(1), s. 2(6). **Verified.**
+2. **Privacy contact by title only** (README 6, 4). *Applied:* the title "Privacy contact", with the mailing address and the owner's email. The person's identity is given on request. The seller is a corporation (D-57), so the legal name appears as "Parkdale Brass Inc., operating as Parkdale Brass" (filled 2026-11-29, D-70), as in the Returns policy, with no B-05 conflict. *Source:* PIPEDA Sch. 1 clauses 4.1, 4.1.1, 4.1.2, 4.8.2(a); [Business Names Act](https://www.ontario.ca/laws/statute/90b17) s. 2(1), s. 2(6). **Verified.**
 3. **The four key elements, risk of harm, and notice at collection** (README 54). *Applied:* "At a glance" now covers what is collected, who receives it (Shopify, Canada Post, and Shopify's own use, newly found in Shopify's consumer policy), why, the cookie consent, and the foreign-access risk. A "Shopify's own use" section names Shopify's purposes, links its policy and gives its opt-out. Links to this policy at the sign-up and contact forms are store follow-ups. The sign-up link adds words to the D-03 line, so it needs the owner's OK. *Source:* PIPEDA s. 6.1; [OPC Guidelines for obtaining meaningful consent](https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/appropriate-handling-of-personal-information/collecting-personal-information-and-consent/consent/gl_omc_201805/), Guiding principle 1 (page modified 2025-08-11); [Shopify Consumer Privacy Policy](https://www.shopify.com/legal/privacy/consumers) ss. 2, 3, 6. **Verified.**
 4. **Storage outside Canada** (README 55). *Applied:* general wording that names the United States, with no per-provider countries, plus Shopify's own statement that it may send data outside Canada. The Klaviyo detail is gone (D-57). *Source:* [OPC, 2019-09-23](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2019/an_190923/) (advise customers that information may be processed in another jurisdiction and accessed by its courts, law enforcement and national security authorities); [Shopify Privacy Policy](https://www.shopify.com/legal/privacy), "Where we send your information"; PIPEDA Sch. 1 clause 4.1.3. **Verified.**
 5. **Cookies and pixels: opt-out or opt-in** (README 56). *Applied:* the banner is on for Canada (D-57), so the text promises store-report and marketing cookies only after acceptance. Necessary cookies are always on. The text gives the three groups from Shopify's storefront cookie list, links the list rather than naming each cookie, and states the one-year maximum for Shopify's own cookies. To change a choice, the visitor deletes the site's cookies; the choice is stored in `_shopify_cmp`. *Source:* [Shopify cookie policy](https://www.shopify.com/legal/cookies), "Merchant storefronts"; [OPC policy position on online behavioural advertising](https://www.priv.gc.ca/en/privacy-topics/technology/online-privacy-tracking-cookies/tracking-and-ads/bg_ba_1206/) (opt-out acceptable only under conditions). **Verified.** That Shopify's banner holds those cookies back until acceptance and asks again once cookies are cleared: **not verified** (help.shopify.com unreachable). It's a store follow-up to test in the preview.
@@ -302,10 +304,10 @@ Each point from this file's earlier "For the lawyer" list, with the matching ite
 10. **Complaints** (README 61). *Applied:* contact the business first, then the OPC. Added "If we got something wrong, we'll put it right" (clause 4.10.4). *Source:* PIPEDA s. 11(1); Sch. 1 clauses 4.10, 4.10.4; [OPC: Report a concern](https://www.priv.gc.ca/en/report-a-concern/) (page loads, modified 2026-10-26). **Verified.**
 11. **Breaches** (README 62). *Applied:* report to the OPC and tell the person where there's a real risk of significant harm, "as soon as we can", and keep a record of every breach (24 months, internal). *Source:* PIPEDA s. 10.1(1), (3), (6), s. 10.3(1); [Breach of Security Safeguards Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2018-64/FullText.html) s. 6(1). **Verified.**
 12. **Disclosure without consent, advisers and a sale of the business** (README 63). *Applied:* kept the three bullets. The sale bullet now gives both stages: a possible buyer sees only what it needs and returns or destroys it if the sale fails; after a sale the information is used only for its original purposes, with notice within a reasonable time. A lawyer is an s. 7(3)(a) disclosure. An accountant isn't an s. 7(3) case, and is treated as a service provider bound to confidentiality (the agent's reading). *Source:* PIPEDA s. 7(3)(a), (c), (d.2), (i); s. 7.2(1), (2). **Verified.**
-13. **Service providers and accountability** (README 64). *Applied:* the table lists only the launch providers: Shopify, `[payment processor]`, Canada Post and the email host (named by type, which avoids a placeholder). Klaviyo is out (D-57). The tools removed or off under D-56 and D-27 are gone. One placeholder row covers any app still connected. The sentence now reads "we use providers whose terms limit how they may use it". *Source:* PIPEDA Sch. 1 clause 4.1.3; [Shopify DPA](https://www.shopify.com/legal/dpa) (Shopify acts as data processor for the merchant's customer data). **Verified** for Shopify. The terms of the payment processor, Canada Post and the email host: **not verified**.
+13. **Service providers and accountability** (README 64). *Applied:* the table lists only the launch providers: Shopify, Shopify Payments (owner, 2026-11-29, D-70), Canada Post and the email host (named by type, which avoids a placeholder). Klaviyo is out (D-57). The tools removed or off under D-56 and D-27 are gone. One placeholder row covers any app still connected. The sentence now reads "we use providers whose terms limit how they may use it". *Source:* PIPEDA Sch. 1 clause 4.1.3; [Shopify DPA](https://www.shopify.com/legal/dpa) (Shopify acts as data processor for the merchant's customer data). **Verified** for Shopify. The terms of Shopify Payments, Canada Post and the email host: **not verified**.
 14. **Shopify's own role and the platform statements** (README 65). *Applied:* Shop sign-in is off (D-56), so the Shop sign-in paragraph is gone. Shopify's own use, including Shop Pay, is covered by its Consumer Privacy Policy (last updated 2026-03-02); `/legal/privacy/app-users` redirects there. HTTPS was checked on parkdalebrass.com, and PCI DSS on Shopify's page. "We don't receive your full card number" is removed, because it couldn't be confirmed on an official page and the processor isn't known. It's replaced by "we see the details the processor gives us about it, such as the payment method". One-time-code sign-in is kept as platform behaviour (E-13). *Source:* [Shopify Consumer Privacy Policy](https://www.shopify.com/legal/privacy/consumers); [Shopify PCI page](https://www.shopify.com/security/pci-compliant). **Verified.** One-time-code sign-in: **not verified** (help.shopify.com unreachable).
 15. **CASL** (README 47–49). *Applied:*
-    - (a) The D-03 line has the purpose, the name, a contact method (now the owner's email) and the withdrawal statement. It meets s. 10(1) and SOR/2012-36 s. 4 once `[mailing address]` is filled.
+    - (a) The D-03 line has the purpose, the name, a contact method (now the owner's email) and the withdrawal statement. It meets s. 10(1) and SOR/2012-36 s. 4 now that the mailing address is filled: the business street address in Hamilton (owner, 2026-11-29, D-70).
     - (b) "within 10 business days at the latest" (s. 11(3)). The 60-day validity of the link (s. 11(2)) belongs in the email template.
     - (c) Order emails are exempt only from the consent rule (s. 6(6) disapplies s. 6(1)(a)). Their footer gets the identification details as a store follow-up, and the text is unchanged.
     - (d) Checkout reminders go to subscribers only. Whether an abandoned checkout is an "inquiry" under s. 10(10)(e) is unclear, so the protective reading applies.

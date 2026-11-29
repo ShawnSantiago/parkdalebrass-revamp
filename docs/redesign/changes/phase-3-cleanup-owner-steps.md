@@ -2,7 +2,7 @@
 
 **For:** the owner. **Record:** [`E-18.md`](E-18.md) (tracker row E-18).
 
-The agent's connector can't do any of these: Shopify's API can't uninstall another app, can't see custom pixels, and the connector has no privacy-settings permission. They're ordered safest first. Steps 1 to 6 delete nothing. Steps 7 to 9 remove things, so do the export first.
+The agent's connector can't do any of these: Shopify's API can't uninstall another app, can't see custom pixels, and the connector has no privacy-settings permission. They're ordered safest first. Steps 1 to 6 delete nothing. Steps 7 to 10 remove things, so do the export first.
 
 All of this affects the **current live store**. Nothing here touches billing, staff accounts, products, customers or orders.
 
@@ -34,13 +34,6 @@ The menu wording below is from memory except step 6, which follows shopify.dev. 
    - Nothing is lost. To undo, remove Canada from the regions.
    - The real test: from Canada, open parkdalebrass.com in a private (incognito) window and check that the banner appears. The setting being saved isn't proof; seeing the banner is.
 
-## A question for you (optional, nothing to do unless you choose)
-
-- **Judge.me: keep it installed or uninstall it?** Its app pixel runs store-wide, on every theme. D-56 keeps reviews off in the new theme, but that doesn't stop the pixel. Your choice:
-  - **Leave it installed:** nothing changes; the pixel keeps loading.
-  - **Uninstall it:** the pixel stops. The reviews data stays with Judge.me only if you export it from Judge.me first.
-  - Tell the agent which you prefer. This is a question, not an instruction; it isn't one of the numbered steps.
-
 ## Removals (export first)
 
 7. **GTM custom pixel (D-56).** **Settings → Customer events → Custom pixels → GTM**.
@@ -59,6 +52,14 @@ The menu wording below is from memory except step 6, which follows shopify.dev. 
    - What's lost: the sync. Any Klaviyo sign-up form or automated email (welcome, abandoned cart) stops. Check in Klaviyo that no flow you rely on is live before you uninstall.
    - Subscribers who exist only in Klaviyo aren't in Shopify Email. Tell the agent if you want a plan for bringing them over; it needs your approval and their recorded consent.
    - Klaviyo bills outside Shopify. Uninstalling doesn't close the Klaviyo account; that's yours to cancel.
+10. **Judge.me (D-70).** You chose to uninstall it for now (2026-11-29). This was the optional question in the earlier version of this list.
+   1. **Export the reviews first.** Open Judge.me from **Settings → Apps and sales channels → Judge.me**, find its reviews export and download every review as a CSV. Open the file and check it has rows before you go on. Save it privately; **don't send it to the agent or put it in the repo** (it holds reviewer names and emails). The agent can't see Judge.me's screens, so it can't give the exact menu name.
+   2. In Shopify: **Settings → Apps and sales channels → Judge.me → Uninstall**.
+   - What it does: Judge.me's app pixel and scripts stop loading on every page and every theme. D-56 only kept its stars and widgets off in the new theme; this removes it from the store.
+   - What's lost: the app's data and settings inside Shopify. The export is your only copy of the reviews. Review photos and videos may not be in the CSV; save any you want separately.
+   - The export is a record only. The old reviews are about the old products and are never shown on jewelry pages (`AGENTS.md`).
+   - If Judge.me is on a paid plan, check that the charge stops. The agent doesn't touch billing.
+   - To bring reviews back later, reinstall Judge.me once there are genuine jewelry reviews to collect (D-56).
 
 ## When you're done
 
@@ -73,5 +74,6 @@ Tell the agent which numbers you did. It then checks, without changing anything:
 | 5 | The product, cart and checkout pages show no Sezzle option |
 | 6 | The real test is yours: from Canada, open the site in a private window and confirm the banner appears (the agent's browser is in the US and can't see it). The agent also checks that the consent policy query shows `consentRequired: true` for the 13 provinces and territories |
 | 7 | Pixel 83525954 is gone from the page's pixel list, and no page requests `googletagmanager.com` |
+| 10 | The app lookup returns no Judge.me installation, its app pixel is gone from the page's pixel list, and the live pages no longer request anything from `judge.me`. The agent also asks you to confirm the export file has rows |
 
 **Not part of this list (launch day):** removing Quebec from shipping, the money format, publishing the theme, redirects, unpublishing products. Microsoft Clarity lives in the old theme's code and goes away when the new theme is published.

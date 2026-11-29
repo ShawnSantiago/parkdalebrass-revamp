@@ -7,7 +7,8 @@
           "type": "image",
           "settings": {
             "placeholder_note": "Placeholder · Approved Parkdale imagery or founder portrait",
-            "image": "shopify://shop_images/pb-standin-story.jpg"
+            "image": "shopify://shop_images/pb-standin-story.jpg",
+            "image_label": "Concept render"
           }
         },
         "shop": {

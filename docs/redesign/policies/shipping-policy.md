@@ -4,6 +4,8 @@ Effective [launch date].
 
 This policy explains where Parkdale Brass ships, how long delivery takes, what it costs, and what we do if an order is late, lost or damaged. It applies to orders placed at parkdalebrass.com. Returns, exchanges and refunds are covered in full in our [Returns and exchanges policy](https://parkdalebrass.com/policies/refund-policy).
 
+Our jewelry isn't on sale yet. This policy applies to orders from the day it goes on sale.
+
 ## Where we ship
 
 We ship to addresses in Canada, in every province and territory except Quebec. We don't ship to Quebec or outside Canada at the moment, and checkout accepts only addresses we ship to.
@@ -116,8 +118,8 @@ We may update this policy. The version in effect when you place your order appli
 
 Questions about shipping? Contact us:
 
-[legal name], operating as Parkdale Brass
-[premises street address]
+Parkdale Brass Inc., operating as Parkdale Brass
+76 Cheever St, Hamilton, Ontario L8L 5R7
 Phone: [business phone]
 Email: shawns@parkdalebrass.com
 Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pages/contact-us)
@@ -128,6 +130,8 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 
 **How to use this file:** paste only the policy above the line into Shopify Admin → Settings → Policies → Shipping policy, after converting the Markdown to HTML. Shopify prints the policy title itself, so drop the H1. Keep the "Effective" line, with the launch date filled in. Every `[bracketed]` item must be filled first: the policy can't go live with one in it. Under D-55 there's no lawyer sign-off; every legal point is resolved below, with its official source. Saving the policy in Admin is a store change: back up first and log it in `owner-inputs.md` E (`phase-3-brief.md` §2). The 2019 text is backed up at [`backup/2026-11-27/config/policies/SHIPPING_POLICY.html`](../backup/2026-11-27/config/policies/SHIPPING_POLICY.html). This isn't legal advice.
 
+**Coming-soon launch (D-70, 2026-11-29).** The first launch publishes the theme with nothing for sale. One sentence was added under the introduction for that period: "Our jewelry isn't on sale yet. This policy applies to orders from the day it goes on sale." Take it out, and re-read the whole text, when the jewelry goes on sale. `[launch date]` is the day the new theme is published (the coming-soon launch): the old products come off sale that day, so "before [launch date]" still means the old orders. The owner hasn't confirmed that reading.
+
 ## Where each stated fact comes from
 
 Only these appear in the policy without brackets.
@@ -135,7 +139,7 @@ Only these appear in the policy without brackets.
 | Statement | Source |
 | --- | --- |
 | Parkdale Brass, parkdalebrass.com; founder not named; no mention of the past product line | B-05, D-44, D-53 |
-| The seller is a corporation trading as Parkdale Brass ("[legal name], operating as Parkdale Brass") | D-57; Business Names Act s. 2(6) (legal point 13) |
+| The seller is a corporation trading as Parkdale Brass ("Parkdale Brass Inc., operating as Parkdale Brass") | D-57, D-70; Business Names Act s. 2(6) (legal point 13) |
 | Canada except Quebec; no international shipping | D-44, D-57 |
 | Street addresses only; no P.O. boxes; no signature | D-57 |
 | Ships in 1 to 2 business days; arrives in 2 to 7 business days after it ships; "3 to 9 business days from the day you order" is the sum | D-01, D-53; reading explained in legal point 1 |
@@ -163,16 +167,16 @@ Only these appear in the policy without brackets.
 | `[launch date]` (twice) | The launch date: the effective date and the legacy-orders line | Owner |
 | `[Canada Post service]` | The Canada Post service used for jewelry orders, for example Expedited Parcel | Owner |
 | `[method of transport]` | How parcels travel on that service: road, air, or both. O. Reg. 17/05 s. 32 item 9 ii requires it (legal point 1) | Owner |
-| `[legal name]` | The corporation's exact legal name | Owner |
-| `[premises street address]` | The full street address, with postal code, of the premises the business operates from (not a P.O. box) | Owner |
 | `[business phone]` | The business phone number | Owner |
+
+Filled on 2026-11-29 (owner, D-70): the legal name is **Parkdale Brass Inc.** and the premises street address is **76 Cheever St, Hamilton, Ontario L8L 5R7**.
 
 ## Questions for the owner
 
 Blocking (the policy can't go live without them):
 
 1. Which **Canada Post service** will you use for jewelry orders, and do parcels go by **road, air, or both**?
-2. The **legal name**, **premises street address**, **business phone** and **launch date**.
+2. The **business phone** and **launch date**. The legal name and the premises street address were answered on 2026-11-29 (D-70).
 
 Checks (no placeholder, but tell the agent if the answer differs):
 
@@ -245,7 +249,7 @@ Each point from this file's former "For the lawyer" list, with the matching item
     - Before the order, the supplier must disclose its name and, "if different, the name under which the supplier carries on business", its telephone number and "the address of the premises from which the supplier conducts business", plus other ways to reach it, such as email (O. Reg. 17/05 s. 32 items 1 and 2).
     - A corporation using a registered name must set out both names "in all contracts, invoices … and orders" (Business Names Act s. 2(1), (6)).
     - The seller is a corporation (D-57), so the legal name is the company's, and B-05 (founder not named) isn't affected.
-    - The block reads "[legal name], operating as Parkdale Brass", "[premises street address]" (a street address: a P.O. box isn't premises), "[business phone]", the owner's email and the contact page. The same details go in the order confirmation (point 11).
+    - The block reads "Parkdale Brass Inc., operating as Parkdale Brass", "76 Cheever St, Hamilton, Ontario L8L 5R7" (a street address: a P.O. box isn't premises; filled 2026-11-29, D-70), "[business phone]", the owner's email and the contact page. The same details go in the order confirmation (point 11).
 
     *Source:* [O. Reg. 17/05 s. 32 items 1, 2](https://www.ontario.ca/laws/regulation/050017) (verified); [Business Names Act s. 2(1), (6)](https://www.ontario.ca/laws/statute/90b17) (verified).
 14. **Consumer Protection Act, 2023 (R2).** *Point:* is it in force? *Applied:* no. Its e-Laws page says "THIS ACT IS NOT YET IN FORCE. It comes into force on a day to be named by proclamation of the Lieutenant Governor.", and the 2002 Act's page says it "is repealed on a day to be named by proclamation of the Lieutenant Governor. (See: 2023, c. 23, Sched. 1, s. 110)". The policy is written to the 2002 Act and O. Reg. 17/05. Re-check both pages on launch day: once the 2023 Act is proclaimed, points 1, 2 and 11 need redoing. *Source:* [CPA 2023](https://www.ontario.ca/laws/statute/23c23) (verified); [CPA 2002](https://www.ontario.ca/laws/statute/02c30) (verified).

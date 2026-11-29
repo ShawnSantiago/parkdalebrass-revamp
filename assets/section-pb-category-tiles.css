@@ -49,6 +49,16 @@
   background: transparent;
 }
 
+/* Phone rows: the mark is 70px, narrower than the label, so the chip hangs from the mark's bottom right corner
+   and runs left into the row's gap. From 750px it takes the shared corner position (pb-theme.css). */
+.pb-tile .pb-image-label {
+  inset-inline: auto 0;
+  bottom: -0.6rem;
+  padding: 0.1rem 0.4rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+}
+
 .pb-tile__placeholder .placeholder-svg {
   fill: var(--pb-gold);
 }
@@ -107,6 +117,14 @@
 
   .pb-tile__img {
     object-fit: cover;
+  }
+
+  .pb-tile .pb-image-label {
+    inset-inline: 1.2rem auto;
+    bottom: 1.2rem;
+    padding: 0.4rem 0.8rem;
+    font-size: 1rem;
+    letter-spacing: 0.24em;
   }
 
   .pb-tile__placeholder {

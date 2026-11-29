@@ -1,6 +1,6 @@
 # Policies: launch package
 
-The four store policies, the newsletter consent line and the two product-page service lines for the Parkdale Brass jewelry launch. **Nothing here is in force yet.** The live store still shows its 2019 policies, backed up and redacted in [`../backup/2026-11-27/config/policies/`](../backup/2026-11-27/config/policies/). This isn't legal advice.
+The four store policies, the newsletter consent line and the two product-page service lines for the Parkdale Brass jewelry launch. The first launch is a **coming-soon launch** (D-70, 2026-11-29): the new theme goes live with nothing for sale, and the jewelry goes on sale later. **Nothing here is in force yet.** The live store still shows its 2019 policies, backed up and redacted in [`../backup/2026-11-27/config/policies/`](../backup/2026-11-27/config/policies/). This isn't legal advice.
 
 ## Status
 
@@ -8,6 +8,7 @@ The four store policies, the newsletter consent line and the two product-page se
 - **Checked against the official sources.** Every citation was read on the official text on 2026-11-27 and re-checked on 2026-11-28: Ontario e-Laws (Consumer Protection Act, 2002 and O. Reg. 17/05, Sale of Goods Act, Business Names Act, Limitations Act, 2002, Employment Standards Act, 2000, Electronic Commerce Act, 2000, Age of Majority and Accountability Act, Courts of Justice Act, and the Consumer Protection Act, 2023, which is **not yet in force**), Justice Laws (PIPEDA, CASL and SOR/2012-36, the Competition Act, the CCPSA, SOR/2018-64, SOR/2018-82, the Income Tax Act and the Excise Tax Act), the OPC, the Competition Bureau, LégisQuébec (only for why Quebec is left out) and Shopify's legal pages. A rule that couldn't be confirmed is worded without a citation. See "Sources that didn't load".
 - **Final once the owner facts are filled.** Each policy is launch-ready text except for the visible `[bracketed placeholders]` in "Still needed from the owner". Once those are filled, the text counts as owner-approved for launch under D-55, which meets the `phase-5-brief.md` §1 gate "Policies ready". No policy goes live with a bracket in it.
 - **Revisit with a lawyer** (D-55) before the first meaningful sales volume, a new market (the US, or Quebec with its French-language rules), engraving or other custom work, or a dispute. The "Legal points resolved" index below is the lawyer's brief.
+- **Coming-soon launch (D-70).** Each policy has one sentence under its introduction saying the jewelry isn't on sale yet and that the policy (or its parts about orders) applies from the day it goes on sale. See "Coming-soon wording" below. Take the sentence out of all four, in Markdown and HTML, when the jewelry goes on sale.
 - **Re-check on launch day:** the Consumer Protection Act, 2023 is still not proclaimed ([e-Laws](https://www.ontario.ca/laws/statute/23c23)), and PIPEDA Part 1 is still the federal private-sector law ([Justice Laws](https://laws-lois.justice.gc.ca/eng/acts/P-8.6/FullText.html)). If either has changed, the affected points need redoing.
 
 ## Files
@@ -22,7 +23,7 @@ The four store policies, the newsletter consent line and the two product-page se
 | [`html/refund-policy.html`](html/refund-policy.html) | The Returns and exchanges policy, as HTML | Same, for the Refund policy |
 | [`html/privacy-policy.html`](html/privacy-policy.html) | The Privacy policy, as HTML (its two tables become lists) | Same, for the Privacy policy |
 | [`html/terms-of-service.html`](html/terms-of-service.html) | The Terms of service, as HTML | Same, for the Terms of service |
-| [`newsletter-consent.md`](newsletter-consent.md) | The approved D-03 consent line with the contact email filled and a privacy-policy link, the exact richtext HTML for the `pb-newsletter` "Consent text" setting, and the CASL elements it covers | Theme setting (`templates/index.json`), when the signup goes public |
+| [`newsletter-consent.md`](newsletter-consent.md) | The final consent line (D-03, D-70: the business street address in Hamilton, the contact email and a privacy-policy link), the exact richtext HTML for the `pb-newsletter` "Consent text" setting, and the CASL elements it covers | Theme setting (`templates/index.json`), when the signup goes public |
 | [`service-lines.md`](service-lines.md) | The two product-page service lines (`02` §6.2 item 10), with sources | Theme settings (`templates/product.json`, block `service`) |
 | [`requirements.md`](requirements.md) | The legal checklist the drafts were built on (ON-, PROV-, QC-, PRIV-, CASL-, COMP-, SHOP- ids) | Reference only |
 
@@ -33,23 +34,49 @@ The HTML files hold only the customer-facing body: no H1 (Shopify prints the tit
 1. **Fill every bracket** from "Still needed from the owner", with the same answer in every file (Markdown and HTML).
 2. **Make the store match** ("Store changes these policies depend on"). A policy is only true once those are done.
 3. **Paste at launch,** step 7 of `phase-5-brief.md` (store change **E-10**). Back up the current text first (`phase-3-brief.md` §2), paste each HTML file into its policy, and log the change in `owner-inputs.md` E. Rollback is pasting the backed-up text back (`phase-5-brief.md` §3, row 5).
-4. **The consent line can go in earlier,** when the launch-list signup goes public (D-03). It's a theme setting, not a policy page.
+4. **The consent line goes in with the coming-soon launch,** when the launch-list signup goes public (D-03, D-70). It's a theme setting, not a policy page, and it has no bracket left. Its link opens the privacy policy, so paste that policy in the same session.
 
 ## The same placeholder everywhere
 
 | Placeholder | Meaning | Where |
 | --- | --- | --- |
-| `[legal name]` | The corporation's exact legal name (it trades as "Parkdale Brass") | All four policies |
-| `[premises street address]` | The street address, with postal code, of the premises the business operates from. Not a P.O. box | Shipping, Returns, Terms |
 | `[business phone]` | The business phone number | Shipping, Returns, Terms |
-| `[mailing address]`, `[postal code]` | The CASL mailing address (a P.O. box is fine), written as "[mailing address], Toronto, ON [postal code]" | Consent line, Privacy |
-| `[launch date]` | The launch date: each policy's "Effective" line and the lines on orders, records and subscribers from before launch | All four policies |
-| `[payment processor]` | Who processes card payments | Privacy (three places) |
+| `[launch date]` | The day the new theme is published (the coming-soon launch, D-70): each policy's "Effective" line and the lines on orders, records and subscribers from before launch. The old products come off sale that day, so "before [launch date]" means the old orders | All four policies |
 | `[Canada Post service]`, `[method of transport]` | The Canada Post service, and whether parcels go by road, air or both | Shipping |
 | `[how long records from before launch are kept]` | Retention for pre-launch records | Privacy |
 | `[Any other app still connected at launch …]`, `[Any other app still on the site at launch …]` | Apps other than Klaviyo (disconnected before launch) that still receive data or run scripts at launch, or delete both | Privacy |
 
+Filled on 2026-11-29 (owner, D-70), with the same words in every Markdown file and its `html/` copy:
+
+| Was | Now reads | Where |
+| --- | --- | --- |
+| `[legal name]` | Parkdale Brass Inc. ("Parkdale Brass Inc., operating as Parkdale Brass" in the contact blocks) | All four policies; the consent line |
+| `[premises street address]` | 76 Cheever St, Hamilton, Ontario L8L 5R7 | Shipping, Returns, Terms |
+| `[mailing address]`, `[postal code]` | The same street address (no P.O. box): "76 Cheever St, Hamilton, Ontario L8L 5R7" in the privacy contact and contact block, and "76 Cheever St, Hamilton, ON L8L 5R7" in the consent line, in the owner's words | Consent line, Privacy |
+| `[payment processor]` | Shopify Payments | Privacy (three places) |
+| "based in Toronto, Ontario" | "based in Hamilton, Ontario" | Terms ("Who we are"), Privacy ("Who we are and how to reach us") |
+
+"Because we're based in Ontario" and the Ontario governing law are unchanged. The brand's Toronto origin ("Est. 2019 · Toronto", the Our Story copy) is about where it began and isn't stated in any policy.
+
 The contact email **shawns@parkdalebrass.com** (owner-supplied, owner-inputs D-03) is filled in everywhere: customer service, returns, cancellations, safety reports and privacy.
+
+## Coming-soon wording (D-70, 2026-11-29)
+
+The policies may go live at the coming-soon launch as they are, because they describe future orders. They were re-read for sentences that would be false while nothing is for sale. Changed, minimally:
+
+1. **Shipping** and **Returns:** one sentence added under the introduction: "Our jewelry isn't on sale yet. This policy applies to orders from the day it goes on sale."
+2. **Terms:** "Our jewelry isn't on sale yet. The parts of these terms about orders apply from the day it goes on sale."
+3. **Privacy:** "Our jewelry isn't on sale yet. The parts of this policy about orders apply from the day it goes on sale."
+
+Left as they are, and flagged:
+
+- **Terms, "Our jewelry":** "Each product page gives the piece's finish, its sizes or measurements, and its price." There are no product pages with prices during the coming-soon period. The added sentence covers it.
+- **Terms, "Payment", and Privacy, payment lines:** they describe a checkout no one can reach yet. True of future orders.
+- **Terms, "The pieces" and "Finishes":** The Brockton and The Bellwoods are named with their sizes, chain and finishes (D-44) before they can be bought. The homepage shows them as labelled concept renders (D-70). If the owner would rather not describe them in the terms yet, that section can wait for the transactional launch.
+- **"Based in Hamilton, Ontario":** this follows from the premises address. If the owner prefers "based in Ontario", change the two sentences.
+- **`[launch date]`:** read as the coming-soon launch day (see the table above). The owner hasn't confirmed that reading.
+
+When the jewelry goes on sale: remove the three sentences from all eight files, update each "Effective" date, and re-read every policy.
 
 ## Cross-policy fixes (2026-11-28)
 
@@ -81,8 +108,8 @@ Every point from the four files' former "For the lawyer" lists and the consent l
 | 2 | Consumer Protection Act, 2023: not in force; written to the 2002 Act. Re-check on launch day | S14, R14, T22, P21 | [CPA 2023](https://www.ontario.ca/laws/statute/23c23); [CPA 2002](https://www.ontario.ca/laws/statute/02c30) header note |
 | 3 | PIPEDA Part 1 still in force; Bill C-36 not written for | P20 | [PIPEDA](https://laws-lois.justice.gc.ca/eng/acts/P-8.6/FullText.html) currency note |
 | | **Who the seller is** | | |
-| 4 | "[legal name], operating as Parkdale Brass" in every contact block and the order confirmation; a corporation (D-57), so B-05 isn't affected | S13, R10, T1, P2 | [O. Reg. 17/05](https://www.ontario.ca/laws/regulation/050017) s. 32 items 1–2; [Business Names Act](https://www.ontario.ca/laws/statute/90b17) s. 2(1), (6) |
-| 5 | A premises street address and phone, not a P.O. box; the P.O. box is for the CASL mailing address only | S13, R10, T2 | O. Reg. 17/05 s. 32 item 2, s. 78 |
+| 4 | "Parkdale Brass Inc., operating as Parkdale Brass" (D-70) in every contact block and the order confirmation; a corporation (D-57), so B-05 isn't affected | S13, R10, T1, P2 | [O. Reg. 17/05](https://www.ontario.ca/laws/regulation/050017) s. 32 items 1–2; [Business Names Act](https://www.ontario.ca/laws/statute/90b17) s. 2(1), (6) |
+| 5 | A premises street address and phone, not a P.O. box. The CASL mailing address is the same street address (D-70) | S13, R10, T2 | O. Reg. 17/05 s. 32 item 2, s. 78 |
 | 6 | Privacy contact by role title, with email and mailing address | P2 | PIPEDA Sch. 1 cl. 4.1, 4.8.2(a) |
 | | **Disclosure and the contract** | | |
 | 7 | Delivery: place, window, carrier, plus `[Canada Post service]` and `[method of transport]` | S1 | O. Reg. 17/05 s. 32 items 8, 9 |
@@ -130,7 +157,7 @@ Every point from the four files' former "For the lawyer" lists and the consent l
 | | **Email and CASL** | | |
 | 43 | Order and shipping emails are transactional: no marketing in them, and their footer still identifies the business | S11, T18, P15 | [CASL](https://laws-lois.justice.gc.ca/eng/acts/E-1.6/FullText.html) ss. 1(2), 6(2), 6(6)(b)–(c) |
 | 44 | Checkout reminders treated as marketing: subscribers only | T18, P15 | CASL ss. 6(6), 10(10) |
-| 45 | Consent line: purpose, name, mailing address, email, withdrawal statement; no pre-ticked box; privacy-policy link added | C, P15 | CASL s. 10(1); [SOR/2012-36](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-36/FullText.html) s. 4; OPC consent guidelines |
+| 45 | Consent line: purpose, name, mailing address (the business street address, D-70), email, withdrawal statement; no pre-ticked box; privacy-policy link added | C, P15 | CASL s. 10(1); [SOR/2012-36](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2012-36/FullText.html) s. 4; OPC consent guidelines |
 | 46 | Unsubscribe at no cost, honoured within 10 business days; link valid 60 days (email template) | P15, C | CASL s. 11(1)–(3) |
 | 47 | Proof of consent: a record kept; dated copies of each wording; confirmation email or double opt-in is a store choice | P24, C | CASL s. 13 |
 | 48 | Pre-launch subscribers not emailed about jewelry; no implied consent used | P16 | CASL s. 10(9)–(10) |
@@ -146,7 +173,7 @@ Every point from the four files' former "For the lawyer" lists and the consent l
 | 57 | Complaints: the business first, then the OPC | P10 | PIPEDA s. 11(1); Sch. 1 cl. 4.10.4 |
 | 58 | Breaches: report and notify where there's a real risk of significant harm; record every breach | P11 | PIPEDA s. 10.1; [SOR/2018-64](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2018-64/FullText.html) s. 6(1) |
 | 59 | Disclosure without consent, advisers, and a sale of the business (both stages) | P12 | PIPEDA ss. 7(3), 7.2 |
-| 60 | Service providers: only those at launch; placeholder rows for any app still connected, including staff AI apps | P13, P19 | PIPEDA Sch. 1 cl. 4.1.3; [Shopify DPA](https://www.shopify.com/legal/dpa) |
+| 60 | Service providers: only those at launch, with Shopify Payments named (D-70); placeholder rows for any app still connected, including staff AI apps | P13, P19 | PIPEDA Sch. 1 cl. 4.1.3; [Shopify DPA](https://www.shopify.com/legal/dpa) |
 | 61 | Shopify's own use (Shop, Shop Pay, ads), its policy and opt-out; no "full card number" claim | P14 | [Shopify Consumer Privacy Policy](https://www.shopify.com/legal/privacy/consumers) |
 | 62 | Closing an account: closed, unneeded details deleted, order records kept six years | P25 | PIPEDA Sch. 1 cl. 4.5.3 |
 | | **The whole package** | | |
@@ -156,17 +183,15 @@ Every point from the four files' former "For the lawyer" lists and the consent l
 
 Only facts and choices no one else can supply. Each fills a visible placeholder.
 
-1. **Legal name** of the corporation, and confirmation that "Parkdale Brass" is registered as its business name.
-2. **Premises street address**, with postal code: where the business operates from (not a P.O. box).
-3. **Business phone** number.
-4. **Mailing address** for the consent line and the privacy policy, with postal code (a P.O. box is fine). Is it in Toronto?
-5. **Launch date.**
-6. **Payment processor** (for example Shopify Payments). The store export doesn't show it.
-7. **Canada Post service** for jewelry orders, and whether parcels go by **road, air or both**.
-8. **Pre-launch records:** how long to keep them (deleting any needs an export first).
-9. **Apps at launch:** any app other than Klaviyo still receiving customer data or running a script (Printful, ShipStation, Flow, staff AI apps)? Name it in the privacy policy's placeholder rows, or disconnect it and delete the rows.
+1. **Business phone** number (Shipping, Returns and Terms contact blocks; the order confirmation).
+2. **Launch date:** the day the new theme is published for the coming-soon launch (D-70). It fills each "Effective" line and the "before [launch date]" lines.
+3. **Canada Post service** for jewelry orders, and whether parcels go by **road, air or both** (Shipping).
+4. **Pre-launch records:** how long to keep them (deleting any needs an export first) (Privacy).
+5. **Any other app at launch:** any app other than Klaviyo and Judge.me (both removed) still receiving customer data or running a script (Printful, ShipStation, Flow, staff AI apps)? Name it in the privacy policy's two placeholder rows, or disconnect it and delete the rows.
 
-Please confirm, or tell the agent if not: Canada Post meets 2 to 7 business days everywhere you ship; no launch order can total $50 or less. Also say if you want to charge postage for sending back a worn or unpackaged return (the text states no charge, so for now the store pays).
+No policy goes live with a bracket in it, so all five are needed before the policies are pasted, including at a coming-soon launch.
+
+Please confirm, or tell the agent if not: "Parkdale Brass" is registered as the business name of Parkdale Brass Inc.; `[launch date]` is the coming-soon launch day; "based in Hamilton, Ontario" is how you want the Terms and the Privacy policy to say it; 76 Cheever St can receive returned parcels (statutory returns go to the address under "Contact us"); Canada Post meets 2 to 7 business days everywhere you ship; no launch order can total $50 or less. Also say if you want to charge postage for sending back a worn or unpackaged return (the text states no charge, so for now the store pays).
 
 ## Answered by the owner
 
@@ -176,7 +201,16 @@ Recorded 2026-11-28, owner, in chat. Each replaces a former placeholder or check
 2. **Original shipping charge** (Returns; summaries in Shipping and Terms): a refund of an unworn piece covers the price and its tax, not the original shipping charge. A cancellation under a right the law gives still refunds everything, including shipping.
 3. **Worn or unpackaged returns** (Returns): not refunded or exchanged; we send the piece back. The text says this doesn't limit the buyer's rights, and the damaged, faulty or wrong route is unaffected.
 4. **Parcels that come back, and lost parcels** (Shipping): a parcel returned to us (wrong address, not collected, refused) is refunded for the jewelry's price and tax, with the shipping charge kept, or sent again once the buyer pays the $15.00 CAD shipping again. A parcel Canada Post declares lost is replaced or refunded, the buyer's choice, with a refund within 15 days (confirmed; the text already said so).
-5. **Klaviyo** (Privacy): disconnected before launch, so the privacy policy doesn't list it. The "any other app" placeholder rows stay for the other candidates; the `[payment processor]` placeholder stays.
+5. **Klaviyo** (Privacy): disconnected before launch, so the privacy policy doesn't list it. The "any other app" placeholder rows stay for the other candidates.
+
+Recorded 2026-11-29, owner, in chat (D-70):
+
+6. **Launch type:** a coming-soon launch first. The new theme is published in its prelaunch configuration, with the launch-list signup and nothing for sale. The jewelry goes on sale later.
+7. **Legal name:** Parkdale Brass Inc.
+8. **Premises street address:** 76 Cheever St, Hamilton, Ontario L8L 5R7. The business phone isn't supplied yet.
+9. **Mailing address:** the same street address, no P.O. box. The consent line reads "Parkdale Brass Inc., 76 Cheever St, Hamilton, ON L8L 5R7".
+10. **Payment processor:** Shopify Payments.
+11. **Judge.me:** uninstalled, after the owner exports its reviews. The privacy policy never listed it, so its customer text doesn't change.
 
 ## Store changes these policies depend on
 
@@ -189,15 +223,15 @@ Each is a **Phase 3 store change**: back up first, apply, verify and log it in `
 | 3 | **P.O. boxes:** refuse them at checkout if possible; otherwise check each order and ask for a street address | Shipping, Terms | Phase 3 store change (process) |
 | 4 | **Cookie banner on** for Canada (D-57); test that it holds back report and marketing cookies until accepted and asks again once cookies are cleared | Privacy | Phase 3 store change |
 | 5 | **Checkout marketing box** ("Email me with news and offers") not ticked in advance for Canada | Privacy, Terms, consent line | Phase 3 store change |
-| 6 | **Order confirmation email** edited to carry the Ontario CPA s. 32 and s. 33 details: "[legal name], operating as Parkdale Brass", premises address, phone and email; buyer's name and order date; items, prices, shipping, tax and total; delivery address; estimated delivery (3 to 9 business days); Canada Post with the service and method of transport; links to all four policies. No marketing content; the footer gives the name, mailing address and contact email | All four | Phase 3 store change |
+| 6 | **Order confirmation email** edited to carry the Ontario CPA s. 32 and s. 33 details: "Parkdale Brass Inc., operating as Parkdale Brass", the premises address (76 Cheever St, Hamilton, Ontario L8L 5R7), phone and email; buyer's name and order date; items, prices, shipping, tax and total; delivery address; estimated delivery (3 to 9 business days); Canada Post with the service and method of transport; links to all four policies. No marketing content; the footer gives the name, mailing address and contact email | All four | Phase 3 store change |
 | 7 | **Shipping confirmation email** on, with the Canada Post tracking number on every fulfilment; no marketing; the same footer | Shipping, Terms, Privacy | Phase 3 store change |
 | 8 | **Policies pasted** from `html/` into Settings → Policies (E-10), privacy as manual text. Then check checkout shows the policy links, including the **refund policy** | All four | Phase 3 store change, applied at launch step 7 (tell the owner first) |
 | 9 | **Abandoned-checkout emails** off, or sent to subscribers only | Privacy, Terms | Phase 3 store change |
 | 10 | **Shopify Email:** pre-launch subscribers kept out of every audience (D-04); the newsletter template carries the name, mailing address, a contact method and an unsubscribe link; choose a welcome email or double opt-in | Privacy, consent line | Phase 3 store change |
-| 11 | **Apps and pixels (D-56, D-27):** remove the GTM pixel, Ordersify, UpPromote, Concierge and Microsoft Clarity; Sezzle off; Judge.me off; Shop sign-in off; Online Store the only channel. Triple Whale is dropped | Privacy, Terms | Phase 3 store change (tell the owner the day of each uninstall: it deletes app data) |
+| 11 | **Apps and pixels (D-56, D-27):** remove the GTM pixel, Ordersify, UpPromote, Concierge and Microsoft Clarity; Sezzle off; Judge.me uninstalled after the owner exports its reviews (D-70); Shop sign-in off; Online Store the only channel. Triple Whale is dropped | Privacy, Terms | Phase 3 store change (tell the owner the day of each uninstall: it deletes app data) |
 | 12 | **Disconnect Klaviyo** before launch (owner, 2026-11-28), after exporting its data; and any other app still receiving customer data (Printful, ShipStation, Flow, staff AI apps): disconnect, or name it in the privacy policy's placeholder rows | Privacy | Phase 3 store change (tell the owner first: uninstalling deletes data) |
 | 13 | **"Do not sell or share" footer link** and `/pages/ccpa-opt-out`: take the link out of `footer-help` or rewrite the page, which says the store shares data with advertising partners | Privacy | Phase 3 store change (tell the owner first if the page is deleted) |
-| 14 | **Payments:** automatic capture stays on ("you pay the full amount when you place your order") | Terms | Phase 3 store change (check) |
+| 14 | **Payments:** Shopify Payments is the processor (D-70); automatic capture stays on ("you pay the full amount when you place your order") | Terms | Phase 3 store change (check) |
 | 15 | **Money format with "CAD"** (E-14) | Shipping, Terms, service lines | Phase 3 store change |
 | 16 | **Customer accounts:** confirm one-time-code sign-in (E-13) and test closing an account that has orders | Privacy, Terms | Phase 3 store check |
 | 17 | **Contact and size guide pages** live with approved copy (D-46) | All four (contact links), Terms | Phase 3 store change |

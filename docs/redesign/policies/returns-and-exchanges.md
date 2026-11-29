@@ -4,6 +4,8 @@ Effective [launch date].
 
 This policy covers orders placed at parkdalebrass.com from [launch date]. We ship to addresses in Canada, except Quebec. For an order placed before [launch date], see "Orders placed before [launch date]" below.
 
+Our jewelry isn't on sale yet. This policy applies to orders from the day it goes on sale.
+
 This policy adds to your rights under consumer protection law. It doesn't replace or limit them.
 
 ## At a glance
@@ -118,8 +120,8 @@ We may update this policy. The version in effect when you place your order appli
 
 ## Contact us
 
-[legal name], operating as Parkdale Brass
-[premises street address]
+Parkdale Brass Inc., operating as Parkdale Brass
+76 Cheever St, Hamilton, Ontario L8L 5R7
 Phone: [business phone]
 Email: shawns@parkdalebrass.com
 Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pages/contact-us)
@@ -135,6 +137,7 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 - It replaces the 2019 Refund policy (`REFUND_POLICY`), backed up and redacted at [`backup/2026-11-27/config/policies/REFUND_POLICY.html`](../backup/2026-11-27/config/policies/REFUND_POLICY.html). Saving it in Admin → Settings → Policies → Refund policy is a store change (E-10): back up first and log it in `owner-inputs.md` E (`phase-3-brief.md` §2).
 - Shopify prints the policy title itself, so drop the H1. Keep the "Effective" line with the date filled in. Convert to rich text or HTML; plain paragraphs, lists and two heading levels are all it needs.
 - Fill every `[bracket]`. The policy can't go live with one in it. The ones left are listed under "Placeholders left".
+- **Coming-soon launch (D-70, 2026-11-29).** The first launch publishes the theme with nothing for sale. One sentence was added under the introduction for that period: "Our jewelry isn't on sale yet. This policy applies to orders from the day it goes on sale." Take it out, and re-read the whole text, when the jewelry goes on sale. `[launch date]` is the day the new theme is published (the coming-soon launch): the old products come off sale that day, so "before [launch date]" still means the old orders. The owner hasn't confirmed that reading.
 - The key terms must also show before purchase and in the order confirmation, which is the buyer's copy of the agreement (legal points 9 and 10). Today the product page's "Shipping & returns" tab (`templates/product.json`, block `tab_shipping`) and the return service line are empty, and the order confirmation template hasn't been edited.
 - Shopify's self-serve returns (new customer accounts) can take return requests but not exchanges ([Shopify Help: self-serve returns](https://help.shopify.com/en/manual/fulfillment/managing-orders/returns/self-serve-returns/setup)). Step 1 keeps email and the contact page as the routes.
 - **Keep the four policies in step.** *Cross-policy pass (2026-11-28):* the four policies were read together and brought into line; see [`README.md`](README.md) "Cross-policy fixes". Any later change to a shared term (the 30 days, the refund line, late delivery, the statutory return, card reversal, the legacy-orders line, Quebec, the contact block) must be made in every policy that carries it.
@@ -144,7 +147,7 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 
 | Statement | Source |
 | --- | --- |
-| Parkdale Brass, parkdalebrass.com, based in Toronto, Ontario; the seller is a corporation; founder not named | B-05, D-53, D-57 |
+| Parkdale Brass, parkdalebrass.com, based in Ontario (the premises are in Hamilton, D-70); the seller is a corporation, Parkdale Brass Inc.; founder not named | B-05, D-53, D-57, D-70 |
 | Ships to Canada except Quebec; no international shipping | D-44, D-57 |
 | Contact email shawns@parkdalebrass.com, for orders, returns and safety reports | Owner, 2026-11-27 (`owner-inputs.md` D-03) |
 | The Brockton: whole US/CA sizes 5 to 13, no half sizes, no resizing | D-44 |
@@ -169,9 +172,9 @@ Nothing is listed as final sale. No decision makes any launch piece non-returnab
 | Placeholder | Needed from | Why |
 | --- | --- | --- |
 | `[launch date]` | Owner | The effective date and the legacy-orders line (D-06) |
-| `[legal name]` | Owner | The corporation's legal name. O. Reg. 17/05 s. 32 item 1 and Business Names Act s. 2(6) (points 10, 11) |
-| `[premises street address]` | Owner | The address of the premises the business operates from (s. 32 item 2), and the default address for statutory returns (point 1) |
 | `[business phone]` | Owner | O. Reg. 17/05 s. 32 item 2 |
+
+Filled on 2026-11-29 (owner, D-70): the legal name is **Parkdale Brass Inc.** and the premises street address is **76 Cheever St, Hamilton, Ontario L8L 5R7**. It's also the default address for statutory returns (point 1).
 
 ### Still open for the owner (no placeholder needed)
 
@@ -193,7 +196,7 @@ Each point from this file's earlier "For the lawyer" list, with the matching ite
 7. **"Free" size exchange** (README 28). *Applied:* D-57 ships the new size free and the return comes back on a prepaid label, so "free" is true end to end. The "[owner to confirm: …]" bracket is gone. Service line 2 ("Free ring size exchange") can now be approved as written. *Source:* Competition Act s. 74.01(1)(a); [s. 74.03(5)](https://laws-lois.justice.gc.ca/eng/acts/C-34/section-74.03.html) (general impression as well as literal meaning). **Verified.**
 8. **Unworn and original packaging** (README 29). *Applied:* "unworn" means only tried on to check the fit, with no marks, scratches or other signs of wear, because a ring has to be tried on. "Original packaging" means the packaging the piece came in, not the outer shipping box or mailer. Neither condition applies to damaged, faulty or wrong pieces or to statutory cancellations. These readings narrow the owner's conditions in the buyer's favour and add no cost. *Source:* CPA s. 11 (ambiguity read for the consumer); s. 14(1) and s. 14(2) para. 13 (misleading about rights or obligations); s. 15(2)(e) (excessively one-sided); s. 17. **Verified.**
 9. **Disclosure before purchase and the copy** (README 8). *Applied:* a store follow-up, not policy text. State the key restrictions (unworn, original packaging, 30 days from delivery, return shipping paid by the buyer on refunds, the 30-day damage report with photos, no resizing) in the product page's "Shipping & returns" tab and in the order confirmation, with links to all four policies. *Correction:* the earlier drafts said s. 32 "item 10". The return terms are item 11 (rights and obligations in addition to the Act's, "in relation to cancellations, returns, exchanges and refunds"), and other restrictions are item 14. Item 10 covers services. The copy must include the s. 32 information, the buyer's name and the date (s. 33(2)). Disclosure must let the buyer retain and print it (CPA s. 38(3)). *Source:* [O. Reg. 17/05](https://www.ontario.ca/laws/regulation/050017) s. 32 items 11 and 14, s. 33(2), (3); CPA s. 38(1)–(3), s. 40(2). **Verified.**
-10. **Business identity in the contact block** (README 4, 5). *Applied:* the seller is a corporation (D-57), so the B-05 conflict is gone. The contact block reads "[legal name], operating as Parkdale Brass", with `[premises street address]`, `[business phone]` and the contact email, and the order confirmation should carry the same. A corporation trading as "Parkdale Brass" must register that name and show both names on contracts, invoices and orders. A P.O. box isn't used for the premises line: s. 32 asks for "the address of the premises from which the supplier conducts business". Treating a P.O. box as not enough is the protective reading; the Act doesn't say so in terms. *Source:* O. Reg. 17/05 s. 32 items 1 and 2; [Business Names Act](https://www.ontario.ca/laws/statute/90b17) s. 2(1) and s. 2(6). **Verified.**
+10. **Business identity in the contact block** (README 4, 5). *Applied:* the seller is a corporation (D-57), so the B-05 conflict is gone. The contact block reads "Parkdale Brass Inc., operating as Parkdale Brass", with "76 Cheever St, Hamilton, Ontario L8L 5R7" (both filled 2026-11-29, D-70), `[business phone]` and the contact email, and the order confirmation should carry the same. A corporation trading as "Parkdale Brass" must register that name and show both names on contracts, invoices and orders. A P.O. box isn't used for the premises line: s. 32 asks for "the address of the premises from which the supplier conducts business". Treating a P.O. box as not enough is the protective reading; the Act doesn't say so in terms. *Source:* O. Reg. 17/05 s. 32 items 1 and 2; [Business Names Act](https://www.ontario.ca/laws/statute/90b17) s. 2(1) and s. 2(6). **Verified.**
 11. **Orders placed before launch** (README 31). *Applied:* "keep the terms they were sold under, and your rights under the law still apply" (the owner's words, D-53; the cross-policy pass dropped "return and warranty", since no decision confirms a warranty). The 2019 clauses that would negate the implied conditions or waive rights are void, and the line doesn't reaffirm them. Support is by email (D-06), at the owner's contact email. *Source:* CPA s. 7(1) and s. 9(3). **Verified.**
 12. **One Canada-wide policy, and Quebec** (README 32, 40). *Applied:* Quebec is excluded at launch (D-57), and the opening paragraph says so without a citation. One policy covers every other province and territory. Ontario law applies to every order because the seller is located in Ontario. The text keeps "the law where you live may protect you too" and has no "unused" condition. *Source:* CPA s. 2(1). **Verified.** The Quebec rules behind the exclusion (Charter of the French Language s. 55; Quebec CPA ss. 54.1 to 54.16) are **not verified**: `www.legisquebec.gouv.qc.ca` returned a CloudFront 403 to this session. The text doesn't rely on them. The other provinces' rules are **not verified** (point 4).
 13. **Safety reports** (README 27). *Applied:* kept the contact path, with no safety claim. Added that the store reports an incident to Health Canada and to its supplier if the law requires it, with a pointer to the Privacy policy, which says the same. The two-day report is an internal process. *Source:* [CCPSA](https://laws-lois.justice.gc.ca/eng/acts/C-1.68/section-14.html) s. 14(1) ("incident") and s. 14(2) (the Minister and the person the product came from, within two days). **Verified.**
