@@ -2,6 +2,7 @@
 
 **For:** the AI agent (or developer) running launch day **with the owner present**, then the four weeks after.
 **Goal:** switch parkdalebrass.com from the Craft pipe store to the Archive jewelry store in one controlled session: everything backed up, every step approved, every step verified, and a tested way back.
+**Coming-soon launch first (D-70):** the first launch publishes the theme in its prelaunch configuration, with nothing for sale. It has its own runbook, [`coming-soon-runbook.md`](coming-soon-runbook.md). This brief is the later transactional launch and is unchanged by it, except as noted on the Photography gate.
 **Hard rule:** **nothing in this brief runs without the owner present and the go/no-go passed.** Publishing the theme needs F-04 signed. If the owner leaves, stop at the next safe checkpoint (§4).
 
 ---
@@ -16,7 +17,7 @@
 | Policies ready | D-01 to D-06, E-10 | Approved text ready to paste |
 | Consent wording | D-03 | In the theme's newsletter section |
 | Selling plan | F-05 | The store is on a paid plan, not *Pause and Build*, so checkout works (owner, billing) |
-| Photography | C-09, C-10, D-52 | Every `pb-*` image is set to **approved photography**, so no placeholder art or "Placeholder · …" art-direction note shows on the storefront. **No `pb-standin-*` image is set anywhere** (search the theme's templates and section groups for `pb-standin`), and, with the owner told first, the 12 stand-in Files and the 12 temporary `assets/pb-standin-*.jpg` theme assets are deleted (`changes/E-16.md` §4) |
+| Photography | C-09, C-10, D-52 | Every `pb-*` image is set to **approved photography**, so no placeholder art or "Placeholder · …" art-direction note shows on the storefront. **No `pb-standin-*` image is set anywhere** (search the theme's templates and section groups for `pb-standin`), and, with the owner told first, the 12 stand-in Files and the 12 temporary `assets/pb-standin-*.jpg` theme assets are deleted (`changes/E-16.md` §4). **D-70 amends this gate for the coming-soon launch only:** labelled concept renders are allowed live there, each with its "Concept render" label ([`coming-soon-runbook.md`](coming-soon-runbook.md) gate 6). For the transactional launch this gate applies in full |
 | Timing | Owner | A low-traffic window, at least 2 hours free, no promotions or emails scheduled |
 | Change freeze | Owner | No other Admin or app changes during the window |
 | Access | Owner + agent | Admin access for each step; the CLI only if publishing that way |

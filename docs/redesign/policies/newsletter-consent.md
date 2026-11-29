@@ -8,6 +8,8 @@ Shown in the launch-list panel on the homepage (`pb-newsletter`, `02` §4.8), un
 
 > By subscribing, you agree to get emails from Parkdale Brass about new collections and releases. You can unsubscribe at any time. Parkdale Brass Inc., 76 Cheever St, Hamilton, ON L8L 5R7 · Contact: shawns@parkdalebrass.com · [Privacy policy](https://parkdalebrass.com/policies/privacy-policy)
 
+In the theme the link is the relative `/policies/privacy-policy` (see the setting below). On the live domain that is the address shown here.
+
 The D-03 text approved on 2026-11-27, word for word, was:
 
 > By subscribing, you agree to get emails from Parkdale Brass about new collections and releases. You can unsubscribe at any time. Parkdale Brass, [mailing address], Toronto, ON · Contact: [email address]
@@ -19,23 +21,24 @@ What changed, and why:
 - The name before the address is now **Parkdale Brass Inc.**, the corporation's legal name, as the owner gave it (D-70). "Parkdale Brass", the name the business trades under, still opens the line.
 - **"· Privacy policy"** (a link) is added at the end. This is the D-55 answer to former README legal point 54 (now legal point 45 in the [`README.md`](README.md) index): the OPC's consent guidance favours a link to the privacy policy where information is collected. CASL doesn't require it. Under D-55 the agent applies its recommendation where it adds no business promise or cost, and a link adds neither.
 
-The Privacy policy quotes this line under "When you subscribe to our emails". The two must match word for word.
+The Privacy policy quotes this line under "When you subscribe to our emails". The two must match word for word. The policy's copy writes the link in full (`https://parkdalebrass.com/policies/privacy-policy`) because policy text is also read off the site; the theme setting uses the relative path. Both open the same page.
 
 ## The setting: exact richtext HTML
 
-Paste this into the theme editor: Home page → **Newsletter** (`pb-newsletter`) section → **Consent text**. It's stored as `sections.<id>.settings.consent` in `templates/index.json` (the key is `""` today). Nothing is left to fill.
+This is the value of the theme editor's Home page → **Newsletter** (`pb-newsletter`) section → **Consent text**, stored as `sections.<id>.settings.consent` in `templates/index.json`. **It is set now** (2026-11-29, D-70), to exactly this HTML, with nothing left to fill. The launch checks (`../coming-soon-runbook.md` gate 6(d) and Step 2) compare the setting with this block character for character.
 
 ```html
-<p>By subscribing, you agree to get emails from Parkdale Brass about new collections and releases. You can unsubscribe at any time. Parkdale Brass Inc., 76 Cheever St, Hamilton, ON L8L 5R7 · Contact: shawns@parkdalebrass.com · <a href="https://parkdalebrass.com/policies/privacy-policy">Privacy policy</a></p>
+<p>By subscribing, you agree to get emails from Parkdale Brass about new collections and releases. You can unsubscribe at any time. Parkdale Brass Inc., 76 Cheever St, Hamilton, ON L8L 5R7 · Contact: shawns@parkdalebrass.com · <a href="/policies/privacy-policy">Privacy policy</a></p>
 ```
 
 Notes for whoever sets it:
 
 - One `<p>` and one `<a>`, as on canvas page B (`Archive-Home`: one 13 px line under the form). The section's CSS sets `.pb-newsletter__consent > * { margin: 0 }`, so a second `<p>` would sit flush against the first, and it already styles links in this line (`.pb-newsletter__consent a`).
+- The link is **relative**: `href="/policies/privacy-policy"`, as in `templates/index.json`. It opens the policy on whichever domain the page is viewed on, so it works on the unpublished preview as well as on parkdalebrass.com. Don't change it to the absolute URL: the launch checks would then fail.
 - The contact email stays plain text, not a `mailto:` link, so the line has exactly one link.
-- `sections/pb-newsletter.liquid` prints the setting inside `#PbNewsletterConsent-<section id>` and adds that id to the email input's `aria-describedby`, so screen readers read the consent line with the field. Until the setting has a value, the storefront shows no consent line and the theme editor shows the reminder `pb.home.newsletter.consent_missing`.
+- `sections/pb-newsletter.liquid` prints the setting inside `#PbNewsletterConsent-<section id>` and adds that id to the email input's `aria-describedby`, so screen readers read the consent line with the field. If the setting is ever emptied, the storefront shows no consent line and the theme editor shows the reminder `pb.home.newsletter.consent_missing`.
 - Change it in the editor, or by merging that one key in `templates/index.json`. Don't overwrite the file (`AGENTS.md`). It's a setting on the unpublished theme, not shared store data.
-- The link points to the live domain's policy page. Until the new privacy policy is pasted (E-10) that page still shows the 2019 policy. At the coming-soon launch (D-70) the signup goes public when the theme is published, so paste the privacy policy in the same session, before or right after publishing.
+- On the live domain the link opens `/policies/privacy-policy`. Until the new privacy policy is pasted (E-10) that page still shows the 2019 policy. At the coming-soon launch (D-70) the signup goes public when the theme is published, so paste the privacy policy in the same session, before or right after publishing.
 
 ## The CASL elements it covers
 
