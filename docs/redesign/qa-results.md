@@ -2,6 +2,26 @@
 
 Newest record first. Each record says what was tested, on what, and what wasn't tested and why (`05-qa-checklist.md`).
 
+## Coming-soon launch QA (2026-11-30)
+
+Runbook gate 6 (F-01, coming-soon scope) on unpublished theme `196453663042` at git `268bf70`, logged out, at 1440 and 390, Playwright Chromium with third-party trackers blocked. The full record is [`launch-log.md`](launch-log.md), "Step 2" and "Gate re-check before Step 4"; this is the summary. Nothing was published.
+
+| Check | Result |
+| --- | --- |
+| Theme equals the repo (gate 5) | Pass. 410 of 410 files; `shopify theme check` exit 0 with the 8 baseline warnings; 11 of 11 Node tests |
+| (a) "Concept render" chip on every render | Pass. Home 8 of 8, Our Story 1 of 1, Why Brass? 2 of 2 |
+| (b) Alt text | Pass. Every render's alt starts "Stand-in render:" |
+| (c) No "Placeholder ·" note, no bracket | Pass on every page |
+| (d) Consent line | Pass. Equal to `policies/newsletter-consent.md`; the link is the relative `/policies/privacy-policy` (the 2019 text until the new privacy policy is pasted, D-73) |
+| (e) No price, no "Add to bag", no Product JSON-LD | Pass on the launch pages. The legacy product and collection URLs still show prices until Step 5 retires them |
+| (f) Header, drawer and footer links | Pass, all 200. `/pages/contact-us#previous-orders` now lands on the note (fixed in `268bf70`, re-checked at 16:51 UTC) |
+| (g) Empty collection, empty bag, 404, search, contact form, four content pages | Pass: 0 Liquid errors, 0 missing translations, 0 theme console errors, axe 0 serious or critical |
+| (h) Keyboard and screen-reader pass on the signup form | **Not completed; accepted by the owner** ("I accept", 2026-11-30). A scripted keyboard check passed: visible label, `aria-describedby` to the consent line, tab order field → button → privacy link, a 2 px focus outline on each, native validation on a bad address |
+
+**Not tested:** the signup submission and its success and error states, any screen reader, the contact form send, the sign-in page behind `/account`, the cookie banner, real devices, Safari and Firefox. The Step 9 smoke test covers the signup and the contact send with the owner.
+
+**Known and accepted for this launch:** the 2019 privacy policy scrolls sideways by about 32 px at 390; the footer country list has 179 entries until Step 8; no payment icons show (paused plan). **Open with the owner:** the new "Contact information" policy page, linked in the footer, shows the old Toronto address (`launch-log.md`, gate re-check, finding 1).
+
 ## Design check against the Archive canvas (2026-11-27)
 
 The theme on unpublished preview `196453663042` was measured against canvas page B ("Archive") and fixed where it differed. The live Craft theme `168071168322` wasn't touched, and nothing was published. Only theme files were pushed, each with `--only` and `--nodelete`, and every push reported `"issues": []`. No `templates/*.json` or `config/*` file was pushed; `sections/header-group.json` changed by one key, merged against the pulled remote copy (GLOB-06).

@@ -34,13 +34,13 @@ Differences from the runbook's §0 table, none of them a stop:
 
 | # | Owner action | Status |
 | --- | --- | --- |
-| 1 | Online Store → Themes → `Craft 14.0.0 \| 24 - 05 - 13` → ⋯ → Duplicate. Rename the copy `Backup pre-jewelry 2026-11-30`. Tell the agent, who re-reads the theme list and logs the new ID here (expected: 19 themes, the copy unpublished) | Waiting on the owner |
+| 1 | Online Store → Themes → `Craft 14.0.0 \| 24 - 05 - 13` → ⋯ → Duplicate. Rename the copy `Backup pre-jewelry 2026-11-30`. Tell the agent, who re-reads the theme list and logs the new ID here (expected: 19 themes, the copy unpublished) | **Done 16:37 UTC.** Theme `196658889026`, verified at 16:44 (gate re-check below) |
 | 2 | Products → Export → All products (CSV). Keep the file; don't put it in the repo if it holds anything personal | Waiting on the owner |
 | 3 | Online Store → Navigation → URL redirects → Export (CSV) | Waiting on the owner |
 | 4 | Screenshot Online Store → Preferences (title, meta description, social sharing image) | Waiting on the owner |
 | 5 | Screenshot Settings → Markets (the three markets and their status). Step 8 doesn't deactivate a market until this exists | Waiting on the owner |
 | 6 | Keep an unredacted copy of the policies that will be replaced today (Settings → Policies: copy the refund, shipping and terms text into a private file). The privacy policy isn't replaced today | Waiting on the owner |
-| 7 | Sign F-03: "Backups taken" | Waiting on the owner |
+| 7 | Sign F-03: "Backups taken" | Owner: step 1 "done" (in chat). Recorded for the theme duplicate; actions 2 to 6 were not confirmed (gate re-check below) |
 
 **Checkpoint A.** Nothing customer-facing has changed. Safe to stop.
 
@@ -106,3 +106,69 @@ This matches the runbook's Checkpoint C warning. Step 5 has to start the minute 
 | 2 | Tell the agent. The agent reads the three bodies back, compares them with the files, fetches the three pages and logs the result here | Waiting on the owner |
 
 **Checkpoint B is not reached.** Step 4 (Publish) waits for these three policies: the live shipping and refund policies still give the old address, and the refund policy a personal name.
+
+**Update, 16:56 UTC: the owner pasted the three policies, and the read-back passes.** Read-only; no mutation was sent. Full result: [`changes/E-10.md`](changes/E-10.md) §4.
+
+| Time (UTC) | Who | Action | Result | Evidence |
+| --- | --- | --- | --- | --- |
+| 16:46 to 16:47 | Owner | Settings → Policies: pasted Shipping, Refund and Terms. Privacy left alone | Done (owner, in chat: "1, 2 done") | API `updatedAt`: shipping 16:46:51, refund 16:46:59, terms 16:47:13 |
+| 16:47 | Agent | Read `shop.shopPolicies` with bodies | Pass. Four policies. The three bodies are the new text, read in full: "Effective November 30, 2026.", every section present and in order, contact block at the end, no `[`, no "Legal points resolved" section, no 2019 text. Privacy `updatedAt` 2019-10-04T23:15:26Z, body still the 2019 text | Connector `graphql_query` |
+| 16:50 to 16:54 | Agent | Open `/policies/shipping-policy`, `/policies/refund-policy`, `/policies/terms-of-service` and `/policies/privacy-policy` on live Craft and on the preview (`?preview_theme_id=196453663042`), 1440 and 390 px, headless Chromium, paced. A plain `curl` gets Cloudflare's 403 challenge page, so the browser was used | **Pass.** All 200. Craft pages report theme `168071168322`, preview pages `196453663042`. The three new pages show "Parkdale Brass Inc.", "76 Cheever St", "647-360-9034" and "Effective November 30, 2026"; none shows the old address, a personal name, a `[`, a Liquid error or a missing translation; one `h1`; no horizontal scroll; lists, headings and links styled by each theme | Session scratchpad, `step3/out/results.json` and screenshots |
+| 16:55 | Agent | Compare the body served on each page with `policies/html/<file>`, whitespace normalised, as HTML and as text | **Pass: identical** for all three, on all four fetches each. Text lengths: shipping 8,728, refund 9,593, terms 17,324 characters. Files: sha256 shipping `0225bc85…`, refund `f4572f22…`, terms `4a7be20a…`, the same as at 15:21 | `step3/cmp3.py` output |
+| 16:55 | Agent | Privacy unchanged against `backup/launch-2026-11-30/policies/` | **Pass.** `updatedAt` equals `index.json` (2019-10-04T23:15:26Z). The served body equals the unredacted Step 1 original, whose SHA-256 is `bodySha256Original` (`0c6ac158…`), whitespace aside | `index.json`; scratchpad `launch/policies-original-unredacted/` |
+| 16:56 | Agent | Read `shop.shopPolicies` again | The four `updatedAt` values are the same as at 16:47, so the pages checked hold the saved text. A fifth policy is now listed: "Contact information", created 16:49:38 (gate re-check, finding 1) | Connector `graphql_query` |
+
+Both owner actions in the table above are done. **Step 3 passes for the three policies; Checkpoint B is reached as far as Step 3 goes.** What is left before Publish is finding 1 of the gate re-check below (the new "Contact information" policy shows a Toronto address), which isn't one of the three policies and is the owner's call.
+
+Smaller notes, in E-10 §4: Shopify heads the Returns page "Refund policy"; on the preview the `h2` headings inside a policy are 53 px at 1440; the policy that checkout shows wasn't looked at (Paused plan); a plain-text API hash wasn't possible, so the exact comparison used the served body.
+
+### Gate re-check before Step 4 (16:44 to 16:55 UTC)
+
+Read-only. No mutation was sent, nothing was pushed, published or deleted, and no git state changed. Owner's words in chat today, after the three owner steps were listed: **"1, 2 done, 3 No changes made in admin and I accept"**. Read as: (1) the live Craft theme is duplicated as the backup; (2) the Shipping, Refund and Terms policies are pasted in Settings → Policies and the privacy policy is untouched; (3) no other Admin change was made, and the owner accepts launching with the signup form's keyboard and screen-reader pass untested. Evidence is in the session scratchpad, folder `gate-recheck/` (`out/results*.json`, screenshots, `out/theme-check.txt`, the e-Laws API responses) and `pull/`.
+
+| Time (UTC) | Who | Check | Result | Evidence |
+| --- | --- | --- | --- | --- |
+| 16:44 | Agent | Gate 10, access: connector shop read; CLI `theme list` | Pass. Store "Parkdale Brass", plan "Paused". The CLI lists 18 themes, the API 19 (the DEMO theme isn't in the CLI list) | CLI JSON, connector |
+| 16:44 | Agent | **F-03, theme backup:** theme list, API and CLI | **Pass.** New theme **`196658889026` "Backup pre-jewelry 2026-11-30"**, unpublished, created 16:37:48. It is a copy of Craft: 29 of 29 files compared (`config/*`, `layout/*`, every `templates/*.json`) have the same MD5 and size as on `168071168322`. `168071168322` "Craft 14.0.0 \| 24 - 05 - 13" is still MAIN (CLI: live); the live homepage reports theme ID `168071168322`. `196453663042` is unpublished and is now named **"Parkdale Brass · Archive · coming soon 268bf70"**. 19 themes, 1 free slot of 20 | Connector `themes`, CLI JSON |
+| 16:48 | Agent | **Gate 5:** `theme pull` of `196453663042` into the scratchpad; compare every file with git HEAD `268bf70` (working tree clean) | **Pass: the theme holds HEAD.** 410 of 410 repo theme files are on the theme: 340 byte-identical, 66 JSON files equal once parsed (Shopify adds a comment header and reformats), and 4 templates (`404`, `article`, `password`, `product`) differ only by the empty `"settings": {}` Shopify adds, as at 15:04. `templates/page.contact.json`: the Admin API MD5 `9984ac0d…` equals the MD5 of the file at HEAD, byte for byte; the block reads "before November 30, 2026" with anchor `previous-orders`. Sample checked by hash as well: `templates/index.json`, `sections/pb-page.liquid`, `sections/pb-featured.liquid`, `sections/header-group.json`, `sections/footer-group.json`, `config/settings_data.json`, `layout/theme.liquid`, `locales/en.default.json`. The theme has 13 more files: the 12 `assets/pb-standin-*.jpg` (left, as the runbook says) and a root `AGENTS.md`, identical to the repo's (see findings). The rename is done | `pull/`, `cmp.py` output |
+| 16:54 | Agent | Gate 5: `shopify theme check`; `node --test tests/*.test.cjs` at HEAD `268bf70` | Pass. Exit 0, 223 files, 8 warnings (the baseline), no error. 11 of 11 tests pass | `gate-recheck/out/theme-check.txt` |
+| 16:51 | Agent | Step 2 finding 1 re-checked on the preview, logged out, 1440 and 390: `/pages/contact-us?preview_theme_id=196453663042#previous-orders` | **Fixed.** 200, rendered by theme `196453663042`. One element with `id="previous-orders"`, visible, text "Support for previous orders / Questions about an order placed before November 30, 2026? Include your order number and we'll help." The browser scrolls to it. No bracket in `<main>`, no Liquid error, no missing translation, no console error from the theme, no horizontal overflow, the contact form is present. The footer link is `/pages/contact-us#previous-orders` | `gate-recheck/out/results2.json`, `contact-1440.png`, `contact-390.png` |
+| 16:52 | Agent | Step 1 agent backups re-opened: `backup/launch-2026-11-30/` | **Complete.** 103 files, all tracked in git, every JSON opens. 16 products (12 active, each with its publications), 21 redirects (JSON and CSV), 10 menus with 4 items in `footer-help` (the fourth is `MenuItem/833639645506`), 133 article states with 78 marked for Step 5, 78 article bodies and their index, 18 collections, 20 pages with 6 bodies, 3 markets, 4 policy bodies with `index.json`, homepage SEO, both theme lists | `backup/launch-2026-11-30/README.md` |
+| 16:52 | Agent | Gate 9, store state against the Step 1 backup | No difference outside Settings → Policies. Products 16 (12 active, 3 draft, 1 archived); redirects 21; collections 18; pages 20, the same 6 published, none updated today; 133 articles, 108 published, none updated since 2026-11-28; 3 markets, all ACTIVE; 10 menus with the same items (`footer-help` still 4). In Policies: Shipping, Refund and Terms were saved at 16:46 to 16:47 and the privacy policy is untouched (2019-10-04), as the owner says. **One thing more: a fifth policy, "Contact information", was created at 16:49:38** (finding 1) | Connector reads |
+| 16:53 | Agent | **Gate 11, law re-check** | **Pass.** (1) Ontario e-Laws, `www.ontario.ca/laws/statute/23c23`, currency date November 25, 2026: the Consumer Protection Act, 2023 still carries the note "THIS ACT IS NOT YET IN FORCE. It comes into force on a day to be named by proclamation of the Lieutenant Governor." No amendments; consolidation period from December 6, 2023. The Consumer Protection Act, 2002 (`/laws/statute/02c30`) is current, with the note that it is repealed on a day to be named by proclamation. (2) Justice Laws: PIPEDA is "current to 2026-11-12 and last amended on 2025-03-04"; Part 1, "Protection of Personal Information", is still there. Nothing in the policies needs redoing | `gate-recheck/out/doc-search_statute_23c23.json`, `…02c30.json`, `pipeda.txt` |
+| 16:54 | Agent | Gate 6(h), what a script can check without submitting: the signup form on the preview at 1440 and 390, keyboard only | Pass for this much. The email field has a visible `<label>` "Email address", `required`, `aria-required`, `autocomplete="email"` and `aria-describedby` pointing at the consent line. Tab order: field → "Notify me" → the "Privacy policy" link. Each shows a 2 px solid focus outline (`rgb(230, 207, 156)`) and is in view. An invalid address is stopped by the browser's own message. No checkbox, nothing ticked in advance. **Not done:** a submit (success and server-error states, where focus goes afterwards), and any screen reader | `gate-recheck/out/results4.json` |
+
+**Gates, as they stand at 16:55 UTC**
+
+| # | Gate | Status |
+| --- | --- | --- |
+| 1 | Owner present | Pass (owner answering in chat) |
+| 2, 3, 4 | Policies, confirmations, clean-up | **Pending policies check** (another agent reads the three bodies back). D-73 stands: privacy held, clean-up deferred by name. See finding 1, which belongs to this gate |
+| 5 | Theme matches the repo | **Pass** (HEAD `268bf70`, renamed) |
+| 6 | QA on the preview (F-01) | (a) to (g) pass per Step 2 and the contact fix above. **(h) accepted untested by the owner** ("I accept"), apart from the scripted keyboard check above. The runbook marks gate 6 Hard, so this is the owner's override of the runbook for this launch; the lead records it in `decisions.md` |
+| 7 | Owner decisions | Pass (D-72, D-73) |
+| 8 | Runbook read (F-02) | As recorded on 2026-11-30 under F-02 (go-ahead, D-73); not asked again |
+| 9 | Change freeze | Pass on the owner's word ("No changes made in admin") and the agent's read, **except finding 1** |
+| 10 | Access | Pass |
+| 11 | Law re-check | **Pass** |
+| F-03 | Backups | Theme duplicate confirmed by the owner and verified. **The owner's own exports and screenshots were not confirmed** (Step 1 owner actions 2 to 6); the agent's API backups stand in for them. Two things follow: Step 8 doesn't deactivate a market until the owner has the Settings → Markets screenshot or waives it; and an exact rollback of the three replaced policies needs the owner's unredacted copy, because the repo copy is redacted (hashes of the originals are in `policies/index.json`) |
+| F-04 | Publish authorization | Signed (D-73); the owner clicks Publish |
+
+**Findings**
+
+1. **For the owner before Publish: a new "Contact information" policy shows the old Toronto address.** `ShopPolicy/59523105090`, type `CONTACT_INFORMATION`, created 2026-11-30 16:49:38 UTC, after the three pastes. It wasn't in the Step 1 backup (four policies) and isn't in the runbook. Its body is Shopify's generated block: merchant name, `info@parkdalebrass.com`, a business address on Dundas Street West in **Toronto**, and the phone number. `/policies/contact-information` returns 200 now, on Craft and on the Archive preview, and **both footers link to it** (the Archive footer lists "Contact information" beside the four policies). It contradicts the three policies pasted minutes earlier (76 Cheever St, Hamilton; `shawns@parkdalebrass.com`), and the runbook's Step 3 check is that no policy page shows the old address. The agent can't change it (no `write_legal_policies` scope) and changed nothing. The owner either corrects it in Settings → Policies → Contact information (the address comes from the store's business address in Settings → General, which is the owner's to change), or removes that policy's text, or says it stays. The agent then re-reads it.
+2. The theme holds a root file `AGENTS.md`, the same as the repo's (MD5 equal). Theme root files aren't served to visitors, and Craft has an `AGENTS.md` of its own, so it isn't a blocker. It names the private canvas link and the theme IDs; nothing secret. No one pushes to this theme after Step 4, so leave it; keep it out of the next theme with `.shopifyignore`.
+3. Still open from Step 2: the Contact page body says `info@parkdalebrass.com` while the consent line and the policies say `shawns@parkdalebrass.com` (finding 5 there).
+
+**Nothing was published or deleted.** `168071168322` is MAIN, `196453663042` unpublished, 19 themes, 21 redirects, 16 products, 133 articles, 20 pages, 10 menus.
+
+**Order from here**
+
+1. Owner: settle finding 1. The policies agent's read-back of the three policies passes.
+2. Owner: Admin → Online Store → Themes → "Parkdale Brass · Archive · coming soon 268bf70" (`196453663042`) → **Publish**, then tells the agent. The agent never publishes.
+3. Agent, at once: read the theme list (`196453663042` MAIN, `168071168322` unpublished), then **Step 5** without a pause: rows 1 to 4 (3 pipes archived; 9 products and 14 collections off every publication in the Step 1 files; 78 articles hidden). Row 5 stays deferred (D-73). Step 5 verify.
+4. Agent, same session: **Step 7.2**, the 4 Brockton redirects (tell the owner first, by path), then 7.1 (the 17) and 7.3 (create 23).
+5. **Step 6:** `seo.hidden` removed from the four content pages (tell the owner first, by page); the owner sets the Preferences title and description.
+6. **Step 8:** the owner deactivates the US and International markets, once the Markets screenshot exists or is waived.
+7. **Step 9** smoke test, with the D-73 exceptions; **Step 10** Search Console; **Step 11** close.
+8. If anything in the rollback triggers shows: the owner publishes `168071168322` again (spare: `196658889026`), then the §4 rows that apply.
