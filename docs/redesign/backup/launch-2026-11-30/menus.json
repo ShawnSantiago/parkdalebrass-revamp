@@ -1,0 +1,737 @@
+{
+ "exportedAt": "2026-11-30",
+ "readAtUtc": "2026-11-30, between 15:00Z and 15:07Z",
+ "source": "Shopify Admin GraphQL API via the Shopify connector (graphql_query, read-only; no mutations), parkdale-brass.myshopify.com",
+ "scope": "menus(first:50), one page, items nested 3 levels (the deepest menu has 3).",
+ "menusCount": 10,
+ "notes": [
+  "footer-help holds four items; the fourth, MenuItem/833639645506 \"Do not sell or share my personal information\" (PAGE ccpa-opt-out, Page/80604332094), is the one Step 5 row 5 would remove. That row is DEFERRED today (owner: launch first, clean up after), so the menu should be unchanged after launch.",
+  "main-menu and footer are Craft's menus; no launch step touches them.",
+  "Item order in each list is the store order."
+ ],
+ "summary": {
+  "main-menu": {
+   "top": 4,
+   "all": 9
+  },
+  "footer": {
+   "top": 3,
+   "all": 3
+  },
+  "sitemap": {
+   "top": 5,
+   "all": 26
+  },
+  "minimal": {
+   "top": 0,
+   "all": 0
+  },
+  "customer-account-main-menu": {
+   "top": 2,
+   "all": 2
+  },
+  "jewelry-main-menu": {
+   "top": 3,
+   "all": 7
+  },
+  "shop-categories": {
+   "top": 4,
+   "all": 4
+  },
+  "footer-shop": {
+   "top": 4,
+   "all": 4
+  },
+  "footer-learn": {
+   "top": 5,
+   "all": 5
+  },
+  "footer-help": {
+   "top": 4,
+   "all": 4
+  }
+ },
+ "menus": [
+  {
+   "id": "gid://shopify/Menu/69103386686",
+   "handle": "main-menu",
+   "title": "Main menu",
+   "isDefault": true,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/151997907006",
+     "title": "Home",
+     "type": "FRONTPAGE",
+     "url": "/",
+     "resourceId": null,
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/166344720446",
+     "title": "Shop",
+     "type": "PRODUCT",
+     "url": "/products/brockton-mk2",
+     "resourceId": "gid://shopify/Product/4409295863870",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/278304686142",
+       "title": "Pipes",
+       "type": "COLLECTION",
+       "url": "/collections/metal-smoking-pipes",
+       "resourceId": "gid://shopify/Collection/158879023166",
+       "tags": [],
+       "items": [
+        {
+         "id": "gid://shopify/MenuItem/566290874690",
+         "title": "The Brockton MK2",
+         "type": "PRODUCT",
+         "url": "/products/brockton-mk2",
+         "resourceId": "gid://shopify/Product/4409295863870",
+         "tags": [],
+         "items": []
+        },
+        {
+         "id": "gid://shopify/MenuItem/566290907458",
+         "title": "The Bellwoods",
+         "type": "PRODUCT",
+         "url": "/products/the-bellwoods-one-hitter",
+         "resourceId": "gid://shopify/Product/7069355540542",
+         "tags": [],
+         "items": []
+        }
+       ]
+      },
+      {
+       "id": "gid://shopify/MenuItem/412719775806",
+       "title": "Apparel",
+       "type": "COLLECTION",
+       "url": "/collections/apparel",
+       "resourceId": "gid://shopify/Collection/261373624382",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/567495950658",
+       "title": "All",
+       "type": "CATALOG",
+       "url": "/collections/all",
+       "resourceId": null,
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/249631637566",
+     "title": "Blog",
+     "type": "BLOG",
+     "url": "/blogs/news",
+     "resourceId": "gid://shopify/Blog/25815515198",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/263399571518",
+     "title": "Contact",
+     "type": "PAGE",
+     "url": "/pages/contact-us",
+     "resourceId": "gid://shopify/Page/44418269246",
+     "tags": [],
+     "items": []
+    }
+   ],
+   "itemCount": 9,
+   "topLevelItemCount": 4
+  },
+  {
+   "id": "gid://shopify/Menu/69103419454",
+   "handle": "footer",
+   "title": "Footer menu",
+   "isDefault": true,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/413589209150",
+     "title": "Sitemap",
+     "type": "PAGE",
+     "url": "/pages/sitemap",
+     "resourceId": "gid://shopify/Page/79873769534",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/413589241918",
+     "title": "Do not sell my personal information",
+     "type": "PAGE",
+     "url": "/pages/ccpa-opt-out",
+     "resourceId": "gid://shopify/Page/80604332094",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/729565430082",
+     "title": "Created By Parkdale Digital",
+     "type": "HTTP",
+     "url": "https://www.parkdale.digital",
+     "resourceId": null,
+     "tags": [],
+     "items": []
+    }
+   ],
+   "itemCount": 3,
+   "topLevelItemCount": 3
+  },
+  {
+   "id": "gid://shopify/Menu/179658948670",
+   "handle": "sitemap",
+   "title": "Sitemap",
+   "isDefault": false,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/412665249854",
+     "title": "Home",
+     "type": "FRONTPAGE",
+     "url": "/",
+     "resourceId": null,
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/412665282622",
+     "title": "Collections",
+     "type": "COLLECTIONS",
+     "url": "/collections",
+     "resourceId": null,
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/412665315390",
+       "title": "Accessories",
+       "type": "COLLECTION",
+       "url": "/collections/accessories",
+       "resourceId": "gid://shopify/Collection/260616519742",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665348158",
+       "title": "Cleaning",
+       "type": "COLLECTION",
+       "url": "/collections/cleaning",
+       "resourceId": "gid://shopify/Collection/261273354302",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665380926",
+       "title": "Coming Soon",
+       "type": "COLLECTION",
+       "url": "/collections/coming-soon",
+       "resourceId": "gid://shopify/Collection/181557461054",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665413694",
+       "title": "Containers",
+       "type": "COLLECTION",
+       "url": "/collections/containers",
+       "resourceId": "gid://shopify/Collection/261287936062",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665446462",
+       "title": "Grinders",
+       "type": "COLLECTION",
+       "url": "/collections/grinders",
+       "resourceId": "gid://shopify/Collection/261273387070",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665479230",
+       "title": "Lighters and Matches",
+       "type": "COLLECTION",
+       "url": "/collections/lighters-and-matches",
+       "resourceId": "gid://shopify/Collection/261273583678",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665511998",
+       "title": "Metal Smoking Pipes",
+       "type": "COLLECTION",
+       "url": "/collections/metal-smoking-pipes",
+       "resourceId": "gid://shopify/Collection/158879023166",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665544766",
+       "title": "Shop",
+       "type": "COLLECTION",
+       "url": "/collections/shop",
+       "resourceId": "gid://shopify/Collection/158888558654",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665577534",
+       "title": "Trays",
+       "type": "COLLECTION",
+       "url": "/collections/trays",
+       "resourceId": "gid://shopify/Collection/261273747518",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665610302",
+       "title": "Vaporizers",
+       "type": "COLLECTION",
+       "url": "/collections/vaporizers",
+       "resourceId": "gid://shopify/Collection/261273452606",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/412665643070",
+     "title": "Pages",
+     "type": "FRONTPAGE",
+     "url": "/",
+     "resourceId": null,
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/412665675838",
+       "title": "Contact Us",
+       "type": "PAGE",
+       "url": "/pages/contact-us",
+       "resourceId": "gid://shopify/Page/44418269246",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665708606",
+       "title": "Instagram",
+       "type": "PAGE",
+       "url": "/pages/follow-us-on-instagram-parkdale_brass",
+       "resourceId": "gid://shopify/Page/51661865022",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665741374",
+       "title": "Lights From The Bottom",
+       "type": "PAGE",
+       "url": "/pages/smokes-from-the-bottom",
+       "resourceId": "gid://shopify/Page/51620905022",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665774142",
+       "title": "Protective Magnetic Lid",
+       "type": "PAGE",
+       "url": "/pages/protective-magnetic-lid",
+       "resourceId": "gid://shopify/Page/51620937790",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665806910",
+       "title": "Stockist",
+       "type": "PAGE",
+       "url": "/pages/stocklist",
+       "resourceId": "gid://shopify/Page/51993641022",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665839678",
+       "title": "Store Locator",
+       "type": "PAGE",
+       "url": "/pages/store-locator",
+       "resourceId": "gid://shopify/Page/51993608254",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412665872446",
+       "title": "The Brockton In-Action",
+       "type": "PAGE",
+       "url": "/pages/the-brockton-in-action",
+       "resourceId": "gid://shopify/Page/51826720830",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/412665905214",
+     "title": "News",
+     "type": "BLOG",
+     "url": "/blogs/news",
+     "resourceId": "gid://shopify/Blog/25815515198",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/412665937982",
+     "title": "Policys",
+     "type": "SHOP_POLICY",
+     "url": "/policies/privacy-policy",
+     "resourceId": "gid://shopify/ShopPolicy/8071938110",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/412665970750",
+       "title": "Privacy Policy",
+       "type": "SHOP_POLICY",
+       "url": "/policies/privacy-policy",
+       "resourceId": "gid://shopify/ShopPolicy/8071938110",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412666003518",
+       "title": "Refund Policy",
+       "type": "SHOP_POLICY",
+       "url": "/policies/refund-policy",
+       "resourceId": "gid://shopify/ShopPolicy/8071905342",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412666036286",
+       "title": "Shipping Policy",
+       "type": "SHOP_POLICY",
+       "url": "/policies/shipping-policy",
+       "resourceId": "gid://shopify/ShopPolicy/8072003646",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/412666069054",
+       "title": "Terms of Service",
+       "type": "SHOP_POLICY",
+       "url": "/policies/terms-of-service",
+       "resourceId": "gid://shopify/ShopPolicy/8071970878",
+       "tags": [],
+       "items": []
+      }
+     ]
+    }
+   ],
+   "itemCount": 26,
+   "topLevelItemCount": 5
+  },
+  {
+   "id": "gid://shopify/Menu/241368400194",
+   "handle": "minimal",
+   "title": "Minimal",
+   "isDefault": false,
+   "items": [],
+   "itemCount": 0,
+   "topLevelItemCount": 0
+  },
+  {
+   "id": "gid://shopify/Menu/258802024770",
+   "handle": "customer-account-main-menu",
+   "title": "Customer account main menu",
+   "isDefault": true,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/659675218242",
+     "title": "Orders",
+     "type": "CUSTOMER_ACCOUNT_PAGE",
+     "url": "https://shopify.com/9975070782/account/orders",
+     "resourceId": "gid://shopify/CustomerAccountPage/141102907714",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/774313181506",
+     "title": "Profile",
+     "type": "CUSTOMER_ACCOUNT_PAGE",
+     "url": "https://shopify.com/9975070782/account/profile",
+     "resourceId": "gid://shopify/CustomerAccountPage/141102940482",
+     "tags": [],
+     "items": []
+    }
+   ],
+   "itemCount": 2,
+   "topLevelItemCount": 2
+  },
+  {
+   "id": "gid://shopify/Menu/332042404162",
+   "handle": "jewelry-main-menu",
+   "title": "Jewelry main menu",
+   "isDefault": false,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/833638236482",
+     "title": "Shop",
+     "type": "COLLECTION",
+     "url": "/collections/jewelry",
+     "resourceId": "gid://shopify/Collection/530340053314",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/833638269250",
+       "title": "All Jewelry",
+       "type": "COLLECTION",
+       "url": "/collections/jewelry",
+       "resourceId": "gid://shopify/Collection/530340053314",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/833638302018",
+       "title": "Bracelets",
+       "type": "COLLECTION",
+       "url": "/collections/bracelets",
+       "resourceId": "gid://shopify/Collection/530340184386",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/833638334786",
+       "title": "Necklaces",
+       "type": "COLLECTION",
+       "url": "/collections/necklaces",
+       "resourceId": "gid://shopify/Collection/530340282690",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/833641480514",
+       "title": "Rings",
+       "type": "COLLECTION",
+       "url": "/collections/rings",
+       "resourceId": "gid://shopify/Collection/530354471234",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/833638367554",
+     "title": "Our Story",
+     "type": "PAGE",
+     "url": "/pages/our-story",
+     "resourceId": "gid://shopify/Page/171437818178",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833638400322",
+     "title": "Journal",
+     "type": "HTTP",
+     "url": "/blogs/news/tagged/journal",
+     "resourceId": null,
+     "tags": [],
+     "items": []
+    }
+   ],
+   "itemCount": 7,
+   "topLevelItemCount": 3
+  },
+  {
+   "id": "gid://shopify/Menu/332042600770",
+   "handle": "shop-categories",
+   "title": "Shop categories",
+   "isDefault": false,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/833639186754",
+     "title": "All",
+     "type": "COLLECTION",
+     "url": "/collections/jewelry",
+     "resourceId": "gid://shopify/Collection/530340053314",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833639219522",
+     "title": "Bracelets",
+     "type": "COLLECTION",
+     "url": "/collections/bracelets",
+     "resourceId": "gid://shopify/Collection/530340184386",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833639252290",
+     "title": "Necklaces",
+     "type": "COLLECTION",
+     "url": "/collections/necklaces",
+     "resourceId": "gid://shopify/Collection/530340282690",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833641513282",
+     "title": "Rings",
+     "type": "COLLECTION",
+     "url": "/collections/rings",
+     "resourceId": "gid://shopify/Collection/530354471234",
+     "tags": [],
+     "items": []
+    }
+   ],
+   "itemCount": 4,
+   "topLevelItemCount": 4
+  },
+  {
+   "id": "gid://shopify/Menu/332042633538",
+   "handle": "footer-shop",
+   "title": "Footer: Shop",
+   "isDefault": false,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/833639285058",
+     "title": "All Jewelry",
+     "type": "COLLECTION",
+     "url": "/collections/jewelry",
+     "resourceId": "gid://shopify/Collection/530340053314",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833639317826",
+     "title": "Bracelets",
+     "type": "COLLECTION",
+     "url": "/collections/bracelets",
+     "resourceId": "gid://shopify/Collection/530340184386",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833639350594",
+     "title": "Necklaces",
+     "type": "COLLECTION",
+     "url": "/collections/necklaces",
+     "resourceId": "gid://shopify/Collection/530340282690",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833641546050",
+     "title": "Rings",
+     "type": "COLLECTION",
+     "url": "/collections/rings",
+     "resourceId": "gid://shopify/Collection/530354471234",
+     "tags": [],
+     "items": []
+    }
+   ],
+   "itemCount": 4,
+   "topLevelItemCount": 4
+  },
+  {
+   "id": "gid://shopify/Menu/332042666306",
+   "handle": "footer-learn",
+   "title": "Footer: Learn",
+   "isDefault": false,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/833639383362",
+     "title": "Our Story",
+     "type": "PAGE",
+     "url": "/pages/our-story",
+     "resourceId": "gid://shopify/Page/171437818178",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833639416130",
+     "title": "Why Brass?",
+     "type": "PAGE",
+     "url": "/pages/why-brass",
+     "resourceId": "gid://shopify/Page/171437883714",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833639448898",
+     "title": "Jewelry Care",
+     "type": "PAGE",
+     "url": "/pages/jewelry-care",
+     "resourceId": "gid://shopify/Page/171437916482",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833639481666",
+     "title": "Size Guide",
+     "type": "PAGE",
+     "url": "/pages/size-guide",
+     "resourceId": "gid://shopify/Page/171437949250",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833639514434",
+     "title": "Journal",
+     "type": "HTTP",
+     "url": "/blogs/news/tagged/journal",
+     "resourceId": null,
+     "tags": [],
+     "items": []
+    }
+   ],
+   "itemCount": 5,
+   "topLevelItemCount": 5
+  },
+  {
+   "id": "gid://shopify/Menu/332042699074",
+   "handle": "footer-help",
+   "title": "Footer: Help",
+   "isDefault": false,
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/833639547202",
+     "title": "Shipping & Returns",
+     "type": "SHOP_POLICY",
+     "url": "/policies/shipping-policy",
+     "resourceId": "gid://shopify/ShopPolicy/8072003646",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833639579970",
+     "title": "Contact",
+     "type": "PAGE",
+     "url": "/pages/contact-us",
+     "resourceId": "gid://shopify/Page/44418269246",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833639612738",
+     "title": "Support for previous orders",
+     "type": "HTTP",
+     "url": "/pages/contact-us#previous-orders",
+     "resourceId": null,
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/833639645506",
+     "title": "Do not sell or share my personal information",
+     "type": "PAGE",
+     "url": "/pages/ccpa-opt-out",
+     "resourceId": "gid://shopify/Page/80604332094",
+     "tags": [],
+     "items": []
+    }
+   ],
+   "itemCount": 4,
+   "topLevelItemCount": 4
+  }
+ ]
+}

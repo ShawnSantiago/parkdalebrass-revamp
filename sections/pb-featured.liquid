@@ -101,6 +101,9 @@
                         loading: 'lazy',
                         alt: pb_b.image.alt
                     }}
+                    {%- if pb_b.image_label != blank -%}
+                      <span class="pb-image-label" aria-hidden="true">{{ pb_b.image_label | escape }}</span>
+                    {%- endif -%}
                   {%- else -%}
                     <span class="pb-placeholder pb-concept__placeholder" aria-hidden="true">
                       {{- 'image' | placeholder_svg_tag: 'placeholder-svg' -}}
@@ -350,6 +353,12 @@
           "type": "image_picker",
           "id": "image",
           "label": "t:pb.home.settings.image.label"
+        },
+        {
+          "type": "text",
+          "id": "image_label",
+          "label": "t:pb.home.settings.image_label.label",
+          "info": "t:pb.home.settings.image_label.info"
         },
         {
           "type": "text",

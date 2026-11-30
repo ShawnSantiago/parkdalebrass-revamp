@@ -106,6 +106,9 @@
                 loading: 'lazy'
             }}
           </picture>
+          {%- if pb_s.image_label != blank -%}
+            <span class="pb-image-label" aria-hidden="true">{{ pb_s.image_label | escape }}</span>
+          {%- endif -%}
         {%- else -%}
           <div class="pb-placeholder pb-split__placeholder">
             <span class="pb-split__placeholder-art" aria-hidden="true">
@@ -269,6 +272,12 @@
       "id": "image_mobile",
       "label": "t:sections.pb_split.settings.image_mobile.label",
       "info": "t:sections.pb_split.settings.image_mobile.info"
+    },
+    {
+      "type": "text",
+      "id": "image_label",
+      "label": "t:pb.home.settings.image_label.label",
+      "info": "t:pb.home.settings.image_label.info"
     },
     {
       "type": "text",

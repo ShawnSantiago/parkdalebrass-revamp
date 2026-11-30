@@ -1,16 +1,18 @@
-Effective [launch date].
+Effective November 30, 2026.
 
 # Terms of service
 
 These terms apply when you use parkdalebrass.com and when you buy from us there. Please read them before you place an order. You can save or print this page at any time.
 
+Our jewelry isn't on sale yet. The parts of these terms about orders apply from the day it goes on sale.
+
 Nothing in these terms takes away your rights under consumer protection law. If a term here conflicts with that law, the law applies.
 
 ## Who we are
 
-Parkdale Brass is an online jewelry store at parkdalebrass.com, based in Toronto, Ontario. It's run by [legal name], a corporation.
+Parkdale Brass is an online jewelry store at parkdalebrass.com, based in Ontario. It's run by Parkdale Brass Inc., a corporation.
 
-In these terms, "we", "us" and "our" mean [legal name], operating as Parkdale Brass. "You" means the person using the site or placing an order.
+In these terms, "we", "us" and "our" mean Parkdale Brass Inc., operating as Parkdale Brass. "You" means the person using the site or placing an order.
 
 Our store runs on Shopify, which hosts this site and our checkout. Our full contact details are at the end of these terms.
 
@@ -161,9 +163,9 @@ In short:
 
 Our [Returns and exchanges policy](https://parkdalebrass.com/policies/refund-policy) explains what "unworn" and "original packaging" mean, and how to start a return or exchange.
 
-### Orders placed before [launch date]
+### Orders placed before November 30, 2026
 
-Orders placed before [launch date] keep the terms they were sold under, and your rights under the law still apply. For help with one, email us at shawns@parkdalebrass.com, or use our [contact page](https://parkdalebrass.com/pages/contact-us), and include your order number.
+Orders placed before November 30, 2026 keep the terms they were sold under, and your rights under the law still apply. For help with one, email us at shawns@parkdalebrass.com, or use our [contact page](https://parkdalebrass.com/pages/contact-us), and include your order number.
 
 ## Your rights under consumer law
 
@@ -249,9 +251,9 @@ The version in effect when you place an order applies to that order. A later cha
 
 ## Contact us
 
-[legal name], operating as Parkdale Brass
-[premises street address]
-Phone: [business phone]
+Parkdale Brass Inc., operating as Parkdale Brass
+76 Cheever St, Hamilton, Ontario L8L 5R7
+Phone: 647-360-9034
 Email: shawns@parkdalebrass.com
 Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pages/contact-us)
 
@@ -265,6 +267,7 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 
 - Paste only the terms above the line into Shopify Admin → Settings → Policies → Terms of service, after converting the Markdown to HTML. Shopify prints the policy title itself, so drop the H1. Keep the "Effective" line, with the launch date filled in.
 - Fill every `[bracket]`. The terms can't go live with one in it. The ones left are under "Placeholders left".
+- **Coming-soon launch (D-70, 2026-11-29).** The first launch publishes the theme with nothing for sale. One sentence was added under the introduction for that period: "Our jewelry isn't on sale yet. The parts of these terms about orders apply from the day it goes on sale." Take it out, and re-read the whole text, when the jewelry goes on sale. Two sentences aren't literally true until then and were left as they are, because the added sentence covers them: "Each product page gives the piece's finish, its sizes or measurements, and its price" (there are no product pages with prices yet) and "Checkout shows the payment methods available for your order". `[launch date]` is the day the new theme is published (the coming-soon launch): the old products come off sale that day, so "before [launch date]" still means the old orders. The owner confirmed that reading on 2026-11-30 (D-73): the date is November 30, 2026.
 - Under D-55 there's no lawyer sign-off. Every point from this file's former "For the lawyer" list is resolved in "Legal points resolved (D-55)" at the end, with its official source.
 - Saving the policy in Admin is a store change (E-10): back up first and log it in `owner-inputs.md` E (`phase-3-brief.md` §2). The 2019 text is backed up, redacted, at [`backup/2026-11-27/config/policies/TERMS_OF_SERVICE.html`](../backup/2026-11-27/config/policies/TERMS_OF_SERVICE.html). The checklist behind this text is [`requirements.md`](requirements.md). This isn't legal advice.
 - Store links are full `https://parkdalebrass.com/...` URLs, so the repo's docs check doesn't read them as repo paths. They assume Shopify's standard `/policies/…` URLs and the kept `/pages/contact-us` and `/pages/size-guide` pages ([`url-inventory.csv`](../url-inventory.csv); `04` §3; D-46).
@@ -286,7 +289,7 @@ Phase 3 or 5 store changes, not policy text. The terms are only true once they'r
 - **Checkout email box:** "Email me with news and offers" not ticked in advance for Canada (point 18).
 - **Payment:** Shopify's automatic payment capture stays on, so "You pay the full amount … when you place your order" holds; Sezzle and any other instalment option stay off (D-56).
 - **Accounts:** Shop sign-in off (D-56). Phase 4 QA confirms that sign-in uses an emailed one-time code (E-13).
-- **Channels:** jewelry on the Online Store only (D-56). Judge.me reviews off (D-56).
+- **Channels:** jewelry on the Online Store only (D-56). Judge.me is uninstalled before launch, after its reviews are exported (D-70; D-56 had it off in the new theme only).
 - **Free-shipping test:** in a test checkout, $128.99 of jewelry is charged $15.00 and $129.00 ships free, before tax.
 - **Before checkout:** product page service line 1 ([`service-lines.md`](service-lines.md)) and the cart show the $15.00 rate (point 26).
 - **Pages:** `/pages/size-guide` and `/pages/contact-us` carry their approved copy at launch (D-46).
@@ -297,8 +300,8 @@ Only these appear in the terms without brackets.
 
 | Statement | Source |
 | --- | --- |
-| Parkdale Brass, an online jewelry store at parkdalebrass.com, based in Toronto, Ontario; founder not named; no mention of the past product line | B-05, D-44, D-53 |
-| The seller is a corporation: "[legal name], operating as Parkdale Brass" | D-57; point 1 |
+| Parkdale Brass, an online jewelry store at parkdalebrass.com, based in Ontario (the owner's wording, D-73; the premises address in the contact block is in Hamilton, D-70); founder not named; no mention of the past product line | B-05, D-44, D-53, D-70 |
+| The seller is a corporation: "Parkdale Brass Inc., operating as Parkdale Brass" | D-57, D-70; point 1 |
 | Contact email shawns@parkdalebrass.com, for orders, returns, cancellations and safety reports | Owner, 2026-11-27 (`owner-inputs.md` D-03) |
 | The store runs on Shopify; new customer accounts, signed in with a one-time email code | D-01; E-13 (new accounts, owner-confirmed 2026-11-25). The code is Shopify platform behaviour; help.shopify.com didn't load, so Phase 4 QA checks it |
 | Delivery to street addresses in Canada except Quebec; no P.O. boxes; nothing outside Canada | D-44, D-57 |
@@ -328,14 +331,17 @@ Only these appear in the terms without brackets.
 
 | Placeholder | Needed from | Why |
 | --- | --- | --- |
-| `[launch date]` (3 times) | Owner | The effective date, and the legacy-orders heading and line (D-06) |
-| `[legal name]` (3 times) | Owner | The corporation's exact legal name (O. Reg. 17/05 s. 32 item 1; Business Names Act s. 2(6); point 1) |
-| `[premises street address]` | Owner | The full street address, with postal code, of the premises the business operates from (not a P.O. box). It's also where statutory returns go (point 2) |
-| `[business phone]` | Owner | O. Reg. 17/05 s. 32 item 2 |
+| None (2026-11-30) | | |
+
+**Status 2026-11-30: READY to paste for the coming-soon launch.** No bracket is left above the line.
+
+Filled on 2026-11-30 (owner, D-73): `[launch date]` is **November 30, 2026** and `[business phone]` is **647-360-9034**. "Who we are" now reads "based in Ontario" (the owner's wording, D-73), not "based in Hamilton, Ontario"; the contact block keeps the Cheever St address. The owner confirmed "Parkdale Brass Inc., operating as Parkdale Brass".
+
+Filled on 2026-11-29 (owner, D-70): the legal name is **Parkdale Brass Inc.** and the premises street address is **76 Cheever St, Hamilton, Ontario L8L 5R7**. It's also where statutory returns go (point 2).
 
 ### Still open for the owner (no placeholder needed)
 
-1. **Business name.** If the corporation's legal name isn't exactly "Parkdale Brass", it must register "Parkdale Brass" before trading under it, and show both names on the order confirmation (point 1).
+1. **Business name.** The legal name is Parkdale Brass Inc. (owner, 2026-11-29, D-70), which isn't exactly "Parkdale Brass". Please confirm that "Parkdale Brass" is registered as its business name. The order confirmation shows both names (point 1).
 2. **A lower correct price.** If a price mistake turns out in the buyer's favour, would you refund the difference? The terms say nothing, so the buyer pays the price they agreed to (point 4).
 3. **Shorter refund times.** The terms refund within 15 days when the store cancels, or when a buyer doesn't reply about a mistake. You can shorten either, for example to 5 business days as in D-54, but not lengthen them (points 4 and 5).
 4. **Another reason to cancel**, for example a limit on how many of one piece a person can buy. It would have to be added before launch (point 5).
@@ -361,8 +367,8 @@ The 2019 terms are Shopify's 2019 template, unchanged. This text keeps its broad
 
 Each point from this file's former "For the lawyer" list, with the matching items in [`README.md`](README.md) "Questions for the lawyer" (R = README item). "Verified" means the agent read the cited section on the official site on 2026-11-27. The versions read: on e-Laws, the Consumer Protection Act, 2002 (CPA) consolidated from 2025-12-11, O. Reg. 17/05 from 2026-06-10 (last amended by O. Reg. 173/26), the Sale of Goods Act (SGA) from 1994-12-09, the Business Names Act from 2021-10-19, the Electronic Commerce Act, 2000 from 2020-05-15, the Age of Majority and Accountability Act from 2007-07-25, the Courts of Justice Act from 2025-12-11 and the Consumer Protection Act, 2023; on Justice Laws, the Competition Act, CASL, the Canada Consumer Product Safety Act (CCPSA) and SOR/2018-82, all current to 2026-11-12; on LégisQuébec, the English versions of the Charter of the French Language and Quebec's Consumer Protection Act. Where the law was unclear, the reading that protects the customer more was applied, with no business promise or cost beyond the owner's decisions. This isn't legal advice.
 
-1. **Who the supplier is (R4).** *Point:* must the legal name appear, and does the Business Names Act require it on the terms and order confirmations? *Applied:* the seller is a corporation (D-57), so the legal name is the company's and B-05 (founder not named) isn't affected. "Who we are" says the store is run by "[legal name], a corporation", "we" means "[legal name], operating as Parkdale Brass", and the contact block opens the same way. A corporation may trade under another name only once it's registered, and must then show both names on all contracts, invoices and orders for goods, so the order confirmation carries both (store follow-up; owner item 1). *Source:* [O. Reg. 17/05](https://www.ontario.ca/laws/regulation/050017) s. 32 items 1 and 2, **verified**; [Business Names Act](https://www.ontario.ca/laws/statute/90b17) s. 2(1) and s. 2(6), **verified**.
-2. **Address and phone (R5).** *Point:* is a P.O. box enough for "the address of the premises"? *Applied:* no. The contact block uses `[premises street address]` and `[business phone]`. The regulation asks for "the address of the premises from which the supplier conducts business", and reading a P.O. box as not enough is the protective reading (it doesn't say so in terms). The CASL mailing address, where a P.O. box is fine, isn't needed in the terms: it belongs in the consent line and in marketing emails. Statutory returns go to the address in the agreement, so the premises address must be one that can receive parcels, or the store gives a return address. *Source:* O. Reg. 17/05 s. 32 item 2 and s. 78 ("supplier's address"), **verified**; [CPA](https://www.ontario.ca/laws/statute/02c30) s. 92(5), **verified**. The CRTC bulletin on P.O. boxes (crtc.gc.ca) isn't among this session's official sources: **not verified**, not relied on.
+1. **Who the supplier is (R4).** *Point:* must the legal name appear, and does the Business Names Act require it on the terms and order confirmations? *Applied:* the seller is a corporation (D-57), so the legal name is the company's and B-05 (founder not named) isn't affected. "Who we are" says the store is run by "Parkdale Brass Inc., a corporation", "we" means "Parkdale Brass Inc., operating as Parkdale Brass" (filled 2026-11-29, D-70), and the contact block opens the same way. A corporation may trade under another name only once it's registered, and must then show both names on all contracts, invoices and orders for goods, so the order confirmation carries both (store follow-up; owner item 1). *Source:* [O. Reg. 17/05](https://www.ontario.ca/laws/regulation/050017) s. 32 items 1 and 2, **verified**; [Business Names Act](https://www.ontario.ca/laws/statute/90b17) s. 2(1) and s. 2(6), **verified**.
+2. **Address and phone (R5).** *Point:* is a P.O. box enough for "the address of the premises"? *Applied:* no. The contact block uses the premises street address (76 Cheever St, Hamilton, Ontario L8L 5R7, filled 2026-11-29, D-70) and `[business phone]`. The regulation asks for "the address of the premises from which the supplier conducts business", and reading a P.O. box as not enough is the protective reading (it doesn't say so in terms). The CASL mailing address, where a P.O. box is fine, isn't needed in the terms: it belongs in the consent line and in marketing emails. Statutory returns go to the address in the agreement, so the premises address must be one that can receive parcels, or the store gives a return address. *Source:* O. Reg. 17/05 s. 32 item 2 and s. 78 ("supplier's address"), **verified**; [CPA](https://www.ontario.ca/laws/statute/02c30) s. 92(5), **verified**. The CRTC bulletin on P.O. boxes (crtc.gc.ca) isn't among this session's official sources: **not verified**, not relied on.
 3. **Disclosure and the copy of the agreement (R8).** *Point:* do this page, the linked policies, Shopify's review step and the order confirmation meet the internet-agreement rules? *Applied:* kept "You can save or print this page" (disclosure the buyer can retain and print), the review step where the buyer can correct details or leave (the express chance to accept, decline or correct immediately before ordering), and the order confirmation as the copy. Step 5 now lists what the copy must contain: the s. 32 information, the buyer's name and the date of the agreement. That's only true once the confirmation template is edited (store follow-up). Email to the buyer's address is a permitted way to deliver it. The `[time: …]` bracket is gone: the copy is due within 15 days, and the buyer's remedy if it isn't sent (cancel within 30 days) is in "Your rights". The `[final checkout button label]` bracket is gone: "the final button at checkout" stays true whatever Shopify labels it. The Electronic Commerce Act's error rule (an electronic transaction isn't enforceable against an individual who made a material error the electronic agent gave no chance to prevent or correct, and who notifies promptly) is why the review step is described; the text adds nothing to it. The product page's "Shipping & returns" tab should state the key restrictions before purchase (store follow-up, as in Returns point 9). *Source:* CPA s. 5, s. 37, s. 38(1)–(3), s. 39, s. 40(1)–(2), **verified**; O. Reg. 17/05 s. 31, s. 32, s. 33(1)–(3), **verified**; [Electronic Commerce Act, 2000](https://www.ontario.ca/laws/statute/00e17) ss. 19–21, **verified**.
 4. **When the agreement is formed, and pricing errors (R9).** *Point:* agreement at confirmation or at shipping, and is the mistakes process fair? *Applied:* kept "Our agreement for your order starts when we send the order confirmation" (bracket removed). It's the moment the buyer gets the copy, and it protects the buyer more than acceptance at shipping. The mistakes process stays: the store contacts the buyer and doesn't ship until they choose; it never charges more without agreement; the buyer can cancel for a full refund. Changing the price of a placed order is an amendment, which needs the buyer's explicit agreement and an updated copy, and can't take away rights already acquired. Telling a buyer they must pay a corrected higher price would misstate their obligations. Two changes: the "If the correct price is lower" bullet is removed, because refunding the difference is a cost the owner hasn't decided, and without it the buyer pays the price they agreed to (owner item 2); the `[number of days]` bracket is replaced by "If you don't reply, we cancel the order and refund everything you paid within 15 days after we contacted you". That uses the law's own 15-day refund period instead of inventing a new one, so a buyer who doesn't answer never waits longer for the money than the law allows after a cancellation. Quebec's price rule no longer arises (point 17). Option consommateurs' report and the Gowling article aren't official sources: not relied on. *Source:* CPA s. 11, s. 14(1), s. 14(2) para. 13, s. 15(2)(e), s. 17(1), **verified**; O. Reg. 17/05 s. 41(1) para. 3, s. 41(2), (4), (5) and s. 79(1), **verified**.
 5. **The store's cancellation grounds and refund timing (R10).** *Point:* is the closed list fair, and how fast is the refund? *Applied:* kept the closed list and removed the `[any other reason]` bracket. An open-ended ground would bring back the 2019 "refuse service for any reason", and a term that is excessively one-sided can be unconscionable. The address ground now names P.O. boxes, since the store doesn't deliver to them (D-57) and checkout may not stop them, and it applies only if the buyer doesn't give a street address. The `[refund timing]` bracket is replaced by "within 15 days after we cancel", to the original payment method. The law sets no period for a refund when the supplier cancels. Fifteen days is the period it sets when the consumer cancels, and the one the Shipping policy uses for a refund on a lost parcel. The owner may shorten it, never lengthen it (owner item 3). *Source:* CPA s. 14(2) para. 13, s. 15(2)(e), s. 17(1), **verified**; O. Reg. 17/05 s. 79(1), **verified**. The Internet Sales Contract Harmonization Template (ised-isde.canada.ca) wasn't read: **not verified**, not relied on.

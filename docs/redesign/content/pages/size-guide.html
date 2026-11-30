@@ -1,0 +1,129 @@
+<!--
+  Page: size-guide ("Size Guide", /pages/size-guide, template page.size-guide)
+  Date: 2026-11-28
+  Status: draft body for the owner's "Update content pages" request. Body HTML only; paste below this comment.
+  This body also shows in the product page size-guide dialog (D-23, D-66), so it is compact and starts
+  with the ring table.
+
+  What the template already renders around this body (not repeated here):
+  - H1 title and diamond (pb-page head).
+  - Two template blocks after the body, "How to measure" (text) and a cuffs and chains table (html).
+    Both still hold [bracketed placeholders], so the live theme hides them. This body replaces them;
+    see "Template follow-up" below.
+
+  Sources for every fact
+  - The Brockton signet ring comes in whole US/CA sizes 5 to 13, no half sizes: D-44;
+    product-data/the-brockton-signet.md.
+  - Ring chart (inner diameter and circumference, mm, sizes 5 to 13): the standard US/Canadian ring size
+    scale, not owner-measured data. Values are from product-data/recommendations-2026-11-27.md §3
+    (diameter = 11.63 mm + 0.8128 mm per size; circumference = diameter × pi; rounded to 0.1 mm), checked
+    there against published charts (Michael Hill Canada, Aquamarise) to 0.1 mm. Recomputed for this file
+    on 2026-11-28; all nine rows match. Labelled in the body as the standard chart and as a guide.
+  - US and Canadian sizes use the same scale: recommendations-2026-11-27.md §3.
+  - Measuring methods (inner diameter of a ring that fits; paper strip or string around the finger;
+    measure at the end of the day, when hands are warm; check the knuckle): general sizing advice, no
+    claim about our pieces.
+  - "Between two sizes, try the larger first": common general advice, worded as a suggestion; not a tested
+    fit statement for The Brockton (fit per size is C-04, still open).
+  - Review 2026-11-28: chart rows recomputed (all nine match). A web search found published charts that
+    agree on sizes 5, 6 and 7 (diameter and circumference: Target, RockLove), 8 (Pascal Design), 10, 11
+    and 12 (diameters). Size 9's diameter is 18.945 mm before rounding, so charts print 18.9 or 19.0;
+    no result showed size 13 directly (22.2 / 69.7 follows from the scale: 0.8128 mm per size). The
+    chart pages themselves could not be opened from this session (hosts not allowed), so the owner or a
+    later agent should read two charts row by row before this goes live.
+  - Exchange wording checked against D-44, D-53, D-57, D-68 and policies/returns-and-exchanges.md
+    ("within 30 days of delivery" is the policy's wording).
+  - No resizing; one free size exchange per ring order within 30 days of delivery; unworn, in original
+    packaging; prepaid label: D-44, D-53, D-02 (owner-inputs.md). Exchange parcels ship free both ways:
+    D-57.
+  - The Bellwoods pendant: 20 in / 50.8 cm chain with a ring at 18 in / 45.7 cm, lobster clasp: D-44;
+    product-data/the-bellwoods-pendant.md. "Fasten at either length" follows from the clasp and the
+    extra ring.
+  - Signet ring and pendant as the first pieces: D-39, D-40, D-41.
+  - Prelaunch, nothing for sale; call to action is the launch list (/#signup): 04 §1 announcement copy.
+  - Section outline (how to measure; tables; validated data only): 02-design-spec.md §7.
+  - No pipes or legacy line: D-39, D-44. No banned phrases or claims: 04 §1.
+
+  Waiting on owner facts (left out of the body, not published as placeholders)
+  - C-04: measured inner diameter of each Brockton size on samples, and the tested fit per size
+    (whether it runs snug, true or loose). Until then the chart is the standard scale only, and there is
+    no fit note such as "signets fit snug".
+  - C-04: Brockton dimensions (face height and width, band width and thickness, weight).
+  - C-04: Bellwoods pendant dimensions (height, width, depth) and the chain's width and style.
+  - Whether a printable ring sizer will be offered (recommendations §3 suggests one); not mentioned.
+  - Whether the maker can resize a Brockton (supplier-brief question); the body states the decided
+    policy, no resizing.
+  - G-25: supplier not chosen yet; it blocks C-04.
+  - Cuffs and other chain lengths: no verified product or data, so no cuff section.
+
+  Template follow-up (not done here; this task writes only this file)
+  - templates/page.size-guide.json still has the "measure" and "tables" blocks with cuff and chain
+    placeholders. Remove them, or leave them hidden, when this body goes on the page. If the "measure"
+    block is ever filled, drop the "How to measure your ring size" section here to avoid a repeat.
+-->
+<h2>Ring sizes</h2>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">US / Canada size</th>
+      <th scope="col">Inner diameter</th>
+      <th scope="col">Inner circumference</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">5</th><td>15.7 mm</td><td>49.3 mm</td></tr>
+    <tr><th scope="row">6</th><td>16.5 mm</td><td>51.9 mm</td></tr>
+    <tr><th scope="row">7</th><td>17.3 mm</td><td>54.4 mm</td></tr>
+    <tr><th scope="row">8</th><td>18.1 mm</td><td>57.0 mm</td></tr>
+    <tr><th scope="row">9</th><td>18.9 mm</td><td>59.5 mm</td></tr>
+    <tr><th scope="row">10</th><td>19.8 mm</td><td>62.1 mm</td></tr>
+    <tr><th scope="row">11</th><td>20.6 mm</td><td>64.6 mm</td></tr>
+    <tr><th scope="row">12</th><td>21.4 mm</td><td>67.2 mm</td></tr>
+    <tr><th scope="row">13</th><td>22.2 mm</td><td>69.7 mm</td></tr>
+  </tbody>
+</table>
+<p>This is the standard US and Canadian ring size chart, rounded to 0.1 mm. It isn't a measurement of our rings. Use it as a guide: charts differ slightly from one jeweller to the next.</p>
+<p>The Brockton signet ring will come in whole sizes 5 to 13. There are no half sizes.</p>
+
+<h2>How to measure your ring size</h2>
+<h3>With a ring that fits</h3>
+<ol>
+  <li>Pick a ring that fits the finger you'll wear The Brockton on.</li>
+  <li>Measure straight across the inside of the ring, edge to edge, in millimetres.</li>
+  <li>Find the closest inner diameter in the chart.</li>
+</ol>
+<h3>With a strip of paper or string</h3>
+<ol>
+  <li>Wrap a narrow strip of paper, or a piece of string that doesn't stretch, around the base of your finger. Keep it snug, not tight.</li>
+  <li>Mark where the end meets the strip.</li>
+  <li>Lay it flat and measure to the mark in millimetres.</li>
+  <li>Find the closest inner circumference in the chart.</li>
+</ol>
+<ul>
+  <li>Measure at the end of the day, when your hands are warm. Fingers are smaller when they're cold.</li>
+  <li>Check that the size slides over your knuckle.</li>
+  <li>Measure two or three times and use the number you get most often.</li>
+  <li>If you're between two sizes, try the larger one first.</li>
+</ul>
+
+<h2>If the size isn't right</h2>
+<p>We won't resize The Brockton. Each order with a ring will include one free size exchange within 30 days of delivery. The ring needs to be unworn and in its original packaging. We'll send a prepaid return label and ship the new size free.</p>
+
+<h2>Chain length</h2>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Chain</th>
+      <th scope="col">Inches</th>
+      <th scope="col">Centimetres</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Full length</th><td>20 in</td><td>50.8 cm</td></tr>
+    <tr><th scope="row">Shorter length, at the extra ring</th><td>18 in</td><td>45.7 cm</td></tr>
+  </tbody>
+</table>
+<p>The Bellwoods pendant will come on one chain with a lobster clasp. Fasten it at the end for 20 in, or at the extra ring for 18 in.</p>
+<p>To see where each length sits on you, cut a piece of string to that length and wear it like a chain.</p>
+
+<p>Our first pieces aren't on sale yet. <a href="/#signup">Join the launch list</a> to hear when they are.</p>

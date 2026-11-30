@@ -70,6 +70,9 @@
                         loading: 'lazy',
                         alt: ''
                     }}
+                    {%- if block.settings.image_label != blank -%}
+                      <span class="pb-image-label" aria-hidden="true">{{ block.settings.image_label | escape }}</span>
+                    {%- endif -%}
                   {%- else -%}
                     <span class="pb-placeholder pb-tile__placeholder" aria-hidden="true">
                       {{- 'image' | placeholder_svg_tag: 'placeholder-svg' -}}
@@ -205,6 +208,12 @@
           "id": "image",
           "label": "t:pb.home.settings.image.label",
           "info": "t:sections.pb_category_tiles.blocks.collection.settings.image.info"
+        },
+        {
+          "type": "text",
+          "id": "image_label",
+          "label": "t:pb.home.settings.image_label.label",
+          "info": "t:pb.home.settings.image_label.info"
         }
       ]
     }

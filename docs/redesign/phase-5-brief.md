@@ -2,6 +2,7 @@
 
 **For:** the AI agent (or developer) running launch day **with the owner present**, then the four weeks after.
 **Goal:** switch parkdalebrass.com from the Craft pipe store to the Archive jewelry store in one controlled session: everything backed up, every step approved, every step verified, and a tested way back.
+**Coming-soon launch first (D-70):** the first launch publishes the theme in its prelaunch configuration, with nothing for sale. It has its own runbook, [`coming-soon-runbook.md`](coming-soon-runbook.md). This brief is the later transactional launch and is unchanged by it, except as noted on the Photography gate.
 **Hard rule:** **nothing in this brief runs without the owner present and the go/no-go passed.** Publishing the theme needs F-04 signed. If the owner leaves, stop at the next safe checkpoint (§4).
 
 ---
@@ -16,7 +17,7 @@
 | Policies ready | D-01 to D-06, E-10 | Approved text ready to paste |
 | Consent wording | D-03 | In the theme's newsletter section |
 | Selling plan | F-05 | The store is on a paid plan, not *Pause and Build*, so checkout works (owner, billing) |
-| Photography | C-09, C-10, D-52 | Every `pb-*` image is set to **approved photography**, so no placeholder art or "Placeholder · …" art-direction note shows on the storefront. **No `pb-standin-*` image is set anywhere** (search the theme's templates and section groups for `pb-standin`), and, with the owner told first, the 12 stand-in Files and the 12 temporary `assets/pb-standin-*.jpg` theme assets are deleted (`changes/E-16.md` §4) |
+| Photography | C-09, C-10, D-52 | Every `pb-*` image is set to **approved photography**, so no placeholder art or "Placeholder · …" art-direction note shows on the storefront. **No `pb-standin-*` image is set anywhere** (search the theme's templates and section groups for `pb-standin`), and, with the owner told first, the 12 stand-in Files and the 12 temporary `assets/pb-standin-*.jpg` theme assets are deleted (`changes/E-16.md` §4). **D-70 amends this gate for the coming-soon launch only:** labelled concept renders are allowed live there, each with its "Concept render" label ([`coming-soon-runbook.md`](coming-soon-runbook.md) gate 6). For the transactional launch this gate applies in full |
 | Timing | Owner | A low-traffic window, at least 2 hours free, no promotions or emails scheduled |
 | Change freeze | Owner | No other Admin or app changes during the window |
 | Access | Owner + agent | Admin access for each step; the CLI only if publishing that way |
@@ -57,7 +58,7 @@ Record each step in `docs/redesign/launch-log.md` (time, who, result, evidence) 
 ### Step 3 · Make the jewelry visible (E-05, E-02, E-03)
 1. Set the launch products to **Active** and publish them to **Online Store** (other channels in step 8).
 2. The four collections (`jewelry`, `bracelets`, `necklaces`, `rings`) are already on Online Store, noindexed (NAV-01, D-46). Remove their `seo.hidden` metafield now. Publish them to other channels only as the owner names them (step 8).
-3. The four content pages are already published with a holding line and `seo.hidden` (NAV-01, D-46). Replace each holding line with its **approved** copy (B-05, with no bracketed placeholder left), check `templateSuffix` (D-42), then remove `seo.hidden`.
+3. The four content pages are already published with a holding line and `seo.hidden` (NAV-01, D-46). Since 2026-11-28 (E-19, [`changes/E-19.md`](changes/E-19.md)) each body holds reviewed prelaunch copy in place of the holding line. Re-read each body against the facts verified by then (E-19 §5 lists what is still waiting on the owner) and change the prelaunch wording, with no bracketed placeholder left, check `templateSuffix` (D-42), then remove `seo.hidden`.
 4. Check in the new theme's preview that home, collection and product pages now show real products.
 
 From here the jewelry URLs are public. The old Craft theme is still live, so the window between here and step 5 should be minutes.

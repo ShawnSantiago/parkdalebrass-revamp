@@ -1088,6 +1088,55 @@ modal-dialog.product-popup-modal {
   margin-bottom: 0;
 }
 
+/* The body is a long-form page (the Size Guide: subheads, lists, two tables), so it carries .pb-prose
+   (component-pb-prose.css). Its subheads sit under the 24px dialog title, so they step down one level from the
+   page scale: an h2 is a 20px Cormorant subhead, an h3 and below the prose legend (Inter 600 13, caps). */
+.product-popup-modal .pb-prose {
+  --pb-prose-gap: 1.6rem;
+  --pb-prose-space: 2.4rem;
+  font-size: 1.6rem;
+}
+
+.product-popup-modal .pb-prose :is(h1, h2) {
+  margin: 3.2rem 0 1.2rem;
+  font-family: var(--pb-serif);
+  font-weight: 600;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.product-popup-modal .pb-prose :is(h3, h4, h5, h6) {
+  margin: 2.4rem 0 1rem;
+  font-family: var(--font-body-family);
+  font-weight: 600;
+  font-size: 1.3rem;
+  line-height: 1.3;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.product-popup-modal .pb-prose :is(h1, h2, h3, h4, h5, h6):first-child {
+  margin-top: 0;
+}
+
+/* Tables (02 §7, pb-theme.css): Dawn turns each popup table into its own nowrap scroller under 750px
+   (section-main-product.css), which no keyboard can reach. Here a table stays a table and wraps as on the Size
+   Guide page; snippets/pb-table-wrap.liquid puts it in a named, focusable region that scrolls sideways inside
+   the panel only if it still can't fit. */
+.product-popup-modal .product-popup-modal__content-info table {
+  display: table;
+  max-width: none;
+  margin: 0;
+  overflow: visible;
+  white-space: normal;
+}
+
+/* The scrolling body clips anything outside it, so the region's focus ring is drawn inside its own edge
+   (!important because the global ring in pb-theme.css sets its offset that way). */
+.product-popup-modal .pb-page__table:focus-visible {
+  outline-offset: -2px !important;
+}
+
 /* Both closes: 44px, onyx, a 1px rule-strong border (gold on hover), radius 2 and an 18px gold cross (02 §1.4,
    §6.5). The lightbox close keeps Dawn's place in the top corner. */
 .product-popup-modal .product-popup-modal__toggle,

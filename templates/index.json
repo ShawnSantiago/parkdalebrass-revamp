@@ -16,7 +16,8 @@
         "padding_top": 0,
         "padding_bottom": 0,
         "image": "shopify://shop_images/pb-standin-hero-desktop.jpg",
-        "image_mobile": "shopify://shop_images/pb-standin-hero-mobile.jpg"
+        "image_mobile": "shopify://shop_images/pb-standin-hero-mobile.jpg",
+        "image_label": "Concept render"
       }
     },
     "pb_categories": {
@@ -27,7 +28,8 @@
           "settings": {
             "collection": "bracelets",
             "label": "Bracelets",
-            "image": "shopify://shop_images/pb-standin-concept-junction.jpg"
+            "image": "shopify://shop_images/pb-standin-concept-junction.jpg",
+            "image_label": "Concept render"
           }
         },
         "necklaces": {
@@ -35,7 +37,8 @@
           "settings": {
             "collection": "necklaces",
             "label": "Necklaces",
-            "image": "shopify://shop_images/pb-standin-concept-bellwoods.jpg"
+            "image": "shopify://shop_images/pb-standin-concept-bellwoods.jpg",
+            "image_label": "Concept render"
           }
         },
         "rings": {
@@ -43,7 +46,8 @@
           "settings": {
             "collection": "rings",
             "label": "Rings",
-            "image": "shopify://shop_images/pb-standin-concept-brockton.jpg"
+            "image": "shopify://shop_images/pb-standin-concept-brockton.jpg",
+            "image_label": "Concept render"
           }
         }
       },
@@ -72,7 +76,8 @@
             "name": "The Junction",
             "descriptor": "Open cuff",
             "link": "",
-            "image": "shopify://shop_images/pb-standin-concept-junction.jpg"
+            "image": "shopify://shop_images/pb-standin-concept-junction.jpg",
+            "image_label": "Concept render"
           }
         },
         "concept_bellwoods": {
@@ -81,7 +86,8 @@
             "name": "The Bellwoods",
             "descriptor": "Pendant",
             "link": "",
-            "image": "shopify://shop_images/pb-standin-concept-bellwoods.jpg"
+            "image": "shopify://shop_images/pb-standin-concept-bellwoods.jpg",
+            "image_label": "Concept render"
           }
         },
         "concept_brockton": {
@@ -90,7 +96,8 @@
             "name": "The Brockton",
             "descriptor": "Signet ring",
             "link": "",
-            "image": "shopify://shop_images/pb-standin-concept-brockton.jpg"
+            "image": "shopify://shop_images/pb-standin-concept-brockton.jpg",
+            "image_label": "Concept render"
           }
         },
         "concept_lansdowne": {
@@ -99,7 +106,8 @@
             "name": "The Lansdowne",
             "descriptor": "Textured band",
             "link": "",
-            "image": "shopify://shop_images/pb-standin-concept-lansdowne.jpg"
+            "image": "shopify://shop_images/pb-standin-concept-lansdowne.jpg",
+            "image_label": "Concept render"
           }
         }
       },
@@ -141,7 +149,8 @@
         "button_link": "/pages/why-brass",
         "padding_top": 120,
         "padding_bottom": 0,
-        "image": "shopify://shop_images/pb-standin-material-macro.jpg"
+        "image": "shopify://shop_images/pb-standin-material-macro.jpg",
+        "image_label": "Concept render"
       }
     },
     "editorial": {
@@ -156,7 +165,8 @@
         "padding_top": 120,
         "padding_bottom": 0,
         "image": "shopify://shop_images/pb-standin-editorial-desktop.jpg",
-        "image_mobile": "shopify://shop_images/pb-standin-editorial-mobile.jpg"
+        "image_mobile": "shopify://shop_images/pb-standin-editorial-mobile.jpg",
+        "image_label": "Concept render"
       }
     },
     "story": {
@@ -178,7 +188,8 @@
         "padding_top": 88,
         "padding_bottom": 0,
         "padding_top_mobile": 48,
-        "image": "shopify://shop_images/pb-standin-story.jpg"
+        "image": "shopify://shop_images/pb-standin-story.jpg",
+        "image_label": "Concept render"
       }
     },
     "journal": {
@@ -238,7 +249,7 @@
         "heading": "The next chapter.",
         "text": "Get collection news and new release updates.",
         "button_label": "Notify me",
-        "consent": "",
+        "consent": "<p>By subscribing, you agree to get emails from Parkdale Brass about new collections and releases. You can unsubscribe at any time. Parkdale Brass Inc., 76 Cheever St, Hamilton, ON L8L 5R7 · Contact: shawns@parkdalebrass.com · <a href=\"/policies/privacy-policy\">Privacy policy</a></p>",
         "color_scheme": "scheme-3",
         "padding_top": 128,
         "padding_bottom": 120,

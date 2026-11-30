@@ -2,7 +2,9 @@
 
 **Status:** working draft, 2026-11-27. It isn't legal advice. It's the ground the four policy drafts (shipping, returns and exchanges, privacy, terms of service) are built on, and the owner's lawyer checks it before sign-off (owner-inputs D-05, D-53).
 
-**Scope:** Parkdale Brass, an online store at parkdalebrass.com, based in Toronto, Ontario. It sells brass jewelry to consumers anywhere in Canada (Canada only at launch, D-44) in CAD, on Shopify.
+**Update, 2026-11-29 (D-70):** the seller is Parkdale Brass Inc., at 76 Cheever St, Hamilton, Ontario L8L 5R7; the payment processor is Shopify Payments; Judge.me is uninstalled; the first launch is a coming-soon launch with nothing for sale. The tables below are the 2026-11-27 working draft and weren't rewritten.
+
+**Scope:** Parkdale Brass, an online store at parkdalebrass.com, based in Hamilton, Ontario (the brand began in Toronto in 2019). It sells brass jewelry to consumers anywhere in Canada (Canada only at launch, D-44) in CAD, on Shopify.
 
 **How to read the table:**
 - **Policy** says which text must carry the rule: `shipping`, `returns`, `privacy`, `terms`, `consent` (newsletter and email) or `checkout/theme` (checkout, order emails, product pages or store settings rather than a policy page).
@@ -27,7 +29,7 @@ Only these may appear in the policies as fact. Everything else is a `[bracketed 
 
 | Fact | Source |
 | --- | --- |
-| Business name Parkdale Brass, online store at parkdalebrass.com, based in Toronto, Ontario, Est. 2019 | B-05 (approved 2026-11-27), D-53 |
+| Business name Parkdale Brass, online store at parkdalebrass.com, Est. 2019 in Toronto; the business premises are in Hamilton, Ontario | B-05 (approved 2026-11-27), D-53, D-70 |
 | The founder isn't named, and the past product line isn't mentioned in customer-facing text | B-05, D-44, D-53 |
 | Launch products: The Brockton (signet ring) and The Bellwoods (pendant), each in Raw brass and Chrome (plated) | D-39, D-44 |
 | The Brockton comes in whole US/CA sizes 5 to 13, with no half sizes. No resizing. | D-44 |

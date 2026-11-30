@@ -127,6 +127,9 @@
                         sizes: '(min-width: 750px) 680px, calc(100vw - 58px)',
                         loading: 'lazy'
                     }}
+                    {%- if block.settings.image_label != blank -%}
+                      <span class="pb-image-label" aria-hidden="true">{{ block.settings.image_label | escape }}</span>
+                    {%- endif -%}
                   {%- else -%}
                     <div class="pb-placeholder pb-page__placeholder">
                       <span class="pb-page__placeholder-art" aria-hidden="true">
@@ -352,6 +355,12 @@
           "id": "image",
           "label": "t:sections.pb_page.blocks.image.settings.image.label",
           "info": "t:sections.pb_page.blocks.image.settings.image.info"
+        },
+        {
+          "type": "text",
+          "id": "image_label",
+          "label": "t:pb.home.settings.image_label.label",
+          "info": "t:pb.home.settings.image_label.info"
         },
         {
           "type": "text",
