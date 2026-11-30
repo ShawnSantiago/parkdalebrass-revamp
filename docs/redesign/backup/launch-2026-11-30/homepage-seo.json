@@ -1,0 +1,28 @@
+{
+ "exportedAt": "2026-11-30",
+ "readAtUtc": "2026-11-30, between 15:00Z and 15:07Z",
+ "source": "Shopify Admin GraphQL API via the Shopify connector (graphql_query, read-only; no mutations), parkdale-brass.myshopify.com; live homepage <head> read in a headless browser (Playwright) at 2026-11-30T15:06Z",
+ "notes": [
+  "The Admin API exposes the homepage meta description as shop.description; there is no separate homepage-title field, and the shop metafields global.title_tag and global.description_tag are both null. Whether the Preferences title is blank or \"Parkdale Brass\" can't be told from the API: the owner's screenshot of Online Store > Preferences is the record of that (and of the social sharing image).",
+  "Unchanged since the 2026-11-27 backup. Step 6 (owner, in Preferences) replaces title and description; rollback restores the values below."
+ ],
+ "api": {
+  "shopName": "Parkdale Brass",
+  "metaDescription": "Parkdale Brass provides high quality, sleek, and 20th century inspired smoking pipes that are rugged and can withstand the ups and downs of day-to-day life. Driven by the desire to pay homage to the style and quality of smoke wear of the past, we create pipes with attention to detail and subtle sophistication.",
+  "metafield_global_title_tag": null,
+  "metafield_global_description_tag": null
+ },
+ "liveHomepageHead": {
+  "status": 200,
+  "finalUrl": "https://parkdalebrass.com/",
+  "title": "Parkdale Brass",
+  "metaDescription": "Parkdale Brass provides high quality, sleek, and 20th century inspired smoking pipes that are rugged and can withstand the ups and downs of day-to-day life. Driven by the desire to pay homage to the style and quality of smoke wear of the past, we create pipes with attention to detail and subtle sophistication.",
+  "ogTitle": "Parkdale Brass",
+  "ogDescription": "Parkdale Brass provides high quality, sleek, and 20th century inspired smoking pipes that are rugged and can withstand the ups and downs of day-to-day life. Driven by the desire to pay homage to the style and quality of smoke wear of the past, we create pipes with attention to detail and subtle sophistication.",
+  "ogImage": null,
+  "canonical": "https://parkdalebrass.com/",
+  "themeId": 168071168322,
+  "themeName": "Craft 14.0.0 | 24 - 05 - 13"
+ },
+ "liveMatchesApi": true
+}

@@ -1,4 +1,4 @@
-Effective [launch date].
+Effective November 30, 2026.
 
 # Shipping policy
 
@@ -38,7 +38,7 @@ Your order ships within Canada, so you won't pay customs duties, import taxes or
 
 ## Carrier and tracking
 
-We ship every order by Canada Post [Canada Post service], with tracking. Parcels travel by [method of transport].
+We ship every order by Canada Post, with tracking.
 
 When your order ships, we email you its tracking number.
 
@@ -104,7 +104,7 @@ This time limit doesn't shorten your rights under the law. The jewelry you buy m
 
 How to start a return or exchange is explained in our [Returns and exchanges policy](https://parkdalebrass.com/policies/refund-policy).
 
-Orders placed before [launch date] keep the terms they were sold under, and your rights under the law still apply. For help with one, email us at shawns@parkdalebrass.com, or use our [contact page](https://parkdalebrass.com/pages/contact-us), and include your order number.
+Orders placed before November 30, 2026 keep the terms they were sold under, and your rights under the law still apply. For help with one, email us at shawns@parkdalebrass.com, or use our [contact page](https://parkdalebrass.com/pages/contact-us), and include your order number.
 
 ## Your rights
 
@@ -120,7 +120,7 @@ Questions about shipping? Contact us:
 
 Parkdale Brass Inc., operating as Parkdale Brass
 76 Cheever St, Hamilton, Ontario L8L 5R7
-Phone: [business phone]
+Phone: 647-360-9034
 Email: shawns@parkdalebrass.com
 Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pages/contact-us)
 
@@ -130,7 +130,7 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 
 **How to use this file:** paste only the policy above the line into Shopify Admin → Settings → Policies → Shipping policy, after converting the Markdown to HTML. Shopify prints the policy title itself, so drop the H1. Keep the "Effective" line, with the launch date filled in. Every `[bracketed]` item must be filled first: the policy can't go live with one in it. Under D-55 there's no lawyer sign-off; every legal point is resolved below, with its official source. Saving the policy in Admin is a store change: back up first and log it in `owner-inputs.md` E (`phase-3-brief.md` §2). The 2019 text is backed up at [`backup/2026-11-27/config/policies/SHIPPING_POLICY.html`](../backup/2026-11-27/config/policies/SHIPPING_POLICY.html). This isn't legal advice.
 
-**Coming-soon launch (D-70, 2026-11-29).** The first launch publishes the theme with nothing for sale. One sentence was added under the introduction for that period: "Our jewelry isn't on sale yet. This policy applies to orders from the day it goes on sale." Take it out, and re-read the whole text, when the jewelry goes on sale. `[launch date]` is the day the new theme is published (the coming-soon launch): the old products come off sale that day, so "before [launch date]" still means the old orders. The owner hasn't confirmed that reading.
+**Coming-soon launch (D-70, 2026-11-29).** The first launch publishes the theme with nothing for sale. One sentence was added under the introduction for that period: "Our jewelry isn't on sale yet. This policy applies to orders from the day it goes on sale." Take it out, and re-read the whole text, when the jewelry goes on sale. `[launch date]` is the day the new theme is published (the coming-soon launch): the old products come off sale that day, so "before [launch date]" still means the old orders. The owner confirmed that reading on 2026-11-30 (D-73): the date is November 30, 2026.
 
 ## Where each stated fact comes from
 
@@ -164,10 +164,13 @@ Only these appear in the policy without brackets.
 
 | Placeholder | What's needed | Who |
 | --- | --- | --- |
-| `[launch date]` (twice) | The launch date: the effective date and the legacy-orders line | Owner |
-| `[Canada Post service]` | The Canada Post service used for jewelry orders, for example Expedited Parcel | Owner |
-| `[method of transport]` | How parcels travel on that service: road, air, or both. O. Reg. 17/05 s. 32 item 9 ii requires it (legal point 1) | Owner |
-| `[business phone]` | The business phone number | Owner |
+| None in the customer text (2026-11-30) | | |
+
+**Status 2026-11-30: READY to paste for the coming-soon launch.** No bracket is left above the line.
+
+Filled on 2026-11-30 (owner, D-73): `[launch date]` is **November 30, 2026** and `[business phone]` is **647-360-9034**.
+
+**To complete before selling starts (not a bracket, but still owed):** the Canada Post service used for jewelry orders (for example Expedited Parcel) and the method of transport (road, air, or both). The owner hasn't supplied either, and neither is invented. On 2026-11-30 the sentence "We ship every order by Canada Post [Canada Post service], with tracking. Parcels travel by [method of transport]." was reduced to what the owner decided (D-57): "We ship every order by Canada Post, with tracking." That is true as it stands. O. Reg. 17/05 s. 32 item 9 ii asks for the method of transportation as a disclosure made before a consumer enters an internet agreement, and no agreement can be made while nothing is for sale (D-70; checkout is off). Before the jewelry goes on sale, put the service and the method of transport back into "Carrier and tracking", here and in `html/shipping-policy.html`, and into the order confirmation (legal point 1; `phase-5-brief.md` "Policies ready").
 
 Filled on 2026-11-29 (owner, D-70): the legal name is **Parkdale Brass Inc.** and the premises street address is **76 Cheever St, Hamilton, Ontario L8L 5R7**.
 
@@ -175,8 +178,8 @@ Filled on 2026-11-29 (owner, D-70): the legal name is **Parkdale Brass Inc.** an
 
 Blocking (the policy can't go live without them):
 
-1. Which **Canada Post service** will you use for jewelry orders, and do parcels go by **road, air, or both**?
-2. The **business phone** and **launch date**. The legal name and the premises street address were answered on 2026-11-29 (D-70).
+1. Which **Canada Post service** will you use for jewelry orders, and do parcels go by **road, air, or both**? **Not blocking the coming-soon paste (2026-11-30); blocking before selling starts** (see "Placeholders used").
+2. ~~The business phone and launch date.~~ Answered 2026-11-30 (D-73): 647-360-9034 and November 30, 2026. The legal name and the premises street address were answered on 2026-11-29 (D-70).
 
 Checks (no placeholder, but tell the agent if the answer differs):
 
@@ -207,7 +210,7 @@ These are Phase 3 or 5 store changes, not policy text. The policy is only true o
 
 Each point from this file's former "For the lawyer" list, with the matching items in [`README.md`](README.md) "Questions for the lawyer" (R = README item). Every citation was read on the official text on 2026-11-27. The e-Laws versions read: CPA 2002 consolidated from 2025-12-11; O. Reg. 17/05 from 2026-06-10 (last amended by O. Reg. 173/26); Sale of Goods Act from 1994-12-09; Business Names Act from 2021-10-19; Employment Standards Act, 2000 from 2026-01-01; Limitations Act, 2002 from 2024-12-04. Where the law was unclear, the reading that protects the customer more was applied. No business promise or cost was added beyond the owner's decisions, except where noted as the law's own effect. This isn't legal advice.
 
-1. **Delivery disclosure (R7).** *Point:* is a window enough, and must the carrier and the mode of transport appear? *Applied:* the policy states the place of delivery (a street address in Canada outside Quebec, no P.O. boxes), the window (ships 1 to 2 business days after the order, arrives 2 to 7 business days after shipping, so 3 to 9 business days in all) and the carrier (Canada Post). Item 8 asks for "the date or dates" of delivery "as applicable", and a stated window gives them. Item 9 ii requires "the name of the carrier … and … the method of transportation" when the supplier "holds out a specific manner of delivery and intends to charge the consumer for delivery". The store names Canada Post and charges $15.00 under $129.00, so `[Canada Post service]` and `[method of transport]` stay as owner placeholders. The owner's "delivered in 2 to 7" is read as counting from shipping. That reading never promises more than the owner said: if the owner meant 2 to 7 days from the order, customers get their jewelry sooner than the policy says. The order confirmation should also show the estimated delivery dates (store follow-up). *Source:* [O. Reg. 17/05 s. 32, items 8 and 9](https://www.ontario.ca/laws/regulation/050017) (verified).
+1. **Delivery disclosure (R7).** *Point:* is a window enough, and must the carrier and the mode of transport appear? *Applied:* the policy states the place of delivery (a street address in Canada outside Quebec, no P.O. boxes), the window (ships 1 to 2 business days after the order, arrives 2 to 7 business days after shipping, so 3 to 9 business days in all) and the carrier (Canada Post). Item 8 asks for "the date or dates" of delivery "as applicable", and a stated window gives them. Item 9 ii requires "the name of the carrier … and … the method of transportation" when the supplier "holds out a specific manner of delivery and intends to charge the consumer for delivery". The store names Canada Post and charges $15.00 under $129.00, so the Canada Post service and the method of transport are owed before selling starts. Until 2026-11-30 they were the placeholders `[Canada Post service]` and `[method of transport]`; for the coming-soon launch the sentence was reduced to "We ship every order by Canada Post, with tracking" (D-73), because item 9 is a disclosure made before a consumer enters an agreement and nothing can be ordered yet. Both go back in before the jewelry goes on sale. The owner's "delivered in 2 to 7" is read as counting from shipping. That reading never promises more than the owner said: if the owner meant 2 to 7 days from the order, customers get their jewelry sooner than the policy says. The order confirmation should also show the estimated delivery dates (store follow-up). *Source:* [O. Reg. 17/05 s. 32, items 8 and 9](https://www.ontario.ca/laws/regulation/050017) (verified).
 2. **Late-delivery cancellation (R13, R14, R15, R17).** *Point:* which section, its trigger, what counts as delivery, the refund, the notice, a parcel arriving after cancelling, and deemed delivery. *Applied:*
    - (a) The right is CPA s. 26. Sections 22 to 26 apply to future performance agreements over the prescribed amount (s. 21(1)), which is $50 (O. Reg. 17/05 s. 23.1). An order not delivered when it's placed is a future performance agreement (s. 1). O. Reg. 17/05 s. 18 switches off only ss. 22, 23 and 44 to 47 for an internet agreement that is also a future performance agreement, so s. 26 applies. The policy offers the right to every buyer.
    - (b) Trigger: s. 26(1) runs 30 days from "the delivery date specified in the agreement", s. 26(2) from the order date "if the delivery date … is not specified". A window isn't plainly a specified date, so the more protective s. 26(2) reading is applied: "within 30 days after you placed it". It never gives less time than "30 days after the latest delivery date we gave you", which it replaces. A later date the buyer agreed to in writing restarts the 30 days (s. 26(1)(a)).

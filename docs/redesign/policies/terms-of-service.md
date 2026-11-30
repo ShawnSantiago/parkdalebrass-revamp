@@ -1,4 +1,4 @@
-Effective [launch date].
+Effective November 30, 2026.
 
 # Terms of service
 
@@ -10,7 +10,7 @@ Nothing in these terms takes away your rights under consumer protection law. If 
 
 ## Who we are
 
-Parkdale Brass is an online jewelry store at parkdalebrass.com, based in Hamilton, Ontario. It's run by Parkdale Brass Inc., a corporation.
+Parkdale Brass is an online jewelry store at parkdalebrass.com, based in Ontario. It's run by Parkdale Brass Inc., a corporation.
 
 In these terms, "we", "us" and "our" mean Parkdale Brass Inc., operating as Parkdale Brass. "You" means the person using the site or placing an order.
 
@@ -163,9 +163,9 @@ In short:
 
 Our [Returns and exchanges policy](https://parkdalebrass.com/policies/refund-policy) explains what "unworn" and "original packaging" mean, and how to start a return or exchange.
 
-### Orders placed before [launch date]
+### Orders placed before November 30, 2026
 
-Orders placed before [launch date] keep the terms they were sold under, and your rights under the law still apply. For help with one, email us at shawns@parkdalebrass.com, or use our [contact page](https://parkdalebrass.com/pages/contact-us), and include your order number.
+Orders placed before November 30, 2026 keep the terms they were sold under, and your rights under the law still apply. For help with one, email us at shawns@parkdalebrass.com, or use our [contact page](https://parkdalebrass.com/pages/contact-us), and include your order number.
 
 ## Your rights under consumer law
 
@@ -253,7 +253,7 @@ The version in effect when you place an order applies to that order. A later cha
 
 Parkdale Brass Inc., operating as Parkdale Brass
 76 Cheever St, Hamilton, Ontario L8L 5R7
-Phone: [business phone]
+Phone: 647-360-9034
 Email: shawns@parkdalebrass.com
 Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pages/contact-us)
 
@@ -267,7 +267,7 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 
 - Paste only the terms above the line into Shopify Admin → Settings → Policies → Terms of service, after converting the Markdown to HTML. Shopify prints the policy title itself, so drop the H1. Keep the "Effective" line, with the launch date filled in.
 - Fill every `[bracket]`. The terms can't go live with one in it. The ones left are under "Placeholders left".
-- **Coming-soon launch (D-70, 2026-11-29).** The first launch publishes the theme with nothing for sale. One sentence was added under the introduction for that period: "Our jewelry isn't on sale yet. The parts of these terms about orders apply from the day it goes on sale." Take it out, and re-read the whole text, when the jewelry goes on sale. Two sentences aren't literally true until then and were left as they are, because the added sentence covers them: "Each product page gives the piece's finish, its sizes or measurements, and its price" (there are no product pages with prices yet) and "Checkout shows the payment methods available for your order". `[launch date]` is the day the new theme is published (the coming-soon launch): the old products come off sale that day, so "before [launch date]" still means the old orders. The owner hasn't confirmed that reading.
+- **Coming-soon launch (D-70, 2026-11-29).** The first launch publishes the theme with nothing for sale. One sentence was added under the introduction for that period: "Our jewelry isn't on sale yet. The parts of these terms about orders apply from the day it goes on sale." Take it out, and re-read the whole text, when the jewelry goes on sale. Two sentences aren't literally true until then and were left as they are, because the added sentence covers them: "Each product page gives the piece's finish, its sizes or measurements, and its price" (there are no product pages with prices yet) and "Checkout shows the payment methods available for your order". `[launch date]` is the day the new theme is published (the coming-soon launch): the old products come off sale that day, so "before [launch date]" still means the old orders. The owner confirmed that reading on 2026-11-30 (D-73): the date is November 30, 2026.
 - Under D-55 there's no lawyer sign-off. Every point from this file's former "For the lawyer" list is resolved in "Legal points resolved (D-55)" at the end, with its official source.
 - Saving the policy in Admin is a store change (E-10): back up first and log it in `owner-inputs.md` E (`phase-3-brief.md` §2). The 2019 text is backed up, redacted, at [`backup/2026-11-27/config/policies/TERMS_OF_SERVICE.html`](../backup/2026-11-27/config/policies/TERMS_OF_SERVICE.html). The checklist behind this text is [`requirements.md`](requirements.md). This isn't legal advice.
 - Store links are full `https://parkdalebrass.com/...` URLs, so the repo's docs check doesn't read them as repo paths. They assume Shopify's standard `/policies/…` URLs and the kept `/pages/contact-us` and `/pages/size-guide` pages ([`url-inventory.csv`](../url-inventory.csv); `04` §3; D-46).
@@ -300,7 +300,7 @@ Only these appear in the terms without brackets.
 
 | Statement | Source |
 | --- | --- |
-| Parkdale Brass, an online jewelry store at parkdalebrass.com, based in Hamilton, Ontario (the premises address, D-70); founder not named; no mention of the past product line | B-05, D-44, D-53, D-70 |
+| Parkdale Brass, an online jewelry store at parkdalebrass.com, based in Ontario (the owner's wording, D-73; the premises address in the contact block is in Hamilton, D-70); founder not named; no mention of the past product line | B-05, D-44, D-53, D-70 |
 | The seller is a corporation: "Parkdale Brass Inc., operating as Parkdale Brass" | D-57, D-70; point 1 |
 | Contact email shawns@parkdalebrass.com, for orders, returns, cancellations and safety reports | Owner, 2026-11-27 (`owner-inputs.md` D-03) |
 | The store runs on Shopify; new customer accounts, signed in with a one-time email code | D-01; E-13 (new accounts, owner-confirmed 2026-11-25). The code is Shopify platform behaviour; help.shopify.com didn't load, so Phase 4 QA checks it |
@@ -331,8 +331,11 @@ Only these appear in the terms without brackets.
 
 | Placeholder | Needed from | Why |
 | --- | --- | --- |
-| `[launch date]` (3 times) | Owner | The effective date, and the legacy-orders heading and line (D-06) |
-| `[business phone]` | Owner | O. Reg. 17/05 s. 32 item 2 |
+| None (2026-11-30) | | |
+
+**Status 2026-11-30: READY to paste for the coming-soon launch.** No bracket is left above the line.
+
+Filled on 2026-11-30 (owner, D-73): `[launch date]` is **November 30, 2026** and `[business phone]` is **647-360-9034**. "Who we are" now reads "based in Ontario" (the owner's wording, D-73), not "based in Hamilton, Ontario"; the contact block keeps the Cheever St address. The owner confirmed "Parkdale Brass Inc., operating as Parkdale Brass".
 
 Filled on 2026-11-29 (owner, D-70): the legal name is **Parkdale Brass Inc.** and the premises street address is **76 Cheever St, Hamilton, Ontario L8L 5R7**. It's also where statutory returns go (point 2).
 

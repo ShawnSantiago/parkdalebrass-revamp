@@ -4,6 +4,27 @@ The four store policies, the newsletter consent line and the two product-page se
 
 ## Status
 
+### Paste status for the coming-soon launch, 2026-11-30 (D-73)
+
+Owner answers of 2026-11-30 are filled in every Markdown file and its `html/` copy: the business phone **647-360-9034**; the launch date **November 30, 2026**; "based in Ontario" in place of "based in Hamilton, Ontario" (the contact blocks keep 76 Cheever St, Hamilton); "Parkdale Brass Inc., operating as Parkdale Brass" and returns to 76 Cheever St confirmed.
+
+| Policy | File to paste | Status | Brackets left | Why |
+| --- | --- | --- | --- | --- |
+| Shipping | [`html/shipping-policy.html`](html/shipping-policy.html) | **READY** | 0 | The carrier sentence was reduced to "We ship every order by Canada Post, with tracking." See "To complete before selling starts" |
+| Returns and exchanges (Refund policy) | [`html/refund-policy.html`](html/refund-policy.html) | **READY** | 0 | Phone and date filled |
+| Terms of service | [`html/terms-of-service.html`](html/terms-of-service.html) | **READY** | 0 | Phone, date and "based in Ontario" filled |
+| Privacy | [`html/privacy-policy.html`](html/privacy-policy.html) | **HELD** | 6 in the HTML: the "Effective" date, the "any other app" cookies note, the "any other app" provider row (3) and the pre-launch retention | The owner chose "Launch first, clean up after" (E-18). The policy says the store uses no advertising or analytics trackers and shows a cookie banner, which isn't true until the GTM pixel, Klaviyo, Triple Whale and Judge.me are gone, the banner is on for Canada, the checkout email box isn't pre-ticked and Shop sign-in is off, each verified. **The 2019 privacy policy stays live until then.** |
+
+**To complete before selling starts** (none is a bracket, and none is invented meanwhile):
+
+1. **Shipping, "Carrier and tracking":** the Canada Post service (for example Expedited Parcel) and the method of transport (road, air, or both). O. Reg. 17/05 s. 32 item 9 ii requires the method of transportation as a disclosure before a consumer enters an internet agreement; no agreement can be made while nothing is for sale, so the reduced sentence is true and complete for the coming-soon period. Put both back, in the Markdown, the HTML and the order confirmation, before the jewelry goes on sale (owner-inputs D-09).
+2. **Privacy:** finish the clean-up (E-18), fill its brackets (retention for pre-launch records; any other app, or delete those rows), set its "Effective" line to the day it is pasted, then paste it.
+3. **Store settings the three pasted policies describe for future orders:** Quebec out of the shipping zone, P.O. boxes, the $15.00 and $129.00 rates, the order confirmation contents, and the checkout email box not pre-ticked (Terms, "Email from us": "We don't sign you up because you place an order"). Checkout is off, so none can be contradicted by an order today.
+
+**Known gap while the privacy policy is held:** the Terms and the Returns policy point to "our Privacy policy" for what is kept after an account is closed, what is shared in a safety report and how payment information is handled. Until the new privacy policy is pasted, that link opens the 2019 text, which covers those subjects only in general terms (order information kept until deletion is asked for; sharing to comply with the law; Shopify and payment processing). The homepage consent line also links to it. The 2019 privacy policy still names a person and an address the business no longer uses. The owner accepted this by choosing "Launch first, clean up after"; the fix is finishing item 2.
+
+### Background
+
 - **No lawyer (D-55).** The owner decided there's no lawyer review before launch. For every legal point, the agent applied its recommended answer: the reading that protects the customer more wherever the law is unclear, with no business promise or cost beyond the owner's decisions (D-44, D-53 to D-57).
 - **Checked against the official sources.** Every citation was read on the official text on 2026-11-27 and re-checked on 2026-11-28: Ontario e-Laws (Consumer Protection Act, 2002 and O. Reg. 17/05, Sale of Goods Act, Business Names Act, Limitations Act, 2002, Employment Standards Act, 2000, Electronic Commerce Act, 2000, Age of Majority and Accountability Act, Courts of Justice Act, and the Consumer Protection Act, 2023, which is **not yet in force**), Justice Laws (PIPEDA, CASL and SOR/2012-36, the Competition Act, the CCPSA, SOR/2018-64, SOR/2018-82, the Income Tax Act and the Excise Tax Act), the OPC, the Competition Bureau, LégisQuébec (only for why Quebec is left out) and Shopify's legal pages. A rule that couldn't be confirmed is worded without a citation. See "Sources that didn't load".
 - **Final once the owner facts are filled.** Each policy is launch-ready text except for the visible `[bracketed placeholders]` in "Still needed from the owner". Once those are filled, the text counts as owner-approved for launch under D-55, which meets the `phase-5-brief.md` §1 gate "Policies ready". No policy goes live with a bracket in it.
@@ -33,18 +54,25 @@ The HTML files hold only the customer-facing body: no H1 (Shopify prints the tit
 
 1. **Fill every bracket** from "Still needed from the owner", with the same answer in every file (Markdown and HTML).
 2. **Make the store match** ("Store changes these policies depend on"). A policy is only true once those are done.
-3. **Paste at launch,** step 7 of `phase-5-brief.md` (store change **E-10**). Back up the current text first (`phase-3-brief.md` §2), paste each HTML file into its policy, and log the change in `owner-inputs.md` E. Rollback is pasting the backed-up text back (`phase-5-brief.md` §3, row 5).
+3. **Paste at launch** (store change **E-10**): at the coming-soon launch, Step 3 of [`../coming-soon-runbook.md`](../coming-soon-runbook.md), only the policies marked READY above; otherwise step 7 of `phase-5-brief.md`. Back up the current text first (`phase-3-brief.md` §2), paste each HTML file into its policy, and log the change in `owner-inputs.md` E. Rollback is pasting the backed-up text back (`phase-5-brief.md` §3, row 5).
 4. **The consent line goes in with the coming-soon launch,** when the launch-list signup goes public (D-03, D-70). It's a theme setting, not a policy page, and it has no bracket left. Its link opens the privacy policy, so paste that policy in the same session.
 
 ## The same placeholder everywhere
 
 | Placeholder | Meaning | Where |
 | --- | --- | --- |
-| `[business phone]` | The business phone number | Shipping, Returns, Terms |
-| `[launch date]` | The day the new theme is published (the coming-soon launch, D-70): each policy's "Effective" line and the lines on orders, records and subscribers from before launch. The old products come off sale that day, so "before [launch date]" means the old orders | All four policies |
-| `[Canada Post service]`, `[method of transport]` | The Canada Post service, and whether parcels go by road, air or both | Shipping |
+| `[date this policy is published]` | The day the privacy policy is pasted (it is held, so not the launch day) | Privacy, "Effective" line |
 | `[how long records from before launch are kept]` | Retention for pre-launch records | Privacy |
 | `[Any other app still connected at launch …]`, `[Any other app still on the site at launch …]` | Apps other than Klaviyo (disconnected before launch) that still receive data or run scripts at launch, or delete both | Privacy |
+
+Filled on 2026-11-30 (owner, D-73), with the same words in every Markdown file and its `html/` copy:
+
+| Was | Now reads | Where |
+| --- | --- | --- |
+| `[business phone]` | 647-360-9034 | Shipping, Returns, Terms |
+| `[launch date]` | November 30, 2026: the day the new theme is published (the coming-soon launch, D-70). The old products come off sale that day, so "before November 30, 2026" means the old orders | "Effective" line of Shipping, Returns and Terms; the "before …" lines of all four |
+| "based in Hamilton, Ontario" | "based in Ontario" (the owner's wording). The contact blocks keep 76 Cheever St, Hamilton | Terms ("Who we are"), Privacy ("Who we are and how to reach us") |
+| "by Canada Post `[Canada Post service]`, with tracking. Parcels travel by `[method of transport]`." | "by Canada Post, with tracking." A reduction, not an answer: see "To complete before selling starts" | Shipping |
 
 Filled on 2026-11-29 (owner, D-70), with the same words in every Markdown file and its `html/` copy:
 
@@ -54,7 +82,7 @@ Filled on 2026-11-29 (owner, D-70), with the same words in every Markdown file a
 | `[premises street address]` | 76 Cheever St, Hamilton, Ontario L8L 5R7 | Shipping, Returns, Terms |
 | `[mailing address]`, `[postal code]` | The same street address (no P.O. box): "76 Cheever St, Hamilton, Ontario L8L 5R7" in the privacy contact and contact block, and "76 Cheever St, Hamilton, ON L8L 5R7" in the consent line, in the owner's words | Consent line, Privacy |
 | `[payment processor]` | Shopify Payments | Privacy (three places) |
-| "based in Toronto, Ontario" | "based in Hamilton, Ontario" | Terms ("Who we are"), Privacy ("Who we are and how to reach us") |
+| "based in Toronto, Ontario" | "based in Hamilton, Ontario" (changed again on 2026-11-30 to "based in Ontario") | Terms ("Who we are"), Privacy ("Who we are and how to reach us") |
 
 "Because we're based in Ontario" and the Ontario governing law are unchanged. The brand's Toronto origin ("Est. 2019 · Toronto", the Our Story copy) is about where it began and isn't stated in any policy.
 
@@ -73,8 +101,8 @@ Left as they are, and flagged:
 - **Terms, "Our jewelry":** "Each product page gives the piece's finish, its sizes or measurements, and its price." There are no product pages with prices during the coming-soon period. The added sentence covers it.
 - **Terms, "Payment", and Privacy, payment lines:** they describe a checkout no one can reach yet. True of future orders.
 - **Terms, "The pieces" and "Finishes":** The Brockton and The Bellwoods are named with their sizes, chain and finishes (D-44) before they can be bought. The homepage shows them as labelled concept renders (D-70). If the owner would rather not describe them in the terms yet, that section can wait for the transactional launch.
-- **"Based in Hamilton, Ontario":** this follows from the premises address. If the owner prefers "based in Ontario", change the two sentences.
-- **`[launch date]`:** read as the coming-soon launch day (see the table above). The owner hasn't confirmed that reading.
+- **"Based in Hamilton, Ontario":** the owner chose "based in Ontario" on 2026-11-30 (D-73); both sentences are changed.
+- **`[launch date]`:** the coming-soon launch day, November 30, 2026. The owner confirmed it on 2026-11-30 (D-73).
 
 When the jewelry goes on sale: remove the three sentences from all eight files, update each "Effective" date, and re-read every policy.
 
@@ -112,7 +140,7 @@ Every point from the four files' former "For the lawyer" lists and the consent l
 | 5 | A premises street address and phone, not a P.O. box. The CASL mailing address is the same street address (D-70) | S13, R10, T2 | O. Reg. 17/05 s. 32 item 2, s. 78 |
 | 6 | Privacy contact by role title, with email and mailing address | P2 | PIPEDA Sch. 1 cl. 4.1, 4.8.2(a) |
 | | **Disclosure and the contract** | | |
-| 7 | Delivery: place, window, carrier, plus `[Canada Post service]` and `[method of transport]` | S1 | O. Reg. 17/05 s. 32 items 8, 9 |
+| 7 | Delivery: place, window, carrier. The Canada Post service and the method of transport are owed before selling starts (reduced for the coming-soon launch, D-73) | S1 | O. Reg. 17/05 s. 32 items 8, 9 |
 | 8 | Key terms before purchase and in the order confirmation (the copy, within 15 days) | S11, R9, T3 | CPA ss. 38–40; O. Reg. 17/05 ss. 32–33 |
 | 9 | Agreement starts at the order confirmation; price or description mistakes: buyer chooses, never charged more without agreement; refund within 15 days if no reply | T4 | CPA ss. 11, 14, 15(2)(e), 17; O. Reg. 17/05 ss. 41, 79(1) |
 | 10 | The store's closed list of cancellation reasons; full refund within 15 days | T5 | CPA ss. 14(2) para. 13, 15(2)(e); O. Reg. 17/05 s. 79(1) |
@@ -183,15 +211,15 @@ Every point from the four files' former "For the lawyer" lists and the consent l
 
 Only facts and choices no one else can supply. Each fills a visible placeholder.
 
-1. **Business phone** number (Shipping, Returns and Terms contact blocks; the order confirmation).
-2. **Launch date:** the day the new theme is published for the coming-soon launch (D-70). It fills each "Effective" line and the "before [launch date]" lines.
-3. **Canada Post service** for jewelry orders, and whether parcels go by **road, air or both** (Shipping).
+1. ~~Business phone.~~ Answered 2026-11-30: 647-360-9034. It also goes in the order confirmation before selling starts.
+2. ~~Launch date.~~ Answered 2026-11-30: November 30, 2026.
+3. **Canada Post service** for jewelry orders, and whether parcels go by **road, air or both** (Shipping). Not needed for the coming-soon paste; needed before selling starts.
 4. **Pre-launch records:** how long to keep them (deleting any needs an export first) (Privacy).
 5. **Any other app at launch:** any app other than Klaviyo and Judge.me (both removed) still receiving customer data or running a script (Printful, ShipStation, Flow, staff AI apps)? Name it in the privacy policy's two placeholder rows, or disconnect it and delete the rows.
 
-No policy goes live with a bracket in it, so all five are needed before the policies are pasted, including at a coming-soon launch.
+No policy goes live with a bracket in it. Items 4 and 5 are needed before the privacy policy is pasted; item 3 before the jewelry goes on sale.
 
-Please confirm, or tell the agent if not: "Parkdale Brass" is registered as the business name of Parkdale Brass Inc.; `[launch date]` is the coming-soon launch day; "based in Hamilton, Ontario" is how you want the Terms and the Privacy policy to say it; 76 Cheever St can receive returned parcels (statutory returns go to the address under "Contact us"); Canada Post meets 2 to 7 business days everywhere you ship; no launch order can total $50 or less. Also say if you want to charge postage for sending back a worn or unpackaged return (the text states no charge, so for now the store pays).
+Confirmed by the owner on 2026-11-30 (D-73): "Parkdale Brass Inc., operating as Parkdale Brass"; the launch date is the coming-soon launch day; 76 Cheever St receives returned parcels (statutory returns go to the address under "Contact us"). The owner chose "based in Ontario" over "based in Hamilton, Ontario". Please still confirm, or tell the agent if not: Canada Post meets 2 to 7 business days everywhere you ship; no launch order can total $50 or less. Also say if you want to charge postage for sending back a worn or unpackaged return (the text states no charge, so for now the store pays).
 
 ## Answered by the owner
 

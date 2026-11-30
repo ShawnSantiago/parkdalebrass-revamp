@@ -4,6 +4,18 @@
 **Goal:** switch parkdalebrass.com from the Craft pipe store to the Archive theme in its **prelaunch configuration** (D-70): labelled concept renders, the launch-list signup, nothing for sale. Everything is backed up, every step is verified, and there is a tested way back.
 **Not this document:** the later transactional launch, with real products, photography and checkout. That is [`phase-5-brief.md`](phase-5-brief.md), which stays as it is. §2 lists what this launch leaves for it.
 
+**Status, 2026-11-30 (launch day; D-73).** The owner gave the go-ahead ("Lets publish now") and the remaining §9 answers. What differs from the text below, for this launch only:
+
+- **Gates 2 and 4, Step 3:** the owner chose "Launch first, clean up after" for the Admin clean-up (E-18). The Shipping, Refund and Terms policies are pasted (no bracket left; phone 647-360-9034; effective November 30, 2026). **The new privacy policy is held** and the 2019 privacy policy stays live until the clean-up is done and verified. The consent line's link opens the 2019 text meanwhile.
+- **Step 5 row 5:** the "Do not sell or share" link and `/pages/ccpa-opt-out` stay as they are until the GTM pixel and Triple Whale are gone. `footer-help` keeps four items, and the Step 5 and Step 9 checks for three links and a 404 don't apply yet.
+- **Step 9:** requests to `klaviyo`, `googletagmanager`, `config-security.com` and `judge.me` are expected until the clean-up; the cookie-banner check waits too.
+- **Gate 3, §7:** the policies say "based in Ontario", not "based in Hamilton, Ontario"; the contact blocks keep the Cheever St address. Step 3's check for "76 Cheever St, Hamilton" still holds on the three pasted policies.
+- **Step 6, §9 items 5 and 7:** yes to removing `seo.hidden` from all four content pages, the Size Guide included.
+- **§9 item 6 and "Toronto-rooted":** not answered; the defaults stand (payment icons on, "Toronto-rooted" kept).
+- **Shipping policy:** the carrier sentence reads "We ship every order by Canada Post, with tracking."; the service and the method of transport are owed before selling starts ([`policies/README.md`](policies/README.md)).
+
+The log is `launch-log.md`.
+
 **Hard rules for the session**
 
 - Nothing in §3 runs without the owner present and the §1 gates passed. If the owner leaves, stop at the next safe point (§5).

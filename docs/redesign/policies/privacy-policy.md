@@ -1,4 +1,4 @@
-Effective [launch date].
+Effective [date this policy is published].
 
 # Privacy policy
 
@@ -20,7 +20,7 @@ Our jewelry isn't on sale yet. The parts of this policy about orders apply from 
 
 ## Who we are and how to reach us
 
-Parkdale Brass Inc., operating as Parkdale Brass, runs the online jewelry store at parkdalebrass.com. We're based in Hamilton, Ontario, and we ship to addresses in Canada, except Quebec. We're responsible for the personal information we collect, including information that our service providers handle for us.
+Parkdale Brass Inc., operating as Parkdale Brass, runs the online jewelry store at parkdalebrass.com. We're based in Ontario, and we ship to addresses in Canada, except Quebec. We're responsible for the personal information we collect, including information that our service providers handle for us.
 
 Our privacy contact is accountable for how we handle personal information. You can reach them:
 
@@ -68,9 +68,9 @@ When you visit, Shopify automatically collects information about your device and
 - From Shopify Payments: whether your payment was approved, and any refund or chargeback.
 - From Canada Post: tracking updates, and whether and when your parcel was delivered.
 
-### Records from before [launch date]
+### Records from before November 30, 2026
 
-If you bought from us, created an account or subscribed to our emails before [launch date], we still hold those records. We use them only for your past orders, for support and any returns under the terms you bought under, and for our legal and tax obligations.
+If you bought from us, created an account or subscribed to our emails before November 30, 2026, we still hold those records. We use them only for your past orders, for support and any returns under the terms you bought under, and for our legal and tax obligations.
 
 We don't use those records to send you emails about our jewelry. If you'd like those emails, you're welcome to subscribe through the site.
 
@@ -80,7 +80,7 @@ We use personal information to:
 
 - take, pack, ship and deliver your order, and handle returns, exchanges and refunds (see our [Returns and exchanges policy](https://parkdalebrass.com/policies/refund-policy));
 - run your account;
-- answer your messages, including questions about orders placed before [launch date];
+- answer your messages, including questions about orders placed before November 30, 2026;
 - send emails about your order, such as the order confirmation, the tracking number when it ships, and messages about its delivery, a return or an exchange;
 - contact you about a safety issue or recall affecting a piece you bought, and deal with any safety problem you report to us;
 - send our newsletter about new collections and releases, only if you've subscribed;
@@ -156,7 +156,7 @@ We keep personal information only as long as we need it for the purposes in this
 | Messages you send us | Two years after our last reply |
 | Safety reports | Two years after we've dealt with the problem |
 | Cookies | Up to one year for Shopify's own store cookies. Shopify's cookie list gives the time for each one. |
-| Records from before [launch date] | [how long records from before launch are kept] |
+| Records from before November 30, 2026 | [how long records from before launch are kept] |
 
 If you've asked to see your information, we keep it for as long as you need to use any right to complain about our answer, even past these times.
 
@@ -201,7 +201,7 @@ We treat a reminder about a checkout you didn't finish as a marketing email, so 
 
 If you unsubscribe, you'll still get emails about your orders, such as order confirmations, tracking numbers and messages about delivery, returns or exchanges, and any safety or recall notice about a piece you bought.
 
-If you subscribed before [launch date], we don't email you about our jewelry. You can subscribe again through the site.
+If you subscribed before November 30, 2026, we don't email you about our jewelry. You can subscribe again through the site.
 
 ## Children
 
@@ -231,7 +231,7 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 - Keep the text manual. Don't turn on Shopify's automated privacy policy over it, because that replaces custom text (requirements SHOP-02).
 - Shopify prints the policy title itself, so drop the H1. Keep the "Effective" line with the date filled in. Convert to rich text or HTML. The two tables can become short lists if the policy editor doesn't keep tables.
 - Fill every `[bracket]`. The policy can't go live with one in it. The ones left are listed under "Placeholders left".
-- **Coming-soon launch (D-70, 2026-11-29).** The first launch publishes the theme with nothing for sale. One sentence was added under the introduction for that period: "Our jewelry isn't on sale yet. The parts of this policy about orders apply from the day it goes on sale." Take it out, and re-read the whole text, when the jewelry goes on sale. `[launch date]` is the day the new theme is published (the coming-soon launch): the old products come off sale that day, so "before [launch date]" still means the old orders. The owner hasn't confirmed that reading. The sign-up form is public from that day, so the subscription sections are true from the first day.
+- **Coming-soon launch (D-70, 2026-11-29).** The first launch publishes the theme with nothing for sale. One sentence was added under the introduction for that period: "Our jewelry isn't on sale yet. The parts of this policy about orders apply from the day it goes on sale." Take it out, and re-read the whole text, when the jewelry goes on sale. `[launch date]` is the day the new theme is published (the coming-soon launch): the old products come off sale that day, so "before [launch date]" still means the old orders. The owner confirmed that reading on 2026-11-30 (D-73): the date is November 30, 2026. The sign-up form is public from that day, so the subscription sections are true from the first day.
 - The policy is only true once the store matches it (requirements §5). The store follow-ups it depends on: the cookie banner on for Canada and tested; the GTM pixel, Ordersify, UpPromote, Concierge and Triple Whale removed, Sezzle off (D-56, D-27) and Judge.me uninstalled after its reviews are exported (D-70); Klaviyo disconnected before launch (owner, in chat, 2026-11-28), so it isn't listed; Printful, ShipStation, Flow and the staff AI apps either disconnected or added to the placeholder row; the footer "Do not sell or share my personal information" link and its page `/pages/ccpa-opt-out` removed or rewritten, because that page says the store shares data with advertising partners; the checkout email box never pre-ticked for Canada; abandoned-checkout emails to subscribers only; pre-launch subscribers kept out of every Shopify Email audience (D-04); markets and shipping narrowed to Canada without Quebec (D-57).
 - The consent line quoted under "When you subscribe to our emails" must match the live form word for word. It's the line in [`newsletter-consent.md`](newsletter-consent.md), with the contact email filled and the privacy-policy link (D-55).
 - Keep the four policies in step. *Cross-policy pass (2026-11-28):* the four policies were read together and brought into line; see [`README.md`](README.md) "Cross-policy fixes".
@@ -241,7 +241,7 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 
 | Statement | Source |
 | --- | --- |
-| Parkdale Brass Inc., operating as Parkdale Brass; a corporation; based in Hamilton, Ontario (the premises address); parkdalebrass.com; founder not named | B-05, D-53, D-57, D-70 |
+| Parkdale Brass Inc., operating as Parkdale Brass; a corporation; based in Ontario (the owner's wording, D-73; the premises address is in Hamilton); parkdalebrass.com; founder not named | B-05, D-53, D-57, D-70 |
 | Ships to addresses in Canada, except Quebec | D-44, D-57 |
 | Contact and privacy email shawns@parkdalebrass.com | Owner, 2026-11-27 (`owner-inputs.md` D-03); the task brief for this pass |
 | Order contents include the finish and, for The Brockton, the ring size | D-44 |
@@ -265,9 +265,11 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 
 | Placeholder | Needed from | Why |
 | --- | --- | --- |
-| `[launch date]` | Owner | Effective date, and the lines on records and subscribers from before launch (D-04, D-06) |
+| `[date this policy is published]` | The day it is pasted | The "Effective" line. The other three policies took effect on November 30, 2026. This one is held (see below), so its effective date is the day it goes live, not the launch day |
 | `[Any other app still connected at launch …]` (provider row) and `[Any other app still on the site at launch …]` (cookies note) | Owner and store state | For example Printful's script, ShipStation, Flow workflows or the staff AI apps. Klaviyo isn't a candidate: it's disconnected before launch (owner, 2026-11-28). Delete both once none is left |
 | `[how long records from before launch are kept]` (retention row) | Owner | The six-year tax period has passed for the oldest records, and deleting legacy records needs the owner's approval and an export first (`AGENTS.md`) |
+
+**Status 2026-11-30: HELD (D-73).** The owner chose "Launch first, clean up after" for the Admin clean-up (E-18). Until the GTM pixel, Klaviyo, Triple Whale and Judge.me are gone, the cookie banner is on for Canada, the checkout email box isn't pre-ticked and Shop sign-in is off, and the agent has verified each, this policy would state things that aren't true (no advertising or analytics trackers, the cookie banner, the provider list). It also still has the brackets above. The 2019 privacy policy stays live meanwhile. Filled on 2026-11-30: "before [launch date]" now reads "before November 30, 2026" (the coming-soon launch day), and "Who we are" reads "based in Ontario" (the owner's wording); the contact block keeps the Cheever St address.
 
 Filled on 2026-11-29 (owner, D-70): the legal name is **Parkdale Brass Inc.**; the mailing address is the business street address, **76 Cheever St, Hamilton, Ontario L8L 5R7** (no P.O. box), written "76 Cheever St, Hamilton, ON L8L 5R7" in the quoted consent line; the payment processor is **Shopify Payments** (three places).
 

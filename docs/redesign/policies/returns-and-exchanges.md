@@ -1,8 +1,8 @@
-Effective [launch date].
+Effective November 30, 2026.
 
 # Returns and exchanges
 
-This policy covers orders for our jewelry placed at parkdalebrass.com. We ship to addresses in Canada, except Quebec. For an order placed before [launch date], see "Orders placed before [launch date]" below.
+This policy covers orders for our jewelry placed at parkdalebrass.com. We ship to addresses in Canada, except Quebec. For an order placed before November 30, 2026, see "Orders placed before November 30, 2026" below.
 
 Our jewelry isn't on sale yet. This policy applies to orders from the day it goes on sale.
 
@@ -110,9 +110,9 @@ If we don't refund you in time and you paid by credit card, you can ask your cre
 
 The Ontario government explains these rights at [ontario.ca/page/your-rights-when-signing-or-cancelling-contract](https://www.ontario.ca/page/your-rights-when-signing-or-cancelling-contract).
 
-## Orders placed before [launch date]
+## Orders placed before November 30, 2026
 
-Orders placed before [launch date] keep the terms they were sold under, and your rights under the law still apply. For help with one, email us at shawns@parkdalebrass.com, or use our [contact page](https://parkdalebrass.com/pages/contact-us), and include your order number.
+Orders placed before November 30, 2026 keep the terms they were sold under, and your rights under the law still apply. For help with one, email us at shawns@parkdalebrass.com, or use our [contact page](https://parkdalebrass.com/pages/contact-us), and include your order number.
 
 ## Changes to this policy
 
@@ -122,7 +122,7 @@ We may update this policy. The version in effect when you place your order appli
 
 Parkdale Brass Inc., operating as Parkdale Brass
 76 Cheever St, Hamilton, Ontario L8L 5R7
-Phone: [business phone]
+Phone: 647-360-9034
 Email: shawns@parkdalebrass.com
 Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pages/contact-us)
 
@@ -137,7 +137,7 @@ Contact page: [parkdalebrass.com/pages/contact-us](https://parkdalebrass.com/pag
 - It replaces the 2019 Refund policy (`REFUND_POLICY`), backed up and redacted at [`backup/2026-11-27/config/policies/REFUND_POLICY.html`](../backup/2026-11-27/config/policies/REFUND_POLICY.html). Saving it in Admin → Settings → Policies → Refund policy is a store change (E-10): back up first and log it in `owner-inputs.md` E (`phase-3-brief.md` §2).
 - Shopify prints the policy title itself, so drop the H1. Keep the "Effective" line with the date filled in. Convert to rich text or HTML; plain paragraphs, lists and two heading levels are all it needs.
 - Fill every `[bracket]`. The policy can't go live with one in it. The ones left are listed under "Placeholders left".
-- **Coming-soon launch (D-70, 2026-11-29).** The first launch publishes the theme with nothing for sale. One sentence was added under the introduction for that period: "Our jewelry isn't on sale yet. This policy applies to orders from the day it goes on sale." Take it out, and re-read the whole text, when the jewelry goes on sale. The policy has **one start: the day the jewelry goes on sale**. The introduction used to say it covered orders "from [launch date]", a second and earlier start; that is gone (2026-11-29). "Effective [launch date]" is the day the policy is published, not the day it starts to apply to orders, and no order can be placed between the two. `[launch date]` is the day the new theme is published (the coming-soon launch): the old products come off sale that day, so "before [launch date]" still means the old orders. The owner hasn't confirmed that reading.
+- **Coming-soon launch (D-70, 2026-11-29).** The first launch publishes the theme with nothing for sale. One sentence was added under the introduction for that period: "Our jewelry isn't on sale yet. This policy applies to orders from the day it goes on sale." Take it out, and re-read the whole text, when the jewelry goes on sale. The policy has **one start: the day the jewelry goes on sale**. The introduction used to say it covered orders "from [launch date]", a second and earlier start; that is gone (2026-11-29). "Effective [launch date]" is the day the policy is published, not the day it starts to apply to orders, and no order can be placed between the two. `[launch date]` is the day the new theme is published (the coming-soon launch): the old products come off sale that day, so "before [launch date]" still means the old orders. The owner confirmed that reading on 2026-11-30 (D-73): the date is November 30, 2026.
 - The key terms must also show before purchase and in the order confirmation, which is the buyer's copy of the agreement (legal points 9 and 10). Today the product page's "Shipping & returns" tab (`templates/product.json`, block `tab_shipping`) and the return service line are empty, and the order confirmation template hasn't been edited.
 - Shopify's self-serve returns (new customer accounts) can take return requests but not exchanges ([Shopify Help: self-serve returns](https://help.shopify.com/en/manual/fulfillment/managing-orders/returns/self-serve-returns/setup)). Step 1 keeps email and the contact page as the routes.
 - **Keep the four policies in step.** *Cross-policy pass (2026-11-28):* the four policies were read together and brought into line; see [`README.md`](README.md) "Cross-policy fixes". Any later change to a shared term (the 30 days, the refund line, late delivery, the statutory return, card reversal, the legacy-orders line, Quebec, the contact block) must be made in every policy that carries it.
@@ -171,8 +171,11 @@ Nothing is listed as final sale. No decision makes any launch piece non-returnab
 
 | Placeholder | Needed from | Why |
 | --- | --- | --- |
-| `[launch date]` | Owner | The effective date and the legacy-orders line (D-06) |
-| `[business phone]` | Owner | O. Reg. 17/05 s. 32 item 2 |
+| None (2026-11-30) | | |
+
+**Status 2026-11-30: READY to paste for the coming-soon launch.** No bracket is left above the line.
+
+Filled on 2026-11-30 (owner, D-73): `[launch date]` is **November 30, 2026** and `[business phone]` is **647-360-9034**. The owner also confirmed that 76 Cheever St can receive returned parcels.
 
 Filled on 2026-11-29 (owner, D-70): the legal name is **Parkdale Brass Inc.** and the premises street address is **76 Cheever St, Hamilton, Ontario L8L 5R7**. It's also the default address for statutory returns (point 1).
 
