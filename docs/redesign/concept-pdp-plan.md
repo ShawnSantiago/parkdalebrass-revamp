@@ -1,5 +1,14 @@
 # Concept pages plan: a page for each concept piece
 
+> **Reworked 2026-12-08 by D-74 (owner).** The owner chose real **product pages** (option (a), §2.1) with prices shown and an "Email me when in stock" form, instead of concept pages. Read D-74 first; the sections below are kept as the analysis behind it. What changes from this plan:
+>
+> - **§2:** option (a). The purchase routes in §2.1 still have to be closed and tested (zero stock with "continue selling" off, Online Store only, paused plan), and §5.3's page-to-product hand-over isn't needed because the URLs don't change.
+> - **§3.3:** prices and finishes now show (D-74 (3) and (4)); sizes follow D-44 (D-74 (5)); origin stays hidden (D-74 (7)). The Junction and The Lansdowne have prices and options but still no name origins or fact sheets.
+> - **§3.4:** the form lives in the product page's buy-button area, appears when the selected variant is unavailable, and tags `newsletter, notify-{handle}`. The existing-customer tag test still comes first.
+> - **§3.5:** renders may be product media (D-74 (6)), each with the visible "Render. Final piece may vary." note instead of the "Concept render" chip.
+> - **§6 work breakdown:** (0) record D-74 (done); (1) store: bring the four products to D-74 options and prices, delete the 12 homepage redirects (E-20), confirm Online Store-only publication; (2) theme, on an unpublished copy: the notify form in `snippets/buy-buttons.liquid` (`PB:` markers, CHANGELOG row, `pb.product.notify.*` strings, editable labels on the `buy_buttons` block), the render note on product media, and structured data that never says `InStock`; (3) QA: the §6 "No way to buy" list adapted to products (no `/cart/add` success, `OutOfStock` in JSON-LD, prices match D-74), plus the form and honesty checks; (4) owner publishes the theme copy and the products together.
+
+
 **Status:** proposed, 2026-11-30. Nothing here is built or approved. This file is a plan only: no theme, store or git change was made to write it.
 
 **Asked by the owner (2026-11-30):** "Can we add a plan to create the PDP for all the concept products."
