@@ -2,6 +2,56 @@
 
 Newest record first. Each record says what was tested, on what, and what wasn't tested and why (`05-qa-checklist.md`).
 
+## D-74 prelaunch product pages: independent QA (2026-12-08)
+
+**Result: not ready. The theme work isn't built, so most of this list couldn't run.** The build stopped at its step 0 (the live theme `196453663042` has a Yoast app embed in `config/settings_data.json` that the repo lacks), so no unpublished working copy exists: the store has 18 themes and none is the D-74 copy. What could be tested without it was tested: the four product records (Admin API, read-only), the cart routes on the live storefront, and the repo at `c8fa93e`. Nothing was changed in the theme or the store, and nothing was published. Scripts and raw output: `scratchpad/d74/qa` (`cart.sh`, `pw.cjs`, `pw2.cjs`, `pw-out.json`).
+
+### Results
+
+| # | Check | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Admin read-back, all 40 variants (Junction 2, Bellwoods 2, Brockton 18, Lansdowne 18): `inventoryPolicy` DENY, tracked, quantity 0, `availableForSale` false | **Pass** | 40 of 40. This is the real protection; the cart tests below can't prove it while the products are Draft. |
+| 2 | Prices match D-74 (3), no compare-at | **Pass** | Junction 120 / 145, Bellwoods 130 / 155, Brockton 150 / 175, Lansdowne 95 / 120; `compareAtPrice` null on all 40 |
+| 3 | Options match D-74 (4) and (5) | **Pass** | Finish: Raw brass, Chrome on all four; Ring size 5 to 13 on the Brockton and the Lansdowne; the Bellwoods and the Junction have Finish only |
+| 4 | Status and publications today | **Pass** | All four Draft, `publishedAt` null, published to none of the store's 4 publications (one is Whatnot). No Active product is published anywhere (count 0). |
+| 5 | Plan | **Pass** | Shop plan "Paused", `checkoutApiSupported` false |
+| 6 | `POST /cart/add.js`, each variant | **Partly tested: 5 of 40**, all refused | 422 "Cannot find variant" for both Junction, both Bellwoods and one Brockton variant. That is the Draft refusal, not the sold-out one. Shopify's bot check then answered 429 to everything, on two paced retries, so the other 35 and the control id weren't tested. |
+| 7 | Cart permalink `/cart/<variant>:1` | **Partly tested: 2 of 40**, both refused | 410 "Link no longer exists." for both Junction variants; the rest got 429 |
+| 8 | Bag empty afterwards | **Not confirmed** | `/cart.js` answered 429. No add succeeded, so nothing needs clearing. |
+| 9 | Quick add, cards, search, predictive search, recommendations, sticky bar | **Not tested** | Draft products don't render on any storefront page, and there's no working copy. In the repo: `templates/collection.json` has `quick_add: none`; `pb-product-card` and `pb-featured` have no add form, but both print a "Sold out" badge for an unavailable product. |
+| 10 | Notify form (labels, consent line, tags per handle, success and error, keyboard, axe, 320 to 1440) | **Fail: not built** | No `notify` string in `snippets/buy-buttons.liquid` or under `pb.product.*` in `locales/en.default.json`. The existing-customer tag test wasn't run either. |
+| 11 | No "Sold out" text | **Fail in the repo** | `snippets/buy-buttons.liquid` prints a disabled "Sold out" button for an unavailable variant; the cards and `layout/theme.liquid` (`soldOut` string for variant changes) use it too |
+| 12 | Render note "Render. Final piece may vary." in gallery, zoom and mobile slider | **Fail: not built** | No such string in `sections`, `snippets` or the locale file |
+| 13 | Alt text starts "Concept render:" | **Fail** | All four product images start "Stand-in render:". Each product has one image. |
+| 14 | JSON-LD: OutOfStock, never InStock or PreOrder, prices as row 2 | **Not tested** | Needs a rendered product page. The repo still prints Shopify's `{{ product \| structured_data }}` unchanged, with no test. |
+| 15 | Open Graph tags | **Not tested** | `snippets/meta-tags.liquid` prints `og:price:amount` from `product.price` (the lowest variant price) and the render as `og:image`. Whether a render may be the share image isn't decided in D-74. |
+| 16 | Other channels, feeds, Shop app | **Pass today, re-test at go-live** | Published nowhere today. The publication titles the API returns don't name the Online Store, so the "Online Store only" check has to be read back right after the owner activates the products. |
+| 17 | Product copy against `04` §1, D-44 and D-74 | **Fail: unverified claims** | See below |
+| 18 | `shopify theme check` | **Pass** | Exit 0, 8 warnings (the baseline), on the repo at `c8fa93e` |
+| 19 | `node --test tests/*.test.cjs` | **Pass** | 11 of 11. No test covers the notify form, the render note or the structured data, because none exists yet. |
+
+### Product copy review (row 17)
+
+The same `custom.care_instructions`, `custom.patina_notes` and `custom.finish` text is on all four products. No banned phrase and no hypoallergenic, nickel-free, solid brass, waterproof or origin wording was found. These lines state facts that no decision or owner input records as verified:
+
+| Field | Text | Why it's flagged |
+| --- | --- | --- |
+| `finish` | "Raw brass or chrome (PVD)" | PVD is the owner's answer (D-74 (4)), but the supplier isn't chosen and hasn't confirmed the process |
+| `patina_notes` | "PVD chrome is a hard coating bonded to the brass. It keeps its bright silver finish and does not patina." | A durability promise close to the banned "tarnish-proof"; D-44 notes that chrome wears at contact points |
+| `patina_notes` | "Raw brass is uncoated ... Polish it back to a shine whenever you like." | "Uncoated" isn't confirmed by a supplier (some raw brass is lacquered) |
+| `care_instructions` | "Raw brass can leave a faint green mark on some skin; it washes off, and keeping the piece dry helps." | A skin claim; `04` §1 keeps skin wording out until it's proven for the product |
+| `care_instructions` | "Store it dry in a sealed pouch. Restore the shine with a polishing cloth or a brass cleaner." | Care steps not from a supplier or the owner |
+| `care_instructions` | "PVD chrome: wipe clean with mild soap, water and a soft cloth ... harsh chemicals, which can wear the coating." | Finish-specific care that D-44 says comes from the supplier; it also implies the piece is safe in water |
+| `fit_notes` (Junction) | "The open cuff can be gently squeezed or opened to fit; adjust it slowly and not too often." | "One adjustable size" is decided (D-74 (5)); how to adjust it isn't |
+
+Consistent with the decisions: `material` "Brass"; ring `fit_notes` "Whole US/CA ring sizes 5 to 13."; the Bellwoods chain lengths and lobster clasp (D-44); the descriptions' "Concept in development: design, finish and price may change before release." The SEO title and description are empty on all four. The Judge.me metafields hold only the app's empty "No reviews" widget; no legacy review is attached.
+
+### Not tested, and why
+
+- Everything that needs the unpublished D-74 theme copy (rows 9, 10, 12, 14, 15, and the design, keyboard, axe and width checks): the copy doesn't exist.
+- 35 of 40 `/cart/add.js` calls, 38 of 40 cart permalinks, `/cart.js`, `/products/<handle>` (expected 404 today), `/products.json`, search, predictive search, recommendations and the sitemap: Shopify's bot check returned 429 after the first few requests and was still returning it several minutes later. I stopped instead of retrying further.
+- Only testable once the products are Active on the Online Store: the sold-out refusal on `/cart/add.js` and the permalink for every variant (today they fail because the product is Draft); the cards, search, predictive search, recommendations and sticky bar; the live JSON-LD, Open Graph tags and `/products/<handle>.js`; the notify form's tags on a real sign-up; publication to the Online Store only.
+
 ## Coming-soon launch QA (2026-11-30)
 
 Runbook gate 6 (F-01, coming-soon scope) on unpublished theme `196453663042` at git `268bf70`, logged out, at 1440 and 390, Playwright Chromium with third-party trackers blocked. The full record is [`launch-log.md`](launch-log.md), "Step 2" and "Gate re-check before Step 4"; this is the summary. Nothing was published.
