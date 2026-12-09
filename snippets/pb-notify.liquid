@@ -27,9 +27,17 @@
   assign pb_heading_id = 'PbNotifyHeading-' | append: section_id
   assign pb_text_id = 'PbNotifyText-' | append: section_id
 
+  # Default heading: "Not for sale yet" for a prelaunch piece, "Out of stock" for one that has been on sale.
   assign pb_heading = block.settings.pb_notify_heading
   if pb_heading == blank
-    assign pb_heading = 'pb.product.notify.heading' | t
+    capture pb_prelaunch
+      render 'pb-stock-label', product: product, field: 'prelaunch'
+    endcapture
+    if pb_prelaunch == 'true'
+      assign pb_heading = 'pb.product.notify.heading' | t
+    else
+      assign pb_heading = 'pb.product.notify.heading_restock' | t
+    endif
   endif
   assign pb_text = block.settings.pb_notify_text
   if pb_text == blank
@@ -50,10 +58,10 @@
   {%- form 'customer', id: pb_form_id, class: 'pb-notify__form', aria-labelledby: pb_heading_id -%}
     <input type="hidden" name="contact[tags]" value="{{ pb_tags | escape }}">
     {%- if form.posted_successfully? -%}
-      <p id="{{ pb_heading_id }}" class="visually-hidden">{{ pb_heading | escape }}</p>
+      <p id="{{ pb_heading_id }}" class="visually-hidden">{{ pb_heading | escape_once }}</p>
       <p id="{{ pb_success_id }}" class="pb-notify__message pb-notify__message--success" role="status" tabindex="-1" autofocus>
         <span class="svg-wrapper">{{- 'icon-success.svg' | inline_asset_content -}}</span>
-        <span>{{ pb_success | escape }}</span>
+        <span>{{ pb_success | escape_once }}</span>
       </p>
     {%- else -%}
       {%- liquid
@@ -69,8 +77,8 @@
           hidden
         {% endunless %}
       >
-        <h2 id="{{ pb_heading_id }}" class="pb-notify__heading">{{ pb_heading | escape }}</h2>
-        <p id="{{ pb_text_id }}" class="pb-notify__text">{{ pb_text | escape }}</p>
+        <h2 id="{{ pb_heading_id }}" class="pb-notify__heading">{{ pb_heading | escape_once }}</h2>
+        <p id="{{ pb_text_id }}" class="pb-notify__text">{{ pb_text | escape_once }}</p>
         <label class="pb-notify__label" for="{{ pb_input_id }}">{{ 'pb.product.notify.label' | t }}</label>
         <input
           id="{{ pb_input_id }}"
@@ -101,7 +109,7 @@
           </p>
         {%- endif -%}
         <button type="submit" class="button button--primary button--full-width pb-notify__button" name="commit">
-          {{- pb_button | escape -}}
+          {{- pb_button | escape_once -}}
         </button>
         <div id="{{ pb_consent_id }}" class="pb-notify__consent">{{ block.settings.pb_notify_consent }}</div>
       </div>

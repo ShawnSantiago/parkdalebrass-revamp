@@ -9,6 +9,10 @@
   PB (optional; main-product passes them in the Archive layout, D-23):
   - pb_archive: {Boolean} Adds the role="status" add-to-bag confirmation line under the button.
   - pb_size_start: {Boolean} "Select a size" start state: an empty variant input and an aria-disabled button.
+  D-74, Archive layout only: while the selected variant can't be bought and the block's "Email me when in stock"
+  setting is on (with its consent wording filled in), the product form is `hidden` and snippets/pb-notify.liquid
+  shows instead. assets/pb-product.js swaps the two when the variant changes. A prelaunch piece's button reads
+  "Coming soon", never "Sold out" (snippets/pb-stock-label.liquid).
 
   Usage:
   {% render 'buy-buttons', block: block, product: product, product_form_id: product_form_id, section_id: section.id, show_pickup_availability: true %}
@@ -25,12 +29,38 @@
       if block.settings.show_dynamic_checkout and gift_card_recipient_feature_active == false
         assign show_dynamic_checkout = true
       endif
+
+      # PB: "Email me when in stock" in place of the button for an unavailable variant (D-74).
+      assign pb_notify = false
+      assign pb_notify_open = false
+      if pb_archive and block.settings.pb_notify and block.settings.pb_notify_consent != blank and gift_card_recipient_feature_active == false
+        for pb_notify_variant in product.variants
+          if pb_notify_variant.available == false
+            assign pb_notify = true
+            break
+          endif
+        endfor
+      endif
+      if pb_notify and pb_size_start != true and product.selected_or_first_available_variant != null
+        if product.selected_or_first_available_variant.available == false
+          assign pb_notify_open = true
+        endif
+      endif
+      capture pb_unavailable_label
+        render 'pb-stock-label', product: product
+      endcapture
+      # /PB
     -%}
 
     <product-form
       class="product-form"
       data-hide-errors="{{ gift_card_recipient_feature_active }}"
       data-section-id="{{ section.id }}"
+      {% comment %} PB: hidden while the notify form stands in for the button (D-74). {% endcomment %}
+      {% if pb_notify_open %}
+        hidden
+      {% endif %}
+      {% comment %} /PB {% endcomment %}
     >
       <div class="product-form__error-message-wrapper" role="alert" hidden>
         <span class="svg-wrapper">
@@ -103,7 +133,9 @@
                 {%- comment -%} /PB {%- endcomment -%}
                 {{ 'products.product.unavailable' | t }}
               {%- elsif product.selected_or_first_available_variant.available == false or quantity_rule_soldout -%}
-                {{ 'products.product.sold_out' | t }}
+                {%- comment -%} PB: "Coming soon" for a prelaunch piece, else Dawn's "Sold out" (D-74). {%- endcomment -%}
+                {{ pb_unavailable_label }}
+                {%- comment -%} /PB {%- endcomment -%}
               {%- else -%}
                 {{ 'products.product.add_to_cart' | t }}
               {%- endif -%}
@@ -119,6 +151,12 @@
     {%- comment -%} PB: add-to-bag confirmation, written by assets/pb-product.js (02 §6.2). {%- endcomment -%}
     {%- if pb_archive -%}
       <p id="PbProductStatus-{{ section_id }}" class="pb-product-status" role="status"></p>
+    {%- endif -%}
+    {%- comment -%} PB: the "Email me when in stock" form (D-74). Without consent wording it never renders. {%- endcomment -%}
+    {%- if pb_notify -%}
+      {%- render 'pb-notify', product: product, block: block, section_id: section_id, open: pb_notify_open -%}
+    {%- elsif pb_archive and block.settings.pb_notify and block.settings.pb_notify_consent == blank and request.design_mode -%}
+      <p class="pb-notify__consent pb-notify__consent--missing">{{ 'pb.product.notify.consent_missing' | t }}</p>
     {%- endif -%}
     {%- comment -%} /PB {%- endcomment -%}
   {%- else -%}

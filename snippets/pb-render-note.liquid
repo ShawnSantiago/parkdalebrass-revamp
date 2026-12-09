@@ -7,6 +7,7 @@
   Accepts:
   - media: {Object} Product media (required)
   - modal: {Boolean} true in the zoom view, where the note follows its image as a sibling
+  - variant_image: {Boolean} In the zoom view, the image belongs to a variant (Dawn hides those unless first)
 
   Usage:
   {% render 'pb-render-note', media: media %}
@@ -16,7 +17,11 @@
 -%}
 {%- if media.media_type == 'image' and pb_alt_start == 'concept render:' -%}
   {%- if modal -%}
-    <p class="pb-render-note pb-render-note--modal" data-pb-render-note>
+    <p
+      class="pb-render-note pb-render-note--modal{% if variant_image %} product__media-item--variant{% endif %}"
+      style="--pb-render-ratio: {{ media.preview_image.aspect_ratio | default: 1.0 }};"
+      data-pb-render-note
+    >
       <span class="pb-image-label pb-render-note__label">{{ 'pb.product.render_note' | t }}</span>
     </p>
   {%- else -%}
