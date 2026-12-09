@@ -1,0 +1,1232 @@
+{
+ "readAtUtc": "2026-12-09T16:40:00Z",
+ "source": "Fresh read 2026-12-09 (Admin GraphQL, query only): articles with updated_at after 2026-11-30T15:00Z = 0; newest updatedAt on any article = 2026-11-28T02:22:48Z; 108 published. So the state below, from backup/launch-2026-11-30/articles.json, is the current state. Bodies: backup/launch-2026-11-30/articles-to-hide/<handle>.html (78 of 78 present).",
+ "count": 78,
+ "keepPublished": [
+  {
+   "id": "gid://shopify/Article/610168635714",
+   "handle": "brass-jewelry",
+   "publishedAt": "2025-04-18T18:19:32Z"
+  },
+  {
+   "id": "gid://shopify/Article/610168799554",
+   "handle": "does-brass-tarnish",
+   "publishedAt": "2025-04-18T19:49:23Z"
+  },
+  {
+   "id": "gid://shopify/Article/610168963394",
+   "handle": "does-brass-turn-your-skin-green",
+   "publishedAt": "2025-04-18T21:29:15Z"
+  },
+  {
+   "id": "gid://shopify/Article/610169061698",
+   "handle": "does-brass-turn-green",
+   "publishedAt": "2025-04-18T22:16:07Z"
+  },
+  {
+   "id": "gid://shopify/Article/610169192770",
+   "handle": "does-brass-jewelry-tarnish",
+   "publishedAt": "2025-04-19T03:29:57Z"
+  },
+  {
+   "id": "gid://shopify/Article/610169618754",
+   "handle": "brass-necklace",
+   "publishedAt": "2025-04-19T09:29:43Z"
+  },
+  {
+   "id": "gid://shopify/Article/610170339650",
+   "handle": "how-to-clean-brass-jewelry",
+   "publishedAt": "2025-04-19T15:30:10Z"
+  },
+  {
+   "id": "gid://shopify/Article/610172436802",
+   "handle": "brass-jewelry-tarnish",
+   "publishedAt": "2025-04-20T03:29:52Z"
+  },
+  {
+   "id": "gid://shopify/Article/610172764482",
+   "handle": "is-brass-good-for-jewelry",
+   "publishedAt": "2025-04-20T09:30:28Z"
+  },
+  {
+   "id": "gid://shopify/Article/610173059394",
+   "handle": "is-brass-jewelry-good",
+   "publishedAt": "2025-04-20T15:29:56Z"
+  },
+  {
+   "id": "gid://shopify/Article/610173387074",
+   "handle": "does-brass-jewelry-turn-green",
+   "publishedAt": "2025-04-20T21:29:43Z"
+  },
+  {
+   "id": "gid://shopify/Article/610184724802",
+   "handle": "why-your-brass-jewelry-needs-polishing",
+   "publishedAt": "2025-04-21T13:12:39Z"
+  },
+  {
+   "id": "gid://shopify/Article/610185085250",
+   "handle": "does-brass-jewelry-turn-skin-green",
+   "publishedAt": "2025-04-21T15:30:06Z"
+  },
+  {
+   "id": "gid://shopify/Article/610185642306",
+   "handle": "brass-mens-jewelry",
+   "publishedAt": "2025-04-21T21:29:42Z"
+  },
+  {
+   "id": "gid://shopify/Article/610186264898",
+   "handle": "why-cleaning-brass-jewelry-matters",
+   "publishedAt": "2025-04-22T03:29:40Z"
+  },
+  {
+   "id": "gid://shopify/Article/610187444546",
+   "handle": "what-is-brass-made-of",
+   "publishedAt": "2025-04-22T09:30:02Z"
+  },
+  {
+   "id": "gid://shopify/Article/610189574466",
+   "handle": "is-brass-jewelry-waterproof",
+   "publishedAt": "2025-04-22T15:30:14Z"
+  },
+  {
+   "id": "gid://shopify/Article/610191868226",
+   "handle": "why-cleaning-your-brass-jewelry-is-essential",
+   "publishedAt": "2025-04-22T21:29:31Z"
+  },
+  {
+   "id": "gid://shopify/Article/610192589122",
+   "handle": "brass-vs-gold-jewelry-choosing-right-metal",
+   "publishedAt": "2025-04-23T03:29:30Z"
+  },
+  {
+   "id": "gid://shopify/Article/610193080642",
+   "handle": "will-brass-jewelry-tarnish",
+   "publishedAt": "2025-04-23T09:30:15Z"
+  },
+  {
+   "id": "gid://shopify/Article/610194850114",
+   "handle": "importance-right-brass-cleaner",
+   "publishedAt": "2025-04-23T15:30:27Z"
+  },
+  {
+   "id": "gid://shopify/Article/610195538242",
+   "handle": "is-brass-good-metal-for-mens-jewelry",
+   "publishedAt": "2025-04-23T21:30:32Z"
+  },
+  {
+   "id": "gid://shopify/Article/610196619586",
+   "handle": "brass-tarnish-jewelry-changes-color",
+   "publishedAt": "2025-04-24T03:29:38Z"
+  },
+  {
+   "id": "gid://shopify/Article/610199404866",
+   "handle": "gold-plated-brass-jewelry",
+   "publishedAt": "2025-04-24T09:30:11Z"
+  },
+  {
+   "id": "gid://shopify/Article/610201010498",
+   "handle": "mens-brass-jewelry-durability",
+   "publishedAt": "2025-04-24T15:31:02Z"
+  },
+  {
+   "id": "gid://shopify/Article/610202517826",
+   "handle": "brass-jewelry-box-collection",
+   "publishedAt": "2025-04-24T21:30:45Z"
+  },
+  {
+   "id": "gid://shopify/Article/610210185538",
+   "handle": "importance-cleaning-brass-jewelry",
+   "publishedAt": "2025-04-25T03:29:37Z"
+  },
+  {
+   "id": "gid://shopify/Article/610213855554",
+   "handle": "brass-vs-bronze-jewelry-guide",
+   "publishedAt": "2025-04-25T09:30:05Z"
+  },
+  {
+   "id": "gid://shopify/Article/610215231810",
+   "handle": "why-choose-brass-cz-jewelry",
+   "publishedAt": "2025-04-25T15:29:56Z"
+  },
+  {
+   "id": "gid://shopify/Article/610216771906",
+   "handle": "what-is-brass-jewelry-metal",
+   "publishedAt": "2025-04-25T21:30:22Z"
+  }
+ ],
+ "articles": [
+  {
+   "id": "gid://shopify/Article/383558516798",
+   "handle": "5-essential-smoking-accessories-everyone-needs",
+   "title": "5 Essential Accessories You Need For Your Session",
+   "isPublished": true,
+   "publishedAt": "2019-12-17T18:12:00Z",
+   "tags": [],
+   "templateSuffix": "",
+   "updatedAt": "2021-10-19T10:30:09Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/384240255038",
+   "handle": "a-review-of-the-brockton-by-alyssa-yeoman",
+   "title": "A Review of The Brockton by Alyssa Yeoman",
+   "isPublished": true,
+   "publishedAt": "2020-03-02T15:03:00Z",
+   "tags": [
+    "Brockton",
+    "review"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-10-19T10:29:21Z",
+   "e08Basis": "OD-8 (D-69); D-16, D-39"
+  },
+  {
+   "id": "gid://shopify/Article/386155839550",
+   "handle": "how-to-clean-a-metal-smoking-pipe",
+   "title": "How to Clean a Metal Smoking Pipe",
+   "isPublished": true,
+   "publishedAt": "2020-03-23T16:36:00Z",
+   "tags": [
+    "Brockton",
+    "Cleaning tips",
+    "Pipe care"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-06-07T22:27:06Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/386703884350",
+   "handle": "stretch-your-cannabis-stash-in-lockdown",
+   "title": "How to Stretch Your Cannabis Stash",
+   "isPublished": true,
+   "publishedAt": "2020-04-09T17:59:00Z",
+   "tags": [
+    "Brockton",
+    "Cannabis",
+    "Tips"
+   ],
+   "templateSuffix": null,
+   "updatedAt": "2020-05-27T10:14:10Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/386766274622",
+   "handle": "best-smoke-shops-in-toronto",
+   "title": "Best Smoke Shops in Toronto",
+   "isPublished": true,
+   "publishedAt": "2020-04-16T16:08:00Z",
+   "tags": [
+    "Cannabis",
+    "Toronto"
+   ],
+   "templateSuffix": null,
+   "updatedAt": "2020-05-27T10:12:57Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/386828959806",
+   "handle": "how-to-smoke-a-pipe",
+   "title": "How to Smoke a Pipe",
+   "isPublished": true,
+   "publishedAt": "2020-04-21T20:19:00Z",
+   "tags": [
+    "Pipe care",
+    "Pipes"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-05-19T19:41:25Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/387040346174",
+   "handle": "lockdown-cannabis-strains-for-2020",
+   "title": "NoviceMedicalGrower\u2019s Lockdown Strains for 2020",
+   "isPublished": true,
+   "publishedAt": "2020-04-28T17:18:00Z",
+   "tags": [
+    "Cannabis",
+    "Guest Post",
+    "Strains"
+   ],
+   "templateSuffix": null,
+   "updatedAt": "2020-05-27T10:11:58Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/387607953470",
+   "handle": "redesigning-home-grow-grass-and-grain-co",
+   "title": "Redesigning the Home Grow with Grass + Grain Co.",
+   "isPublished": true,
+   "publishedAt": "2020-05-11T11:54:00Z",
+   "tags": [
+    "Canada",
+    "Cannabis",
+    "Community"
+   ],
+   "templateSuffix": null,
+   "updatedAt": "2020-05-27T10:11:02Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/389418811454",
+   "handle": "powerful-people-and-smoking-pipes",
+   "title": "Powerful People and Smoking Pipes",
+   "isPublished": true,
+   "publishedAt": "2020-05-19T12:13:00Z",
+   "tags": [
+    "Pipes"
+   ],
+   "templateSuffix": null,
+   "updatedAt": "2020-05-27T10:10:21Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/389530419262",
+   "handle": "how-to-use-hemp-wick",
+   "title": "How to Use Hemp Wick",
+   "isPublished": true,
+   "publishedAt": "2020-05-27T21:45:00Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis accessories"
+   ],
+   "templateSuffix": null,
+   "updatedAt": "2020-05-27T21:59:48Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/390029672510",
+   "handle": "how-cannabis-makes-your-life-happier",
+   "title": "How Cannabis Makes Your Life Happier",
+   "isPublished": true,
+   "publishedAt": "2020-07-14T12:43:00Z",
+   "tags": [
+    "Cannabis"
+   ],
+   "templateSuffix": null,
+   "updatedAt": "2020-07-14T13:01:46Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/390193840190",
+   "handle": "canada-and-the-cannabis-stigma",
+   "title": "Canada and the Cannabis Stigma",
+   "isPublished": true,
+   "publishedAt": "2020-07-27T16:53:00Z",
+   "tags": [
+    "Canada",
+    "Cannabis"
+   ],
+   "templateSuffix": null,
+   "updatedAt": "2020-07-27T17:25:33Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/390461456446",
+   "handle": "a-beginners-guide-to-hash",
+   "title": "A Beginner's Guide to Hash",
+   "isPublished": true,
+   "publishedAt": "2020-08-18T12:13:00Z",
+   "tags": [
+    "Cannabis"
+   ],
+   "templateSuffix": null,
+   "updatedAt": "2020-08-18T12:35:35Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/390533677118",
+   "handle": "does-coughing-get-you-higher",
+   "title": "Cannabis Myths: Does Coughing Get You Higher?",
+   "isPublished": true,
+   "publishedAt": "2020-08-25T11:53:00Z",
+   "tags": [
+    "Cannabis"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-08-31T11:35:01Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/390689783870",
+   "handle": "does-legalization-affect-youth-cannabis-use",
+   "title": "Does Legalization Affect Youth Cannabis Use?",
+   "isPublished": true,
+   "publishedAt": "2020-09-08T12:14:00Z",
+   "tags": [
+    "Canada",
+    "Cannabis"
+   ],
+   "templateSuffix": null,
+   "updatedAt": "2020-09-08T14:07:32Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/390882656318",
+   "handle": "the-best-cannabis-strains-for-autumn",
+   "title": "The Best Cannabis Strains for Autumn",
+   "isPublished": true,
+   "publishedAt": "2020-09-22T13:18:42Z",
+   "tags": [
+    "Canada",
+    "Cannabis",
+    "Strains"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2020-09-22T14:25:26Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/390950355006",
+   "handle": "what-you-need-to-know-about-coffee-and-cannabis",
+   "title": "What You Need to Know About Coffee and Cannabis",
+   "isPublished": true,
+   "publishedAt": "2020-09-29T14:07:09Z",
+   "tags": [
+    "Cannabis"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2020-09-29T14:40:57Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/391025164350",
+   "handle": "how-to-manage-your-weed-tolerance",
+   "title": "How to Manage Your Weed Tolerance",
+   "isPublished": true,
+   "publishedAt": "2020-10-05T21:30:04Z",
+   "tags": [
+    "Cannabis"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2020-10-08T19:36:57Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/391095255102",
+   "handle": "do-genetics-influence-your-cannabis-response",
+   "title": "Do Genetics Influence Your Cannabis Response?",
+   "isPublished": true,
+   "publishedAt": "2020-10-13T08:31:19Z",
+   "tags": [
+    "Cannabis"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2020-10-20T09:01:19Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/391132086334",
+   "handle": "history-of-cannabis-persecutions-in-canada",
+   "title": "History of Cannabis Persecutions in Canada",
+   "isPublished": true,
+   "publishedAt": "2020-10-20T12:59:16Z",
+   "tags": [
+    "Canada",
+    "Cannabis"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2020-10-20T13:08:48Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/555570528318",
+   "handle": "the-origins-of-the-metal-smoking-pipe",
+   "title": "The Origins of the Metal Smoking Pipe",
+   "isPublished": true,
+   "publishedAt": "2021-04-07T16:13:49Z",
+   "tags": [
+    "Pipes"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-05-24T00:15:47Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/555671552062",
+   "handle": "the-pros-and-cons-of-metal-smoking-pipes",
+   "title": "The Pros and Cons of Metal Smoking Pipes",
+   "isPublished": true,
+   "publishedAt": "2021-05-04T09:24:14Z",
+   "tags": [
+    "Pipes",
+    "Tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-06-07T21:54:18Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/555709530174",
+   "handle": "how-to-choose-the-best-rolling-tray",
+   "title": "How to Choose The Best Rolling Tray",
+   "isPublished": true,
+   "publishedAt": "2021-05-12T17:37:01Z",
+   "tags": [
+    "Cannabis accessories",
+    "Tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-05-12T17:43:03Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/555759042622",
+   "handle": "a-beginners-guide-to-pipes",
+   "title": "A Beginner's Guide to Pipes",
+   "isPublished": true,
+   "publishedAt": "2021-05-19T19:34:02Z",
+   "tags": [
+    "Cleaning tips",
+    "Pipe care",
+    "Pipes"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-05-24T00:22:30Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/555787485246",
+   "handle": "the-brockton-versus-the-proto-pipe",
+   "title": "The Brockton Versus The Proto Pipe",
+   "isPublished": true,
+   "publishedAt": "2021-05-25T19:18:33Z",
+   "tags": [
+    "Brockton",
+    "Pipes"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-10-08T01:13:55Z",
+   "e08Basis": "OD-8 (D-69); D-16, D-39"
+  },
+  {
+   "id": "gid://shopify/Article/555822841918",
+   "handle": "celebrating-craft-cannabis-with-lowell-farms-origin-collection",
+   "title": "Celebrating Craft Cannabis with Lowell Farms\u2019 Origin Collection",
+   "isPublished": true,
+   "publishedAt": "2021-06-02T12:10:10Z",
+   "tags": [
+    "Cannabis",
+    "Community",
+    "Strains"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-06-02T12:11:21Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/555916591166",
+   "handle": "why-metal-pipes-are-better-than-glass-pipes",
+   "title": "Why Metal Pipes Are Better than Glass Pipes",
+   "isPublished": true,
+   "publishedAt": "2021-06-18T16:30:14Z",
+   "tags": [
+    "Pipes"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-06-18T16:40:08Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/555935399998",
+   "handle": "4-reasons-to-love-clippers-lighters",
+   "title": "4 Reasons to Love Clippers Lighters",
+   "isPublished": true,
+   "publishedAt": "2021-06-23T19:12:44Z",
+   "tags": [
+    "Cannabis accessories"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-06-23T19:12:45Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/555980128318",
+   "handle": "how-to-clean-a-weed-pipe",
+   "title": "How to Clean A Weed Pipe",
+   "isPublished": true,
+   "publishedAt": "2021-07-02T17:06:04Z",
+   "tags": [
+    "Cleaning tips",
+    "Pipes"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-07-02T17:11:47Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556011061310",
+   "handle": "what-is-grasscity",
+   "title": "What is GrassCity?",
+   "isPublished": true,
+   "publishedAt": "2021-07-09T19:40:03Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis accessories"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-07-09T19:46:18Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556024660030",
+   "handle": "5-tips-to-find-the-perfect-pot-pipe",
+   "title": "5 Tips to Find the Perfect Pot Pipe",
+   "isPublished": true,
+   "publishedAt": "2021-07-13T16:27:19Z",
+   "tags": [],
+   "templateSuffix": "",
+   "updatedAt": "2021-07-13T16:35:14Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556070043710",
+   "handle": "why-you-should-try-king-palm",
+   "title": "Why You Should Try King Palm",
+   "isPublished": true,
+   "publishedAt": "2021-07-26T15:07:32Z",
+   "tags": [],
+   "templateSuffix": "",
+   "updatedAt": "2021-07-26T15:07:34Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556097503294",
+   "handle": "10-classic-smoking-pipe-types",
+   "title": "10 Classic Smoking Pipe Types",
+   "isPublished": true,
+   "publishedAt": "2021-08-02T19:52:07Z",
+   "tags": [
+    "Pipes",
+    "Tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-08-02T19:52:08Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556123291710",
+   "handle": "the-pot-leaf-in-history",
+   "title": "The Pot Leaf in History",
+   "isPublished": true,
+   "publishedAt": "2021-08-09T22:29:48Z",
+   "tags": [
+    "Cannabis"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-08-09T22:35:33Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556181946430",
+   "handle": "how-to-clean-a-metal-one-hitter",
+   "title": "How to Clean A Metal One Hitter",
+   "isPublished": true,
+   "publishedAt": "2021-08-26T12:53:32Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis accessories",
+    "Cleaning tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-08-26T12:53:33Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556204392510",
+   "handle": "does-smoking-more-get-you-higher",
+   "title": "Does Smoking More Get You Higher?",
+   "isPublished": true,
+   "publishedAt": "2021-09-02T14:35:08Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis Education"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-09-02T14:44:48Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556232900670",
+   "handle": "recreational-cannabis-and-canna-provisions",
+   "title": "Recreational Cannabis and Canna Provisions",
+   "isPublished": true,
+   "publishedAt": "2021-09-10T19:48:54Z",
+   "tags": [
+    "Cannabis",
+    "Community"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-09-10T19:57:36Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556247744574",
+   "handle": "how-to-choose-the-best-pipe-tobacco",
+   "title": "How to Choose the Best Pipe Tobacco",
+   "isPublished": true,
+   "publishedAt": "2021-09-16T18:30:21Z",
+   "tags": [
+    "Pipes",
+    "Tobacco"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-09-16T18:35:17Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556274876478",
+   "handle": "cannabis-myths-does-thc-indicate-the-strength-of-a-cannabis-strain",
+   "title": "Cannabis Myths: Does THC Indicate the Strength of a Cannabis Strain?",
+   "isPublished": true,
+   "publishedAt": "2021-09-24T16:18:03Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis Education",
+    "Strains"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-09-24T16:23:37Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556301156414",
+   "handle": "whats-to-come-for-canadian-cannabis",
+   "title": "What's to Come for Canadian Cannabis?",
+   "isPublished": true,
+   "publishedAt": "2021-10-01T20:34:57Z",
+   "tags": [
+    "Canada",
+    "Cannabis"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-10-01T20:34:58Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556330516542",
+   "handle": "why-you-should-try-metal-weed-pipes",
+   "title": "Why You Should Try Metal Weed Pipes",
+   "isPublished": true,
+   "publishedAt": "2021-10-08T22:50:47Z",
+   "tags": [
+    "Cannabis accessories",
+    "Pipes",
+    "Tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-10-08T23:00:22Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556370133054",
+   "handle": "five-cannabis-cookbooks-to-try-this-fall",
+   "title": "Five Cannabis Cookbooks to Try This Fall!",
+   "isPublished": true,
+   "publishedAt": "2021-10-22T21:56:11Z",
+   "tags": [
+    "Cannabis"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-10-22T21:56:13Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556395823166",
+   "handle": "3-benefits-of-a-smoking-pipe-with-a-lid",
+   "title": "3 Benefits of a Smoking Pipe With a Lid",
+   "isPublished": true,
+   "publishedAt": "2021-10-29T20:56:03Z",
+   "tags": [
+    "Brockton",
+    "Pipes"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-10-29T20:56:04Z",
+   "e08Basis": "OD-8 (D-69); D-16, D-39"
+  },
+  {
+   "id": "gid://shopify/Article/556423118910",
+   "handle": "room-to-grow-in-the-canadian-cannabis-industry",
+   "title": "Room to Grow in the Canadian Cannabis Industry",
+   "isPublished": true,
+   "publishedAt": "2021-11-08T22:41:19Z",
+   "tags": [
+    "Canada",
+    "Cannabis",
+    "Community"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-11-08T22:52:36Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556444483646",
+   "handle": "4-easy-holiday-gifts-for-the-stoner-in-your-life",
+   "title": "4 Easy Holiday Gifts for the Stoner in Your Life",
+   "isPublished": true,
+   "publishedAt": "2021-11-15T17:33:57Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis accessories",
+    "Tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-11-15T17:34:02Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556481904702",
+   "handle": "the-bright-history-of-brass",
+   "title": "The Bright History of Brass",
+   "isPublished": true,
+   "publishedAt": "2021-11-25T21:04:07Z",
+   "tags": [
+    "Brass"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-11-25T21:04:09Z",
+   "e08Basis": "D-72; D-53; G-18"
+  },
+  {
+   "id": "gid://shopify/Article/556510675006",
+   "handle": "what-made-cannabis-essential-in-2020",
+   "title": "What made cannabis essential in 2020?",
+   "isPublished": true,
+   "publishedAt": "2021-12-07T16:54:59Z",
+   "tags": [
+    "Canada",
+    "Cannabis",
+    "Toronto"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-12-07T16:55:00Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556535119934",
+   "handle": "cannabis-in-film-history",
+   "title": "Cannabis in Film History",
+   "isPublished": true,
+   "publishedAt": "2021-12-14T16:45:25Z",
+   "tags": [
+    "Cannabis Culture"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2021-12-14T16:52:19Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556675366974",
+   "handle": "how-to-pick-the-best-pipe-for-you",
+   "title": "How to Pick the Best Pipe For You",
+   "isPublished": true,
+   "publishedAt": "2022-02-03T17:07:11Z",
+   "tags": [
+    "Pipes",
+    "Tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-02-03T17:15:20Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556704071742",
+   "handle": "the-parkdale-brass-story",
+   "title": "The Parkdale Brass Story",
+   "isPublished": true,
+   "publishedAt": "2022-02-13T14:42:27Z",
+   "tags": [],
+   "templateSuffix": "",
+   "updatedAt": "2022-02-16T15:04:33Z",
+   "e08Basis": "OD-13 (D-69)"
+  },
+  {
+   "id": "gid://shopify/Article/556722421822",
+   "handle": "how-to-roll-a-joint",
+   "title": "How to Roll a Joint",
+   "isPublished": true,
+   "publishedAt": "2022-02-18T13:43:56Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis Education",
+    "Tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-02-18T13:48:24Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556751880254",
+   "handle": "how-to-roll-a-blunt",
+   "title": "How to Roll a Blunt",
+   "isPublished": true,
+   "publishedAt": "2022-02-26T13:55:40Z",
+   "tags": [
+    "Cannabis",
+    "Tips",
+    "Tobacco"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-02-26T14:00:59Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556791660606",
+   "handle": "the-ancient-history-of-hemp",
+   "title": "The Ancient History of Hemp",
+   "isPublished": true,
+   "publishedAt": "2022-03-05T10:52:59Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis Culture",
+    "Cannabis Education"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-03-05T10:58:54Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556812402750",
+   "handle": "cannabis-and-sustainability",
+   "title": "Cannabis and Sustainability",
+   "isPublished": true,
+   "publishedAt": "2022-03-13T21:43:46Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis Education",
+    "Community"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-03-13T21:49:25Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556869713982",
+   "handle": "smoking-legends-who-invented-the-proto-pipe",
+   "title": "Smoking Legends: Who Invented the Proto Pipe?",
+   "isPublished": true,
+   "publishedAt": "2022-03-27T17:50:25Z",
+   "tags": [
+    "Cannabis Culture",
+    "Community",
+    "Pipes"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-03-27T17:52:08Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556914737214",
+   "handle": "how-to-clean-a-santa-cruz-shredder",
+   "title": "How to Clean A Santa Cruz Shredder",
+   "isPublished": true,
+   "publishedAt": "2022-04-10T21:21:53Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis accessories",
+    "Cleaning tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-04-10T21:30:04Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/556932792382",
+   "handle": "what-are-the-parts-of-a-pipe",
+   "title": "What Are the Parts of a Pipe?",
+   "isPublished": true,
+   "publishedAt": "2022-04-18T21:26:34Z",
+   "tags": [
+    "Cannabis",
+    "Pipes",
+    "Tips",
+    "Tobacco"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-04-18T21:26:35Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557085163582",
+   "handle": "how-to-use-pipe-screens",
+   "title": "How to Use Pipe Screens",
+   "isPublished": true,
+   "publishedAt": "2022-05-08T21:42:56Z",
+   "tags": [
+    "Cannabis accessories",
+    "Pipe care",
+    "Pipes"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-05-08T21:45:18Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557137657918",
+   "handle": "indulge-in-cannabis-vodka-this-summer",
+   "title": "Indulge in Cannabis Vodka this Summer",
+   "isPublished": true,
+   "publishedAt": "2022-05-26T22:24:17Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis Culture"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-05-26T22:24:18Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557285179454",
+   "handle": "will-cannabis-lounges-come-to-canada",
+   "title": "Will Cannabis Lounges Come to Canada?",
+   "isPublished": true,
+   "publishedAt": "2022-07-18T08:21:38Z",
+   "tags": [
+    "Canada",
+    "Cannabis",
+    "Cannabis Culture",
+    "Community"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-07-18T08:21:38Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557329907774",
+   "handle": "national-cannabis-festivals-in-2022",
+   "title": "National Cannabis Festivals in 2022",
+   "isPublished": true,
+   "publishedAt": "2022-08-02T23:28:21Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis Culture",
+    "Community"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-08-26T20:34:56Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557338558526",
+   "handle": "does-weed-have-calories",
+   "title": "Does Weed Have Calories?",
+   "isPublished": true,
+   "publishedAt": "2022-08-08T13:00:00Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis Culture",
+    "Cannabis Education"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-08-08T13:00:00Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557381877822",
+   "handle": "what-is-weed-aesthetic",
+   "title": "What Is Weed Aesthetic?",
+   "isPublished": true,
+   "publishedAt": "2022-08-15T14:21:07Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis accessories",
+    "Cannabis Culture"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-08-17T11:54:58Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557381943358",
+   "handle": "how-long-does-weed-stay-good",
+   "title": "How Long Does Weed Stay Good?",
+   "isPublished": true,
+   "publishedAt": "2022-08-17T13:00:00Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis Education",
+    "Tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-08-17T13:00:00Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557382074430",
+   "handle": "pipe-vs-bong-for-smoking-weed",
+   "title": "Pipe VS. Bong for Smoking Weed: A Fair Comparison",
+   "isPublished": true,
+   "publishedAt": "2022-08-19T04:00:00Z",
+   "tags": [
+    "Guest Post"
+   ],
+   "templateSuffix": null,
+   "updatedAt": "2023-01-17T14:08:05Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557389676606",
+   "handle": "how-to-inhale-weed",
+   "title": "How to Inhale Weed",
+   "isPublished": true,
+   "publishedAt": "2022-08-22T12:00:00Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis accessories",
+    "Pipes"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-08-22T12:00:00Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557475790910",
+   "handle": "how-to-recover-from-edibles",
+   "title": "How to Recover From Edibles",
+   "isPublished": true,
+   "publishedAt": "2022-09-14T04:00:01Z",
+   "tags": [
+    "Cannabis",
+    "Edibles"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-09-14T04:00:01Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557475823678",
+   "handle": "best-things-to-do-when-high",
+   "title": "Best Things To Do When High",
+   "isPublished": true,
+   "publishedAt": "2022-09-16T16:00:00Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis Culture",
+    "Tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-09-16T16:00:00Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557476151358",
+   "handle": "how-to-roll-a-rose-blunt",
+   "title": "How To Roll A Rose Blunt",
+   "isPublished": true,
+   "publishedAt": "2022-09-19T16:00:01Z",
+   "tags": [
+    "Cannabis",
+    "Cannabis accessories",
+    "Cannabis Culture",
+    "Tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-09-19T16:00:01Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557492011070",
+   "handle": "all-you-need-to-know-about-taking-a-tolerance-break-from-weed",
+   "title": "All You Need To Know About Taking A Tolerance Break from Weed",
+   "isPublished": true,
+   "publishedAt": "2022-09-22T00:01:07Z",
+   "tags": [],
+   "templateSuffix": "",
+   "updatedAt": "2022-09-22T00:01:09Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557492043838",
+   "handle": "the-science-behind-why-weed-makes-you-hungry",
+   "title": "The Science Behind Why Weed Makes You Hungry",
+   "isPublished": true,
+   "publishedAt": "2022-09-23T13:00:00Z",
+   "tags": [],
+   "templateSuffix": "",
+   "updatedAt": "2022-09-23T13:00:00Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/557507444798",
+   "handle": "how-to-smoke-shatter",
+   "title": "How to Smoke Shatter",
+   "isPublished": true,
+   "publishedAt": "2022-10-03T13:00:01Z",
+   "tags": [],
+   "templateSuffix": "",
+   "updatedAt": "2022-10-03T13:00:01Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/604615246146",
+   "handle": "how-to-come-down-from-a-high",
+   "title": "How To Come Down From A High",
+   "isPublished": true,
+   "publishedAt": "2022-12-06T16:15:56Z",
+   "tags": [
+    "Cannabis Education",
+    "Tips"
+   ],
+   "templateSuffix": "",
+   "updatedAt": "2022-12-06T16:15:56Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/605670375746",
+   "handle": "how-long-does-cannabis-stay-good",
+   "title": "How Long Does Cannabis Stay Good?",
+   "isPublished": true,
+   "publishedAt": "2023-07-13T00:41:52Z",
+   "tags": [],
+   "templateSuffix": "",
+   "updatedAt": "2023-07-13T00:41:52Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/605898178882",
+   "handle": "why-is-a-proto-pipe-so-expensive-a-deep-dive-into-the-cannabis-accessories-industry",
+   "title": "Why is a Proto Pipe So Expensive? A Deep Dive into the Cannabis Accessories Industry",
+   "isPublished": true,
+   "publishedAt": "2023-08-21T23:53:09Z",
+   "tags": [],
+   "templateSuffix": "",
+   "updatedAt": "2023-08-21T23:56:55Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/607094276418",
+   "handle": "the-rise-and-fall-of-the-proto-pipe-a-cannabis-legend",
+   "title": "The Rise and Fall of the Proto Pipe: A Cannabis Legend",
+   "isPublished": true,
+   "publishedAt": "2023-12-28T18:41:57Z",
+   "tags": [],
+   "templateSuffix": "",
+   "updatedAt": "2023-12-28T18:41:57Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  },
+  {
+   "id": "gid://shopify/Article/608697352514",
+   "handle": "slow-smoking-on-the-go-with-the-bellwoods",
+   "title": "Slow Smoking on the Go with The Bellwoods",
+   "isPublished": true,
+   "publishedAt": "2024-06-04T01:41:42Z",
+   "tags": [],
+   "templateSuffix": "",
+   "updatedAt": "2024-06-04T01:41:42Z",
+   "e08Basis": "OD-8 (D-69); D-16, D-39"
+  },
+  {
+   "id": "gid://shopify/Article/608903135554",
+   "handle": "revive-your-smoking-ritual",
+   "title": "Revive Your Smoking Ritual",
+   "isPublished": true,
+   "publishedAt": "2024-07-23T13:27:51Z",
+   "tags": [],
+   "templateSuffix": "",
+   "updatedAt": "2024-07-23T13:27:52Z",
+   "e08Basis": "OD-9 (D-69); D-16"
+  }
+ ]
+}
