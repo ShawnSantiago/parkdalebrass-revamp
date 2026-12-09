@@ -172,3 +172,101 @@ Read-only. No mutation was sent, nothing was pushed, published or deleted, and n
 6. **Step 8:** the owner deactivates the US and International markets, once the Markets screenshot exists or is waived.
 7. **Step 9** smoke test, with the D-73 exceptions; **Step 10** Search Console; **Step 11** close.
 8. If anything in the rollback triggers shows: the owner publishes `168071168322` again (spare: `196658889026`), then the §4 rows that apply.
+
+## Launch clean-up 2026-12-09
+
+Agent session, with the owner in chat. Owner's words today, after being told the list by name: **"Go on the clean-up, drop Yoast"**. It covers runbook Steps 5.3, 5.4, 6.2, 7.1, 7.2 and 7.3 ([`launch-status-2026-12-08.md`](launch-status-2026-12-08.md) §5 rows 1 to 5 and 7). Not run here: the owner-only steps (Preferences, the Contact information policy, markets, the Admin app clean-up, the privacy policy), Step 5.5 (deferred, D-73), the legacy products (already Draft, left as they are) and the four D-74 products (stay Draft). Change record: [`changes/launch-cleanup-2026-12-09.md`](changes/launch-cleanup-2026-12-09.md). Nothing was published, pushed or uninstalled; no theme was touched; no git state changed.
+
+| Time (UTC) | Who | Action | Result | Evidence |
+| --- | --- | --- | --- | --- |
+| 16:36 to 16:38 | Agent | **Step 0, backup.** Fresh read of all 21 redirects, all 133 articles (by `updatedAt` and published state), all 18 collections with publications, all 20 pages with `seo.hidden` | Every value equals the 2026-11-30 backup: 21 redirects with the same IDs; no article changed since 2026-11-28; 108 published (78 legacy, 30 `journal`); the 14 legacy collections on 4 publications each; the four pages with `seo.hidden` = 1. All 78 article bodies are in `backup/launch-2026-11-30/articles-to-hide/`; none missing | [`backup/2026-12-09/`](backup/2026-12-09/README.md) |
+| 16:38 | Agent | **Step 5.3, 14 legacy collections:** `publishableUnpublish` on `Collection/158879023166` (`metal-smoking-pipes`) for its 4 publications | **Refused by the Shopify connector before it reached the store** ("Unpublishing is blocked to prevent accidental storefront catalog removal"). Nothing changed. Not retried and not worked around. **All 14 are still published on 4 publications each: the owner's step in Admin** (change record §4) | Read-back at 16:48: 14 × 4 publications, all published |
+| 16:38 to 16:40 | Agent | **Step 5.4, 78 articles hidden:** `articleUpdate` with `isPublished: false`, three batches of 26. Nothing else sent: no body, title, handle or tag | 78 of 78 returned `isPublished: false`, no user error. Read-back: 30 articles published, each tagged exactly `journal`; 103 hidden (25 from before and these 78). `the-bright-history-of-brass` and `the-parkdale-brass-story` are among the 78. None deleted | IDs below |
+| 16:40 | Agent | **Step 7.2, the 4 old Brockton redirects deleted** (`urlRedirectDelete`). Owner told by path beforehand | 4 of 4 deleted, no user error | IDs, paths and targets below |
+| 16:41 | Agent | **Step 7.1, the 17 legacy redirects deleted** (16 to `/`, and `/blogs/news/blog-post`). Owner told by path beforehand | 17 of 17 deleted, no user error. Redirect count 0 | IDs, paths and targets below |
+| 16:41 | Agent | **Step 6.2, `seo.hidden` deleted on the four content pages** (`metafieldsDelete`, owner ID, namespace `seo`, key `hidden`). Owner told by page beforehand. Run before the redirects so `/pages/our-story` was indexable when `/about` started pointing at it | 4 of 4 deleted, no user error. Read-back: `metafield` null on `our-story`, `why-brass`, `jewelry-care`, `size-guide`; `templateSuffix` unchanged; the four jewelry collections still have `seo.hidden` = 1 | Old metafield IDs below |
+| 16:42 to 16:47 | Agent | **Step 7.3, pre-check on the live site**, logged out, paced: the 23 source paths and the 10 targets | 23 of 23 sources returned 404 (nothing published there); 10 of 10 targets returned 200 with no `noindex` | `scratchpad/cleanup/pre.json` |
+| 16:47 | Agent | **Step 7.3, 23 redirects created** (`urlRedirectCreate`): the 19 dead or misspelt paths and the 4 Our Story rows | 23 of 23 created, no user error. Read-back: redirect count **23** | [`backup/2026-12-09/E-09-coming-soon.csv`](backup/2026-12-09/E-09-coming-soon.csv); IDs below |
+| 16:47 | Agent | **Step 7.4, 22 E-09 rows held back** | Not created: the 7 D-39 rows (targets `/products/the-brockton-signet` and `/products/the-bellwoods-pendant` are Draft, so 404: D-16, OD-1) and the 15 rows whose source is a published `journal` article (10 E-07 consolidations, 5 cleaning merges) | [`search-traffic.md`](search-traffic.md) §6 |
+| 16:47 to 16:59 | Agent | **Verification on the live site** (theme `196453663042`), logged out, paced, and an Admin read-back at 16:48 | 23 of 23 new redirects: one 301, then 200. 21 of 21 deleted paths: 404 directly, none to the homepage. 5 hidden articles requested: 4 return 404, `the-parkdale-brass-story` 301s to `/pages/our-story`. Search for "pipe" and "cannabis": no results; "brockton": the four content pages only. The four content pages: 200, no `noindex`, canonical to itself, now in the sitemap. The four jewelry collections: still `noindex,nofollow`. Articles sitemap: 30 (was 108). **Still wrong: the collections sitemap lists the 14 legacy collections, and `/collections/metal-smoking-pipes`, `/collections/apparel` and `/collections` return 200** | Change record §5 |
+| 16:59 | Agent | **"Drop Yoast" (G-05)** | Not done: uninstalling an app is the owner's step in Admin. Recorded as decided, with the steps | Change record §4.2 |
+| 17:00 | Agent | Stop | **Left for the owner:** unpublish the 14 collections (Admin steps in the change record §4.1), uninstall Yoast (§4.2), and the owner-only steps of the status audit (Preferences, Contact information policy, markets, Admin clean-up, privacy policy, Search Console) | n/a |
+
+**Collections not unpublished (owner's step).** `metal-smoking-pipes` (`158879023166`), `shop` (`158888558654`), `coming-soon` (`181557461054`), `accessories` (`260616519742`), `cleaning` (`261273354302`), `grinders` (`261273387070`), `vaporizers` (`261273452606`), `lighters-and-matches` (`261273583678`), `trays` (`261273747518`), `containers` (`261287936062`), `pipe-accessories` (`261361926206`), `apparel` (`261373624382`), `etsy` (`261430411326`), `featured-products` (`266174103614`). Publications on each: Online Store `31212404798`, Facebook & Instagram `42672619582`, Inbox `44203671614`, Whatnot `329615475010`.
+
+**Articles hidden (78), `gid://shopify/Article/…`.** `5-essential-smoking-accessories-everyone-needs` 383558516798; `a-review-of-the-brockton-by-alyssa-yeoman` 384240255038; `how-to-clean-a-metal-smoking-pipe` 386155839550; `stretch-your-cannabis-stash-in-lockdown` 386703884350; `best-smoke-shops-in-toronto` 386766274622; `how-to-smoke-a-pipe` 386828959806; `lockdown-cannabis-strains-for-2020` 387040346174; `redesigning-home-grow-grass-and-grain-co` 387607953470; `powerful-people-and-smoking-pipes` 389418811454; `how-to-use-hemp-wick` 389530419262; `how-cannabis-makes-your-life-happier` 390029672510; `canada-and-the-cannabis-stigma` 390193840190; `a-beginners-guide-to-hash` 390461456446; `does-coughing-get-you-higher` 390533677118; `does-legalization-affect-youth-cannabis-use` 390689783870; `the-best-cannabis-strains-for-autumn` 390882656318; `what-you-need-to-know-about-coffee-and-cannabis` 390950355006; `how-to-manage-your-weed-tolerance` 391025164350; `do-genetics-influence-your-cannabis-response` 391095255102; `history-of-cannabis-persecutions-in-canada` 391132086334; `the-origins-of-the-metal-smoking-pipe` 555570528318; `the-pros-and-cons-of-metal-smoking-pipes` 555671552062; `how-to-choose-the-best-rolling-tray` 555709530174; `a-beginners-guide-to-pipes` 555759042622; `the-brockton-versus-the-proto-pipe` 555787485246; `celebrating-craft-cannabis-with-lowell-farms-origin-collection` 555822841918; `why-metal-pipes-are-better-than-glass-pipes` 555916591166; `4-reasons-to-love-clippers-lighters` 555935399998; `how-to-clean-a-weed-pipe` 555980128318; `what-is-grasscity` 556011061310; `5-tips-to-find-the-perfect-pot-pipe` 556024660030; `why-you-should-try-king-palm` 556070043710; `10-classic-smoking-pipe-types` 556097503294; `the-pot-leaf-in-history` 556123291710; `how-to-clean-a-metal-one-hitter` 556181946430; `does-smoking-more-get-you-higher` 556204392510; `recreational-cannabis-and-canna-provisions` 556232900670; `how-to-choose-the-best-pipe-tobacco` 556247744574; `cannabis-myths-does-thc-indicate-the-strength-of-a-cannabis-strain` 556274876478; `whats-to-come-for-canadian-cannabis` 556301156414; `why-you-should-try-metal-weed-pipes` 556330516542; `five-cannabis-cookbooks-to-try-this-fall` 556370133054; `3-benefits-of-a-smoking-pipe-with-a-lid` 556395823166; `room-to-grow-in-the-canadian-cannabis-industry` 556423118910; `4-easy-holiday-gifts-for-the-stoner-in-your-life` 556444483646; `the-bright-history-of-brass` 556481904702; `what-made-cannabis-essential-in-2020` 556510675006; `cannabis-in-film-history` 556535119934; `how-to-pick-the-best-pipe-for-you` 556675366974; `the-parkdale-brass-story` 556704071742; `how-to-roll-a-joint` 556722421822; `how-to-roll-a-blunt` 556751880254; `the-ancient-history-of-hemp` 556791660606; `cannabis-and-sustainability` 556812402750; `smoking-legends-who-invented-the-proto-pipe` 556869713982; `how-to-clean-a-santa-cruz-shredder` 556914737214; `what-are-the-parts-of-a-pipe` 556932792382; `how-to-use-pipe-screens` 557085163582; `indulge-in-cannabis-vodka-this-summer` 557137657918; `will-cannabis-lounges-come-to-canada` 557285179454; `national-cannabis-festivals-in-2022` 557329907774; `does-weed-have-calories` 557338558526; `what-is-weed-aesthetic` 557381877822; `how-long-does-weed-stay-good` 557381943358; `pipe-vs-bong-for-smoking-weed` 557382074430; `how-to-inhale-weed` 557389676606; `how-to-recover-from-edibles` 557475790910; `best-things-to-do-when-high` 557475823678; `how-to-roll-a-rose-blunt` 557476151358; `all-you-need-to-know-about-taking-a-tolerance-break-from-weed` 557492011070; `the-science-behind-why-weed-makes-you-hungry` 557492043838; `how-to-smoke-shatter` 557507444798; `how-to-come-down-from-a-high` 604615246146; `how-long-does-cannabis-stay-good` 605670375746; `why-is-a-proto-pipe-so-expensive-a-deep-dive-into-the-cannabis-accessories-industry` 605898178882; `the-rise-and-fall-of-the-proto-pipe-a-cannabis-legend` 607094276418; `slow-smoking-on-the-go-with-the-bellwoods` 608697352514; `revive-your-smoking-ritual` 608903135554. Each one's `publishedAt` before the change is in [`backup/2026-12-09/articles-to-hide-state.json`](backup/2026-12-09/articles-to-hide-state.json).
+
+**Redirects deleted (21), for re-creation.**
+
+| ID (`UrlRedirect/…`) | Path | Target | Set |
+| --- | --- | --- | --- |
+| 163826073662 | `/collections/shop/products/the-brockton` | `/collections/shop/products/brockton-mk2` | Brockton (D-72) |
+| 163826106430 | `/products/brockton` | `/products/brockton-mk2` | Brockton (D-72) |
+| 164128325694 | `/products/the-brockton` | `/products/brockton-mk2` | Brockton (D-72) |
+| 251188641854 | `/products/copy-of-the-brockton-mk2-special-edition` | `/products/brockton-mk2-special-edition` | Brockton (D-72) |
+| 254614110270 | `/collections/coming-soon/products/dark-fire-cigar-spills` | `/` | Legacy (OD-3) |
+| 254614143038 | `/products/dark-fire-cigar-spills` | `/` | Legacy (OD-3) |
+| 261592252478 | `/pages/stocklist` | `/` | Legacy (OD-3) |
+| 262445432894 | `/en-us/pages/stocklist` | `/` | Legacy (OD-3) |
+| 441243042114 | `/products/aerospaced-by-higher-standards-4-piece-grinder-2-5` | `/` | Legacy (OD-3) |
+| 441243074882 | `/collections/grinders/products/santa-cruz-shredder-2-piece-grinder-2` | `/` | Legacy (OD-3) |
+| 441243107650 | `/products/santa-cruz-shredder-2-piece-grinder-2` | `/` | Legacy (OD-3) |
+| 441243140418 | `/pages/follow-us-on-instagram-parkdale_brass` | `/` | Legacy (OD-3) |
+| 441243205954 | `/pages/contests` | `/` | Legacy (OD-3) |
+| 441243238722 | `/pages/the-brockton-in-action` | `/` | Legacy (OD-3) |
+| 441243271490 | `/pages/smokes-from-the-bottom` | `/` | Legacy (OD-3) |
+| 441243337026 | `/pages/store-locator` | `/` | Legacy (OD-3) |
+| 441243369794 | `/pages/sca-affiliate-empty-page` | `/` | Legacy (OD-3) |
+| 441243402562 | `/pages/parkdale` | `/` | Legacy (OD-3) |
+| 441243435330 | `/pages/sitemap` | `/` | Legacy (OD-3) |
+| 441243468098 | `/pages/protective-magnetic-lid` | `/` | Legacy (OD-3) |
+| 491969675586 | `/blogs/news/blog-post` | `/blogs/news/fathers-day-24` | Legacy (OD-3) |
+
+The 4 Brockton sources come back with the D-39 rows, pointing at `/products/the-brockton-signet`, once both jewelry products are published.
+
+**`seo.hidden` values deleted (4).** Each was `number_integer`, value `1`: `our-story` (`Page/171437818178`, `Metafield/195247266070850`); `why-brass` (`Page/171437883714`, `Metafield/195247266103618`); `jewelry-care` (`Page/171437916482`, `Metafield/195247266136386`); `size-guide` (`Page/171437949250`, `Metafield/195247266169154`).
+
+**Redirects created (23).**
+
+| ID (`UrlRedirect/…`) | Path | Target |
+| --- | --- | --- |
+| 794498728258 | `/blogs/news/brass-jewelry-for-men-ultimate-guide-style-care-timeless-appeal` | `/blogs/news/brass-jewelry` |
+| 794498761026 | `/blogs/news/ultimate-guide-mens-brass-jewelry-style-care-comeback` | `/blogs/news/brass-jewelry` |
+| 794498793794 | `/blogs/news/brass-vs-bronze-jewelry` | `/blogs/news/brass-vs-bronze-jewelry-guide` |
+| 794498826562 | `/blogs/news/does-brass-green` | `/blogs/news/does-brass-turn-green` |
+| 794498859330 | `/blogs/news/does-brass-turn-your-jewelry-green` | `/blogs/news/does-brass-turn-green` |
+| 794498892098 | `/blogs/news/does-brass-turned-green` | `/blogs/news/does-brass-turn-green` |
+| 794498924866 | `/blogs/news/why-does-brass-jewelry-turn-green-the-science-explained` | `/blogs/news/does-brass-turn-green` |
+| 794498957634 | `/blogs/news/why-does-brass-turn-green` | `/blogs/news/does-brass-turn-green` |
+| 794498990402 | `/blogs/news/does-brass-jewelry-turn-your-skin-green` | `/blogs/news/does-brass-turn-your-skin-green` |
+| 794499023170 | `/blogs/news/does-brass-turn-skin-green` | `/blogs/news/does-brass-turn-your-skin-green` |
+| 794499055938 | `/blogs/news/does-green-stain-from-brass-harmful` | `/blogs/news/does-brass-turn-your-skin-green` |
+| 794499088706 | `/blogs/news/what-exactly-is-gold-plated-brass-jewelry` | `/blogs/news/gold-plated-brass-jewelry` |
+| 794499121474 | `/blogs/news/what-is-gold-plated-brass-jewelry` | `/blogs/news/gold-plated-brass-jewelry` |
+| 794499154242 | `/blogs/mens-jewelry-durability` | `/blogs/news/mens-brass-jewelry-durability` |
+| 794499187010 | `/blogs` | `/blogs/news/tagged/journal` |
+| 794499219778 | `/blogs/news/what-is-brass-of-made-of` | `/blogs/news/what-is-brass-made-of` |
+| 794499252546 | `/blogs/news/what-is-jewely-metal` | `/blogs/news/what-is-brass-made-of` |
+| 794499285314 | `/about` | `/pages/our-story` |
+| 794499318082 | `/about-us` | `/pages/our-story` |
+| 794499350850 | `/our-story` | `/pages/our-story` |
+| 794499383618 | `/blogs/news/the-parkdale-brass-story` | `/pages/our-story` |
+| 794499416386 | `/blogs/jewelry-stories/does-brass-jewelry-tarnish` | `/blogs/news/does-brass-tarnish` |
+| 794499449154 | `/blogs/news/the-straight-answer-will-brass-jewelry-tarnish` | `/blogs/news/does-brass-tarnish` |
+
+**E-09 rows not created (22).** `/products/the-bellwoods-one-hitter` → `/products/the-bellwoods-pendant`; `/collections/shop/products/the-brockton` → `/products/the-brockton-signet`; `/products/brockton` → `/products/the-brockton-signet`; `/products/brockton-mk2` → `/products/the-brockton-signet`; `/products/brockton-mk2-special-edition` → `/products/the-brockton-signet`; `/products/copy-of-the-brockton-mk2-special-edition` → `/products/the-brockton-signet`; `/products/the-brockton` → `/products/the-brockton-signet`; `/blogs/news/does-brass-jewelry-tarnish` → `/blogs/news/does-brass-tarnish`; `/blogs/news/brass-jewelry-tarnish` → `/blogs/news/does-brass-tarnish`; `/blogs/news/is-brass-jewelry-good` → `/blogs/news/is-brass-good-for-jewelry`; `/blogs/news/does-brass-jewelry-turn-green` → `/blogs/news/does-brass-turn-green`; `/blogs/news/why-your-brass-jewelry-needs-polishing` → `/blogs/news/how-to-clean-brass-jewelry`; `/blogs/news/does-brass-jewelry-turn-skin-green` → `/blogs/news/does-brass-turn-your-skin-green`; `/blogs/news/brass-mens-jewelry` → `/blogs/news/brass-jewelry`; `/blogs/news/why-cleaning-brass-jewelry-matters` → `/blogs/news/how-to-clean-brass-jewelry`; `/blogs/news/why-cleaning-your-brass-jewelry-is-essential` → `/blogs/news/how-to-clean-brass-jewelry`; `/blogs/news/will-brass-jewelry-tarnish` → `/blogs/news/does-brass-tarnish`; `/blogs/news/importance-right-brass-cleaner` → `/blogs/news/how-to-clean-brass-jewelry`; `/blogs/news/is-brass-good-metal-for-mens-jewelry` → `/blogs/news/is-brass-good-for-jewelry`; `/blogs/news/brass-tarnish-jewelry-changes-color` → `/blogs/news/does-brass-tarnish`; `/blogs/news/importance-cleaning-brass-jewelry` → `/blogs/news/how-to-clean-brass-jewelry`; `/blogs/news/what-is-brass-jewelry-metal` → `/blogs/news/what-is-brass-made-of`.
+
+### Verification of the clean-up (independent, 2026-12-09, 17:02 to 17:30 UTC)
+
+A second agent session, read-only (Admin queries; the live site logged out, paced, 121 requests, no 429). Full tables: [`changes/launch-cleanup-2026-12-09.md`](changes/launch-cleanup-2026-12-09.md) §7.
+
+| Part | Result |
+| --- | --- |
+| 78 articles hidden | **Pass.** 30 published, the 30 `journal` IDs of the backup; 103 hidden; 133 in all. `/blogs/news` pages 1 to 6 list those 30 only; 6 more hidden URLs return 404; the feed and the articles sitemap list 30 |
+| 21 redirects deleted | **Pass.** None left in Admin; 21 of 21 paths return 404 directly |
+| 23 redirects created | **Pass.** Each equals its E-09 row; none to `/`, none to a 404, no chain; 23 of 23 give one 301, then 200. The 7 D-39 rows and the 15 consolidation rows are absent |
+| `seo.hidden` on four pages | **Pass.** Gone on each; the pages are 200, indexable and in the sitemap. The four jewelry collections are unchanged |
+| 14 legacy collections | **Fail (not done).** Still on 4 publications each; 200 and indexable; in the sitemap; listed on `/collections`; two of them come back from predictive search for "pipe" |
+| Drop Yoast | **Not done.** Still installed, embed enabled in the live theme. The pages show one set of `og:` tags and no `aggregateRating` |
+| Nothing else changed | **Pass for the clean-up.** Menus, policies, markets, pages and the 12 legacy products are unchanged; theme `196453663042` is MAIN and untouched since 2026-11-30. The four D-74 products (16:50 UTC) and the unpublished theme `197090640194` (16:53 UTC) were changed by the D-74 build, not by the clean-up |
+| Console | No theme error on 6 pages. GTM still loads (E-18) |
