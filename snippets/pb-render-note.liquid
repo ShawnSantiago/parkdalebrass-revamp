@@ -1,0 +1,27 @@
+{%- comment -%}
+  PB: the note on a concept render used as product media (D-74 (6)): "Render. Final piece may vary."
+  Printed only for media whose alt text starts "Concept render:", so a real photo never carries it. It is
+  visible text over the image in the gallery (which is also the mobile slider) and in the zoom view.
+  Styles: .pb-image-label (assets/pb-theme.css) and .pb-render-note (assets/section-pb-product.css).
+
+  Accepts:
+  - media: {Object} Product media (required)
+  - modal: {Boolean} true in the zoom view, where the note follows its image as a sibling
+
+  Usage:
+  {% render 'pb-render-note', media: media %}
+{%- endcomment -%}
+{%- liquid
+  assign pb_alt_start = media.alt | downcase | slice: 0, 15
+-%}
+{%- if media.media_type == 'image' and pb_alt_start == 'concept render:' -%}
+  {%- if modal -%}
+    <p class="pb-render-note pb-render-note--modal" data-pb-render-note>
+      <span class="pb-image-label pb-render-note__label">{{ 'pb.product.render_note' | t }}</span>
+    </p>
+  {%- else -%}
+    <p class="pb-image-label pb-render-note pb-render-note__label" data-pb-render-note>
+      {{- 'pb.product.render_note' | t -}}
+    </p>
+  {%- endif -%}
+{%- endif -%}

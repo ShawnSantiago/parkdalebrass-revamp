@@ -1,0 +1,110 @@
+{%- comment -%}
+  PB: "Email me when in stock" (D-74). Rendered by snippets/buy-buttons.liquid in place of the buy button while
+  the selected variant can't be bought. It is Shopify's customer form, as sections/pb-newsletter.liquid: it
+  subscribes the address to email marketing and tags the customer "newsletter, notify-{product handle}".
+  No app, no script needed to submit. The consent line is the approved CASL wording (D-70), set on the block;
+  buy-buttons renders nothing here while that setting is empty.
+
+  The panel is in the page for every product that has an unavailable variant and stays `hidden` until one is
+  selected. assets/pb-product.js shows and hides it when the shopper changes Finish or Size; it is never
+  re-rendered, so a typed address stays. After a successful sign-up the message replaces the fields.
+
+  Accepts:
+  - product: {Object} Product (required)
+  - block: {Object} The buy_buttons block (required)
+  - section_id: {String} The main-product section ID (required)
+  - open: {Boolean} The selected variant is unavailable, so the panel shows
+
+  Usage:
+  {% render 'pb-notify', product: product, block: block, section_id: section_id, open: pb_notify_open %}
+{%- endcomment -%}
+{%- liquid
+  assign pb_form_id = 'PbNotifyForm-' | append: section_id
+  assign pb_input_id = 'PbNotifyEmail-' | append: section_id
+  assign pb_error_id = 'PbNotifyError-' | append: section_id
+  assign pb_success_id = 'PbNotifySuccess-' | append: section_id
+  assign pb_consent_id = 'PbNotifyConsent-' | append: section_id
+  assign pb_heading_id = 'PbNotifyHeading-' | append: section_id
+  assign pb_text_id = 'PbNotifyText-' | append: section_id
+
+  assign pb_heading = block.settings.pb_notify_heading
+  if pb_heading == blank
+    assign pb_heading = 'pb.product.notify.heading' | t
+  endif
+  assign pb_text = block.settings.pb_notify_text
+  if pb_text == blank
+    assign pb_text = 'pb.product.notify.text' | t
+  endif
+  assign pb_button = block.settings.pb_notify_button
+  if pb_button == blank
+    assign pb_button = 'pb.product.notify.button' | t
+  endif
+  assign pb_success = block.settings.pb_notify_success
+  if pb_success == blank
+    assign pb_success = 'pb.product.notify.success' | t
+  endif
+
+  assign pb_tags = 'newsletter, notify-' | append: product.handle
+-%}
+<div id="PbNotify-{{ section_id }}" class="pb-notify quick-add-hidden" data-pb-notify>
+  {%- form 'customer', id: pb_form_id, class: 'pb-notify__form', aria-labelledby: pb_heading_id -%}
+    <input type="hidden" name="contact[tags]" value="{{ pb_tags | escape }}">
+    {%- if form.posted_successfully? -%}
+      <p id="{{ pb_heading_id }}" class="visually-hidden">{{ pb_heading | escape }}</p>
+      <p id="{{ pb_success_id }}" class="pb-notify__message pb-notify__message--success" role="status" tabindex="-1" autofocus>
+        <span class="svg-wrapper">{{- 'icon-success.svg' | inline_asset_content -}}</span>
+        <span>{{ pb_success | escape }}</span>
+      </p>
+    {%- else -%}
+      {%- liquid
+        assign pb_describedby = pb_text_id | append: ' ' | append: pb_consent_id
+        if form.errors
+          assign pb_describedby = pb_error_id | append: ' ' | append: pb_describedby
+        endif
+      -%}
+      <div
+        class="pb-notify__panel"
+        data-pb-notify-panel
+        {% unless open or form.errors %}
+          hidden
+        {% endunless %}
+      >
+        <h2 id="{{ pb_heading_id }}" class="pb-notify__heading">{{ pb_heading | escape }}</h2>
+        <p id="{{ pb_text_id }}" class="pb-notify__text">{{ pb_text | escape }}</p>
+        <label class="pb-notify__label" for="{{ pb_input_id }}">{{ 'pb.product.notify.label' | t }}</label>
+        <input
+          id="{{ pb_input_id }}"
+          class="pb-notify__input"
+          type="email"
+          name="contact[email]"
+          value="{{ form.email }}"
+          autocomplete="email"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+          placeholder="{{ 'pb.home.newsletter.placeholder' | t }}"
+          required
+          aria-required="true"
+          {% if form.errors %}
+            autofocus
+            aria-invalid="true"
+          {% endif %}
+          aria-describedby="{{ pb_describedby }}"
+        >
+        {%- if form.errors -%}
+          <p id="{{ pb_error_id }}" class="pb-notify__message" role="alert">
+            <span class="svg-wrapper">{{- 'icon-error.svg' | inline_asset_content -}}</span>
+            <span>
+              {{- form.errors.translated_fields.email | capitalize }}
+              {{ form.errors.messages.email -}}
+            </span>
+          </p>
+        {%- endif -%}
+        <button type="submit" class="button button--primary button--full-width pb-notify__button" name="commit">
+          {{- pb_button | escape -}}
+        </button>
+        <div id="{{ pb_consent_id }}" class="pb-notify__consent">{{ block.settings.pb_notify_consent }}</div>
+      </div>
+    {%- endif -%}
+  {%- endform -%}
+</div>
