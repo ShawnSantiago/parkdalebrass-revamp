@@ -1,0 +1,7 @@
+{
+  "_note": "Settings for the fixture drafts: paths are relative to this folder; rules and the baseline journal are the real ones.",
+  "register": "register.json",
+  "queue": "queue.json",
+  "live": "live.json",
+  "date": "2027-01-20"
+}

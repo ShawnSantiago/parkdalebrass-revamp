@@ -1,0 +1,6 @@
+{
+  "_note": "Test fixture for the publish guard: theme 777 is live, 888 is protected, 999 and 5 are previews.",
+  "live_theme_ids": ["777"],
+  "protected_theme_ids": {"888": "rollback"},
+  "preview_theme_ids": {"999": "preview", "5": "preview"}
+}

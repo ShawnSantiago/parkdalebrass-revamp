@@ -1,0 +1,6 @@
+{
+  "rule": "cap-new-url",
+  "config": {
+    "queue": "queue-cap-new.json"
+  }
+}

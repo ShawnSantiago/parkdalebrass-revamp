@@ -2,7 +2,7 @@
 
 For the owner. You asked on 2026-12-10: "Now lets ideate and create a plan for SEO article creation automation." This is that plan.
 
-**Status: proposed.** Nothing has been built. No store, theme, n8n or git change was made to write it. The decisions you need to make are in §8, each with a recommendation. Once you answer, the agent records them in [`decisions.md`](decisions.md) and [`owner-inputs.md`](owner-inputs.md).
+**Status: approved (D-77); P1 built 2026-12-10 (D-78).** The rules, facts register, topic queue, checker, publish guard and CI job are in [`seo/`](seo/README.md). The Google guidance check is [`seo/google-guidance-2026-12-10.md`](seo/google-guidance-2026-12-10.md); its wording changes to this plan (§4.1 of that file) and the prompt changes (§4.4) are still to do. Next: P2, the hidden-draft pilot. Nothing in the facts register is approved yet, so no real draft can pass the checker.
 
 **Evidence used:** [`search-traffic.md`](search-traffic.md), [`url-inventory.csv`](url-inventory.csv), the Search Console exports in [`backup/2026-11-27/search/`](backup/2026-11-27/search/search-console-16m/), [`04-content-and-data.md`](04-content-and-data.md) §1 and §5, [`policies/requirements.md`](policies/requirements.md), the published [Jewelry Care text](content/pages/jewelry-care.html), the decisions (especially D-11, D-16, D-28, D-36, D-44, D-53, D-55, D-69, D-72, D-74 and D-75), and a read of the 30 journal articles in Shopify Admin on 2026-12-10. The research brief and three candidate designs behind this plan were working notes and aren't in the repo.
 

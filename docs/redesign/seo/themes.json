@@ -1,0 +1,15 @@
+{
+  "_note": "Theme IDs for the publish guard (.claude/hooks/publish_guard.py). Read 2026-12-10 with a read-only themes query. The guard DENIES writes, pushes and commits to live_theme_ids and protected_theme_ids, stays silent only for preview_theme_ids, and ASKS for every other theme, every theme named by name, and every theme when this file is missing or unreadable (fail closed). Update it in the Record step and at launch whenever a theme is published, created or deleted.",
+  "read_on": "2026-12-10",
+  "live_theme_ids": ["197130846530"],
+  "protected_theme_ids": {
+    "168071168322": "Craft 14.0.0, the previous live theme and the rollback target",
+    "196658889026": "Backup pre-jewelry 2026-11-30",
+    "141930692930": "NEVER DELETE - Theme for Bloggle app"
+  },
+  "preview_theme_ids": {
+    "196453663042": "Parkdale Brass · Archive · coming soon 268bf70",
+    "197090640194": "Parkdale Brass · Archive · D-74 notify",
+    "197111054658": "Parkdale Brass · Archive · AI editorial"
+  }
+}

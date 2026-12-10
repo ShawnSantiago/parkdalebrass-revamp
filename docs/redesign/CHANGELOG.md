@@ -30,6 +30,12 @@ Records every change to this theme, and especially every edit to a **stock Dawn 
 
 ## Unreleased
 
+### Added (repo tooling, no theme files)
+- **SEO article pipeline P1 (D-77, D-78), 2026-12-10.** `docs/redesign/seo/` (README, facts register, rules, topic queue, live-articles list, themes list, prompts, Google guidance check); `.github/scripts/check_articles.py` and `tests/seo/` (128 tests, 103 bad fixtures); `.claude/hooks/publish_guard.py` with `.claude/settings.json` (PreToolUse guard: denies article deletes, publishing a theme and article creates without `isPublished: false`; asks on publishing, redirects and live-article edits); CI job `articles`; journal baseline backup in `docs/redesign/backup/2026-12-10/journal/` (author names removed).
+
+### Fixed
+- `.theme-check.yml` ignores `docs/**`, so theme check no longer lints the STG theme backups saved under `docs/` (the CI theme-check job failed on them since 9e567ac). `.gitignore` ignores `__pycache__/` and `*.pyc`.
+
 Phase 2 (`phase-2-brief.md` steps 2.1–2.7): the foundation commit plus the home, collection, product and pages tracks, merged on `claude/loving-mccarthy-7dq7ak`. Not yet pushed to a theme. Open deviations and owner inputs are listed in each track's report and still need decision and owner-input entries.
 
 ### Added
