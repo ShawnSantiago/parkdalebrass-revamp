@@ -2,6 +2,64 @@
 
 Newest record first. Each record says what was tested, on what, and what wasn't tested and why (`05-qa-checklist.md`).
 
+## D-74 prelaunch product pages: second independent QA (2026-12-09 to 2026-12-10 UTC)
+
+**Result: not ready to go live as it stands. The theme build passes; three things outside the theme fail.** (1) A cart permalink puts all 40 unavailable variants in the bag, and the bag shows them with a working "Check out" button; only the paused plan stops the order. (2) The four products are already Active and public on the live theme `196453663042`, which doesn't have this build, and they are in two more channels than D-74 allows. (3) The product copy still states facts nobody has verified. The form's real sign-up couldn't be tested from here.
+
+Tested: unpublished working copy `197090640194` "Parkdale Brass · Archive · D-74 notify", which is the repo file for file (pulled and compared: every Liquid, CSS, JS and asset file identical; 71 JSON files equal apart from empty `settings: {}` objects Shopify adds in four templates). Logged out, Playwright Chromium, trackers and the preview bar blocked, with my own scripts. Admin API read-only. Nothing was changed in the theme or the store by this QA; every bag was cleared and read back at 0 items. Scripts and raw output: `scratchpad/d74/qa` (`verify.cjs`, `zoom.cjs`, `gallery.cjs`, `surfaces.cjs`, `extras.cjs`, `cartpage.cjs`, `cart3.cjs`, `nojs.cjs`; results in `out/`).
+
+**The store changed twice under this run, neither time by this QA.** The four products were set Active and published on 2026-12-09 between 22:28 and 22:32 UTC (found by the build run). On 2026-12-10 at 00:16 UTC two more renders (`pb-concept-*-side.jpg`, `pb-concept-*-detail.jpg`) were added to each product, so each now has three images. The product-page checks at four widths ran with one image; the gallery, zoom and alt-text checks were run again with three.
+
+### Results
+
+| # | Check | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Admin read-back, all 40 variants: `inventoryPolicy` DENY, tracked, available 0 at the one location (Homebase), `availableForSale` false | **Pass** | 40 of 40. Storefront `/products/<handle>.js`, `/products.json` and `/collections/all/products.json` agree: 0 of 40 available. |
+| 2 | Prices match D-74 (3), CAD, no compare-at | **Pass** | Junction 120 / 145, Bellwoods 130 / 155, Brockton 150 / 175, Lansdowne 95 / 120; `compareAtPrice` null on all 40 |
+| 3 | `POST /cart/add.js` | **Pass on the 3 variants that answered; 37 not tested here** | 422 "already sold out" for Junction Raw brass (three separate calls), Junction Chrome and Bellwoods Raw brass, and the bag stayed empty. That is the stock refusal, not the Draft one ("Cannot find variant"). Every other call got 429 from Shopify's bot check, even one call every 75 seconds. The build run saw the same 422 for Bellwoods Chrome and Brockton Chrome / 9. Rows 1 and the `.js` read cover the other variants indirectly: the refusal depends only on those values. |
+| 4 | Cart permalink `/cart/<variant>:1` | **Fail** | One permalink with all 40 variant ids: 302 to checkout, and `/cart.js` then held **40 lines, 40 of 40 accepted, CAD 5,410**. Repeated with single and two-variant links. The checkout page says "This store isn't set up to receive orders yet", so nothing can be paid for, but the bag page then lists the pieces with prices, quantity steppers and an enabled "Check out" button, and the header shows the count (`out/cart-after-permalink-1440.png`). Stock at zero doesn't close this route; today only the paused plan does. D-74 (2) says the route is "tested closed before the pages go public". |
+| 5 | Checkout | **Closed by the plan only** | Plan "Paused", `checkoutApiSupported` false. What checkout does with these lines once the plan is active can't be tested now. |
+| 6 | Product page: buy button, sticky bar, dynamic checkout | **Pass** | On all four pages at 1440, 960, 390 and 320: `product-form` hidden, its button disabled and labelled "Coming soon", no dynamic checkout button, no `pb-sticky-atc` element, no quantity field; the same after changing Finish and Size. No visible or screen-reader "Add to bag", "Buy now" or "Sold out". With scripts off the form shows and the button stays hidden. |
+| 7 | Cards: collections (`jewelry`, `rings`, `bracelets`, `necklaces`, `all`), search, predictive search, recommendations, home | **Pass for buying; see rows 16 and 18** | No `/cart/add` form, quick add or button on any of them at 1440 and 390. Cards say "Coming soon" and "From $…". Predictive search lists the piece and its price only. Recommendations return nothing. The home page cards are concept blocks with no link to the product pages. |
+| 8 | Channels and markets | **Fail** | Each product is published to three publications: Online Store, **Microsoft Copilot and Meta** (both catalogs have auto-publish on, so setting a product Active adds it). D-74 (2) says Online Store only. Not on Facebook & Instagram, Inbox or Whatnot. The store has no Shop or Google channel. Markets Canada, US and International are all active (D-44: Canada only at launch). |
+| 9 | Feeds and data endpoints | **As expected** | `/collections/all.atom` lists the four with prices; `/search/suggest.json` gives `available: false`. The sitemap index listed no product sitemap yet. |
+| 10 | JSON-LD | **Pass** | On all four pages at four widths: one offer per variant (2, 2, 18, 18), every one `OutOfStock`, price matched to its variant id, CAD; no `InStock`, `PreOrder` or `BackOrder` anywhere in the source; no rating or review. Still `OutOfStock` only after the extra images were added. |
+| 11 | Open Graph tags | **Pass, one owner decision** | `og:price:amount` is the lowest price, CAD; no availability tag. `og:image` is the concept render: D-74 doesn't say whether a render may be the share image. |
+| 12 | Notify form: markup | **Pass** | Shopify customer form (`POST /contact`, `form_type` customer); one hidden `contact[tags]` = `newsletter, notify-<handle>`, right on each of the four pages and unchanged by variant changes; visible label "Email address" tied to the field; `type=email`, required, `autocomplete=email`; `aria-describedby` points at the text and the consent line; button "Email me when in stock"; field and button 52 px high; no checkbox. |
+| 13 | Consent line | **Pass** | Text equals the approved D-70 line word for word on all four pages; exactly one link, `/policies/privacy-policy`, underlined. It is 12 px at every width (the home page line is 13 px on desktop). |
+| 14 | Notify form: behaviour | **Pass, as far as it can be tested** | Shows on load for every variant; stays, with the typed address kept, through Finish and Size changes (7 of 18 variants by click on each ring at 1440, all Finish values at every width); native validation blocks an empty or malformed address; keyboard order is field, button, privacy link, each with a focus ring, and focus never lands on a hidden control; success state (`?customer_posted=true`) shows "Thanks. We'll email you when this piece is in stock." in `role=status` with focus, fields gone; axe 0 serious or critical; no horizontal scroll at 320 to 1440. |
+| 15 | Notify form: real sign-up, server error state, tags on a customer record, existing-customer tag test | **Not tested** | Shopify's bot check on the customer form needs hosts this environment doesn't allow. No customer has any `notify-*` tag (Admin). |
+| 16 | Render note "Render. Final piece may vary." | **Pass on the product page; two gaps** | On every gallery image (3 per product), by thumbnail and in the mobile slider, inside the image and on screen; in the zoom view at 1440, 960, 390 and 320, including after panning and for image 2. Gaps: (a) at 1440 × 900 the note sits at y 942 to 968, below the first screen, and the thumbnails carry none; (b) cards on collections and search show the render with no note (D-74 (6) names the product page only; D-70 said every render carries a label). The note is 10 px (9 px on phones). |
+| 17 | Alt text starts "Concept render:" | **Pass, with a copy flag** | 12 of 12 images. The eight new alt texts describe details as fact: "brushed surface", "hammered outer surface", "loop bail", "lobster clasp", "shoulders that narrow into the band". D-70 says alt text states no product facts. |
+| 18 | No "Sold out" text | **Pass on the working copy** | None visible or read out on the four product pages, the collections, search or predictive search. The options show "Not in stock yet" to screen readers; visually the Finish and Size buttons are struck through. `sections/pb-featured.liquid` line 190 would still print "Sold out" if the home page used product blocks; it uses concept blocks. |
+| 19 | Product copy against `04` §1, D-44 and D-74 | **Fail: unverified claims, unchanged since 2026-12-08** | Same seven lines as the table in the record below, now public. Added: "on a cable chain" (Bellwoods description and `short_description`; no decision names the chain type). No banned phrase, no hypoallergenic, nickel, solid brass, waterproof or origin wording. |
+| 20 | The live theme today | **Fail (not this build)** | `https://parkdalebrass.com/products/<handle>` on `196453663042`: disabled "Sold out" button, 4 to 13 "Sold out" strings, no form, no render note on the renders. |
+| 21 | `shopify theme check` | **Pass** | Exit 0, 8 warnings (the baseline) |
+| 22 | `node --test tests/*.test.cjs` | **Pass** | 17 of 17 |
+
+Counts: 752 automated checks on the four product pages across 1440, 960, 390 and 320. 27 were reported as failures and none is a theme defect: 16 were my own selector for the zoom button (it has no box of its own; re-run by keyboard in `zoom.cjs`, 12 page and width pairs, all pass), 8 were over-strict checks (label case; Dawn re-enables the hidden form's variant input), 2 were a click on the size already selected, and 1 was 429 noise in the console.
+
+### Also seen (not D-74 failures)
+
+- "Size guide" shows on The Junction and The Bellwoods, which have no ring size.
+- Judge.me still writes its empty "No reviews" metafields to the four products (22:29 UTC); the working copy prints no rating.
+- `AGENTS.md`, `owner-inputs.md` E-20 and the record below still say the products are Draft and name the old live theme.
+
+### Not tested, and why
+
+- 37 of 40 `/cart/add.js` calls and the form-encoded `/cart/add`: Shopify's bot check (429). Row 4 shows the permalink for all 40.
+- A real sign-up, the server-side error message, the tags on a customer record, and whether an existing subscriber gets the piece tag (row 15).
+- Checkout with the plan active; the Microsoft Copilot and Meta catalogs' own listings; the Shop app (no Shop channel; `shop.app` isn't reachable from here).
+- Screen-reader pass, Lighthouse, 750 and 1024 widths, `prefers-reduced-motion`.
+
+### Go-live order (owner present)
+
+1. **Before anything else, decide the two failures:** the cart permalink (row 4) and the copy (row 19). For the permalink the choices are: accept it while the plan is paused and record that in `decisions.md`; or have the bag hide "Check out" and say "Not for sale yet" for a line whose variant is unavailable (a theme change, then re-test); or take the products off the Online Store until launch.
+2. Take the four products out of the Microsoft Copilot and Meta catalogs (Admin, product page, Publishing), or turn off auto-publish there first. Read back: Online Store only.
+3. Do the two-minute tag test in a normal browser on the working copy's preview (row 15).
+4. Publish the theme copy `197090640194` first, then check the four products are Active on the Online Store only. Theme first, so the pages never show "Sold out" without the form. Today the order is already reversed: the products are public on the old theme, so either publish the copy soon or set the products back to Draft until it is ready.
+5. Right after, the agent re-runs on the live theme with no preview parameter: rows 1, 2, 6, 10, 12, 13, 16 and 18 on all four pages at 1440 and 390; one `/cart/add.js` per product; one permalink; `/cart.js` at 0 after clearing; the publications read-back; and a customer read-back after the owner's first real sign-up.
+
 ## D-74 prelaunch product pages: independent QA (2026-12-08)
 
 **Result: not ready. The theme work isn't built, so most of this list couldn't run.** The build stopped at its step 0 (the live theme `196453663042` has a Yoast app embed in `config/settings_data.json` that the repo lacks), so no unpublished working copy exists: the store has 18 themes and none is the D-74 copy. What could be tested without it was tested: the four product records (Admin API, read-only), the cart routes on the live storefront, and the repo at `c8fa93e`. Nothing was changed in the theme or the store, and nothing was published. Scripts and raw output: `scratchpad/d74/qa` (`cart.sh`, `pw.cjs`, `pw2.cjs`, `pw-out.json`).
