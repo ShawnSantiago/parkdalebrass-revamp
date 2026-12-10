@@ -275,3 +275,4 @@ A second agent session, read-only (Admin queries; the live site logged out, pace
 
 - At 03:40 UTC on 2026-12-10 the Admin theme list showed `197090640194` "Parkdale Brass · Archive · D-74 notify" as MAIN and `196453663042` as unpublished. The owner published it in Admin; the agent didn't. Before the publish, `templates/index.json` on the theme equalled the repo at `d51ca8f`.
 - Follow-ups that were waiting for this publish: the 7 D-39 redirects and the QA re-tests (`qa-results.md`).
+- 2026-12-10: the four "STG | 24-02-26 | V1.0.1" themes were deleted with the owner's OK (E-24), and the live theme was duplicated to `197111054658` "Parkdale Brass · Archive · AI editorial" for the AI editorial banner (E-23, D-75). It's unpublished; the owner publishes it.
