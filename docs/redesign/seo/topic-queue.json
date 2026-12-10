@@ -9,20 +9,40 @@
     "refresh_min_days": 90,
     "max_revision_rounds": 2
   },
-  "statuses": ["queued", "briefed", "drafted", "in_review", "approved", "live", "held", "blocked", "rejected"],
+  "statuses": [
+    "queued",
+    "briefed",
+    "drafted",
+    "in_review",
+    "approved",
+    "live",
+    "held",
+    "blocked",
+    "rejected"
+  ],
   "items": [
     {
       "n": 1,
       "handle": "does-brass-rust",
       "type": "N",
       "title_idea": "Does Brass Rust? Rust, Tarnish and Corrosion Explained",
-      "target_queries": ["does brass rust", "can brass rust", "will brass rust", "does brass rust in water"],
+      "target_queries": [
+        "does brass rust",
+        "can brass rust",
+        "will brass rust",
+        "does brass rust in water"
+      ],
       "merges": [],
-      "links": ["/blogs/news/does-brass-tarnish", "/blogs/news/does-brass-turn-your-skin-green", "/pages/why-brass", "/pages/jewelry-care"],
-      "status": "queued",
-      "depends_on": ["Owner approves about 5 sourced G entries (facts-register G-013 to G-017 are unsourced candidates)"],
+      "links": [
+        "/blogs/news/does-brass-tarnish",
+        "/blogs/news/does-brass-turn-your-skin-green",
+        "/pages/why-brass",
+        "/pages/jewelry-care"
+      ],
+      "status": "in_review",
+      "depends_on": [],
       "notes": "The pilot: a new hidden article, no live page touched. Must not overlap the tarnish article.",
-      "sent_to_owner_on": null,
+      "sent_to_owner_on": "2026-12-10",
       "published_on": null
     },
     {
@@ -30,9 +50,25 @@
       "handle": "does-brass-tarnish",
       "type": "R",
       "title_idea": "Does Brass Tarnish? What Happens and How Fast",
-      "target_queries": ["does brass tarnish", "does brass jewelry tarnish", "do brass rings tarnish", "tarnish vs patina"],
-      "merges": ["does-brass-jewelry-tarnish", "will-brass-jewelry-tarnish", "brass-tarnish-jewelry-changes-color", "brass-jewelry-tarnish"],
-      "links": ["/blogs/news/does-brass-rust", "/blogs/news/is-brass-good-for-jewelry", "/products/the-brockton-signet", "/products/the-lansdowne-band", "/pages/jewelry-care"],
+      "target_queries": [
+        "does brass tarnish",
+        "does brass jewelry tarnish",
+        "do brass rings tarnish",
+        "tarnish vs patina"
+      ],
+      "merges": [
+        "does-brass-jewelry-tarnish",
+        "will-brass-jewelry-tarnish",
+        "brass-tarnish-jewelry-changes-color",
+        "brass-jewelry-tarnish"
+      ],
+      "links": [
+        "/blogs/news/does-brass-rust",
+        "/blogs/news/is-brass-good-for-jewelry",
+        "/products/the-brockton-signet",
+        "/products/the-lansdowne-band",
+        "/pages/jewelry-care"
+      ],
       "status": "queued",
       "depends_on": [],
       "notes": "Biggest cluster. \"How fast\" only as far as a G entry supports it. Patina stays general until C-03.",
@@ -44,9 +80,17 @@
       "handle": "does-brass-turn-green",
       "type": "R",
       "title_idea": "Does Brass Turn Green? Why It Happens",
-      "target_queries": ["does brass turn green", "does brass change colour"],
-      "merges": ["does-brass-jewelry-turn-green"],
-      "links": ["/blogs/news/does-brass-tarnish", "/blogs/news/does-brass-turn-your-skin-green"],
+      "target_queries": [
+        "does brass turn green",
+        "does brass change colour"
+      ],
+      "merges": [
+        "does-brass-jewelry-turn-green"
+      ],
+      "links": [
+        "/blogs/news/does-brass-tarnish",
+        "/blogs/news/does-brass-turn-your-skin-green"
+      ],
       "status": "queued",
       "depends_on": [],
       "notes": "Object and chemistry only; skin is #4.",
@@ -58,9 +102,20 @@
       "handle": "does-brass-turn-your-skin-green",
       "type": "R",
       "title_idea": "Does Brass Turn Your Skin Green? Why, and What Helps",
-      "target_queries": ["does brass turn your skin green", "brass ring green finger", "how to stop brass turning skin green"],
-      "merges": ["does-brass-jewelry-turn-skin-green"],
-      "links": ["/blogs/news/does-brass-turn-green", "/pages/size-guide", "/products/the-brockton-signet", "/products/the-lansdowne-band"],
+      "target_queries": [
+        "does brass turn your skin green",
+        "brass ring green finger",
+        "how to stop brass turning skin green"
+      ],
+      "merges": [
+        "does-brass-jewelry-turn-skin-green"
+      ],
+      "links": [
+        "/blogs/news/does-brass-turn-green",
+        "/pages/size-guide",
+        "/products/the-brockton-signet",
+        "/products/the-lansdowne-band"
+      ],
       "status": "queued",
       "depends_on": [],
       "notes": "Highest health risk: no \"harmless\" or \"skin-safe\"; cite C-009. \"What helps\" uses only C entries.",
@@ -72,9 +127,17 @@
       "handle": "is-brass-jewelry-waterproof",
       "type": "R",
       "title_idea": "Is Brass Jewelry Waterproof? Water, Showers and Swimming",
-      "target_queries": ["is brass waterproof", "can brass get wet", "does brass tarnish in water"],
+      "target_queries": [
+        "is brass waterproof",
+        "can brass get wet",
+        "does brass tarnish in water"
+      ],
       "merges": [],
-      "links": ["/blogs/news/does-brass-rust", "/blogs/news/does-brass-tarnish", "/pages/jewelry-care"],
+      "links": [
+        "/blogs/news/does-brass-rust",
+        "/blogs/news/does-brass-tarnish",
+        "/pages/jewelry-care"
+      ],
       "status": "queued",
       "depends_on": [],
       "notes": "Careful refresh only (the strongest page). \"Waterproof\" never describes our pieces. Position checked before and after.",
@@ -86,9 +149,17 @@
       "handle": "gold-plated-brass-jewelry",
       "type": "R",
       "title_idea": "Gold-Plated Brass: What It Is and How It Wears",
-      "target_queries": ["gold plated brass", "is gold plated brass good", "does gold plated brass tarnish"],
+      "target_queries": [
+        "gold plated brass",
+        "is gold plated brass good",
+        "does gold plated brass tarnish"
+      ],
       "merges": [],
-      "links": ["/blogs/news/brass-vs-gold-jewelry-choosing-right-metal", "/pages/why-brass", "/collections/jewelry"],
+      "links": [
+        "/blogs/news/brass-vs-gold-jewelry-choosing-right-metal",
+        "/pages/why-brass",
+        "/collections/jewelry"
+      ],
       "status": "queued",
       "depends_on": [],
       "notes": "COMP-06: must cite P-003 (our finishes are Raw brass and Chrome), in a paragraph without gold wording. A homepage pick.",
@@ -100,9 +171,18 @@
       "handle": "what-is-brass-made-of",
       "type": "R",
       "title_idea": "What Is Brass Made Of? Copper, Zinc and Alloys",
-      "target_queries": ["what is brass made of", "is brass a precious metal", "jewelers brass"],
-      "merges": ["what-is-brass-jewelry-metal"],
-      "links": ["/pages/why-brass", "/blogs/news/is-brass-good-for-jewelry"],
+      "target_queries": [
+        "what is brass made of",
+        "is brass a precious metal",
+        "jewelers brass"
+      ],
+      "merges": [
+        "what-is-brass-jewelry-metal"
+      ],
+      "links": [
+        "/pages/why-brass",
+        "/blogs/news/is-brass-good-for-jewelry"
+      ],
       "status": "queued",
       "depends_on": [],
       "notes": "Never states our alloy (C-02). The homepage Material pick moves here by theme PR (D-77 decision 17).",
@@ -114,9 +194,20 @@
       "handle": "is-brass-good-for-jewelry",
       "type": "R",
       "title_idea": "Is Brass Good for Jewelry? Pros and Cons",
-      "target_queries": ["is brass good for jewelry", "brass jewelry pros and cons"],
-      "merges": ["is-brass-jewelry-good", "is-brass-good-metal-for-mens-jewelry"],
-      "links": ["/blogs/news/does-brass-tarnish", "/blogs/news/does-brass-turn-your-skin-green", "/blogs/news/mens-brass-jewelry-durability", "/collections/jewelry"],
+      "target_queries": [
+        "is brass good for jewelry",
+        "brass jewelry pros and cons"
+      ],
+      "merges": [
+        "is-brass-jewelry-good",
+        "is-brass-good-metal-for-mens-jewelry"
+      ],
+      "links": [
+        "/blogs/news/does-brass-tarnish",
+        "/blogs/news/does-brass-turn-your-skin-green",
+        "/blogs/news/mens-brass-jewelry-durability",
+        "/collections/jewelry"
+      ],
       "status": "queued",
       "depends_on": [],
       "notes": "No durability or lifetime claims; \"how long\" is left to #12.",
@@ -128,9 +219,18 @@
       "handle": "brass-jewelry",
       "type": "R",
       "title_idea": "Brass Jewelry for Men",
-      "target_queries": ["mens brass jewelry", "brass jewelry men"],
-      "merges": ["brass-mens-jewelry"],
-      "links": ["/blogs/news/is-brass-good-for-jewelry", "/blogs/news/mens-brass-jewelry-durability", "/collections/jewelry"],
+      "target_queries": [
+        "mens brass jewelry",
+        "brass jewelry men"
+      ],
+      "merges": [
+        "brass-mens-jewelry"
+      ],
+      "links": [
+        "/blogs/news/is-brass-good-for-jewelry",
+        "/blogs/news/mens-brass-jewelry-durability",
+        "/collections/jewelry"
+      ],
       "status": "queued",
       "depends_on": [],
       "notes": "No product claims beyond P entries.",
@@ -142,9 +242,16 @@
       "handle": "brass-vs-gold-jewelry-choosing-right-metal",
       "type": "R",
       "title_idea": "Brass vs Gold Jewelry: Colour, Cost and Wear",
-      "target_queries": ["brass vs gold", "brass vs gold colour", "is brass gold"],
+      "target_queries": [
+        "brass vs gold",
+        "brass vs gold colour",
+        "is brass gold"
+      ],
       "merges": [],
-      "links": ["/blogs/news/gold-plated-brass-jewelry", "/blogs/news/what-is-brass-made-of"],
+      "links": [
+        "/blogs/news/gold-plated-brass-jewelry",
+        "/blogs/news/what-is-brass-made-of"
+      ],
       "status": "queued",
       "depends_on": [],
       "notes": "COMP-06: cite P-003. \"Cost\" in general terms only, no prices.",
@@ -156,9 +263,14 @@
       "handle": "brass-vs-bronze-jewelry-guide",
       "type": "R",
       "title_idea": "Brass vs Bronze Jewelry: How to Tell Them Apart",
-      "target_queries": ["brass vs bronze jewelry"],
+      "target_queries": [
+        "brass vs bronze jewelry"
+      ],
       "merges": [],
-      "links": ["/blogs/news/what-is-brass-made-of", "/blogs/news/brass-vs-gold-jewelry-choosing-right-metal"],
+      "links": [
+        "/blogs/news/what-is-brass-made-of",
+        "/blogs/news/brass-vs-gold-jewelry-choosing-right-metal"
+      ],
       "status": "held",
       "hold_reason": "Control article (plan §4.1): untouched until the 90-day review, mid-April 2027.",
       "not_before": "2027-04-15",
@@ -172,9 +284,17 @@
       "handle": "mens-brass-jewelry-durability",
       "type": "R",
       "title_idea": "How Long Does Brass Jewelry Last?",
-      "target_queries": ["how long does brass jewelry last", "is brass durable"],
+      "target_queries": [
+        "how long does brass jewelry last",
+        "is brass durable"
+      ],
       "merges": [],
-      "links": ["/blogs/news/does-brass-tarnish", "/blogs/news/is-brass-good-for-jewelry", "/blogs/news/brass-jewelry", "/pages/jewelry-care"],
+      "links": [
+        "/blogs/news/does-brass-tarnish",
+        "/blogs/news/is-brass-good-for-jewelry",
+        "/blogs/news/brass-jewelry",
+        "/pages/jewelry-care"
+      ],
       "status": "queued",
       "depends_on": [],
       "notes": "No lifetime or performance claims (COMP-02). The handle stays.",
@@ -187,8 +307,17 @@
       "handle": "how-to-clean-brass-jewelry",
       "type": "R",
       "title_idea": "How to Clean Brass Jewelry",
-      "target_queries": ["how to clean brass jewelry", "how to clean tarnished brass jewelry"],
-      "merges": ["why-your-brass-jewelry-needs-polishing", "why-cleaning-brass-jewelry-matters", "why-cleaning-your-brass-jewelry-is-essential", "importance-right-brass-cleaner", "importance-cleaning-brass-jewelry"],
+      "target_queries": [
+        "how to clean brass jewelry",
+        "how to clean tarnished brass jewelry"
+      ],
+      "merges": [
+        "why-your-brass-jewelry-needs-polishing",
+        "why-cleaning-brass-jewelry-matters",
+        "why-cleaning-your-brass-jewelry-is-essential",
+        "importance-right-brass-cleaner",
+        "importance-cleaning-brass-jewelry"
+      ],
       "status": "held",
       "hold_reason": "Cleaning methods are owner-verified care steps; waits for C-05 on samples (no supplier yet, G-25)."
     },
@@ -196,7 +325,9 @@
       "handle": "the-bright-history-of-brass",
       "type": "R",
       "title_idea": "A Short History of Brass",
-      "target_queries": ["history of brass"],
+      "target_queries": [
+        "history of brass"
+      ],
       "merges": [],
       "status": "held",
       "hold_reason": "Hidden since D-72; brand voice, so after the owner has seen several pipeline articles."
@@ -205,7 +336,9 @@
       "handle": "brass-necklace",
       "type": "R",
       "title_idea": "Brass Necklaces",
-      "target_queries": ["brass necklace"],
+      "target_queries": [
+        "brass necklace"
+      ],
       "merges": [],
       "status": "held",
       "hold_reason": "After the 12; links The Bellwoods."
@@ -214,30 +347,72 @@
       "handle": "brass-vs-silver-vs-copper-jewelry",
       "type": "N",
       "title_idea": "Brass vs Silver vs Copper Jewelry",
-      "target_queries": ["brass vs silver jewelry", "brass vs copper jewelry"],
+      "target_queries": [
+        "brass vs silver jewelry",
+        "brass vs copper jewelry"
+      ],
       "merges": [],
       "status": "held",
       "hold_reason": "Low demand; after the 12."
     }
   ],
   "controls": [
-    {"handle": "brass-vs-bronze-jewelry-guide", "until": "2027-04-15"},
-    {"handle": "why-choose-brass-cz-jewelry", "until": "2027-04-15", "target_queries": ["brass cz jewelry"]}
+    {
+      "handle": "brass-vs-bronze-jewelry-guide",
+      "until": "2027-04-15"
+    },
+    {
+      "handle": "why-choose-brass-cz-jewelry",
+      "until": "2027-04-15",
+      "target_queries": [
+        "brass cz jewelry"
+      ]
+    }
   ],
   "to_hide": [
-    {"handle": "brass-jewelry-box-collection", "decision": "D-77 (11): hidden after a backup, no redirect, never deleted"},
-    {"handle": "the-parkdale-brass-story", "decision": "D-69 (OD-13): hidden at launch, 301 to /pages/our-story"}
+    {
+      "handle": "brass-jewelry-box-collection",
+      "decision": "D-77 (11): hidden after a backup, no redirect, never deleted"
+    },
+    {
+      "handle": "the-parkdale-brass-story",
+      "decision": "D-69 (OD-13): hidden at launch, 301 to /pages/our-story"
+    }
   ],
   "held_topics": [
-    {"topic": "Raw brass vs Chrome finishes explainer", "reason": "Waits on coating and patina (C-03) and the supplier's PVD confirmation (D-74)."},
-    {"topic": "Ring sizing (how to find your ring size)", "reason": "No search evidence; must not duplicate /pages/size-guide; fit unverified (C-04)."},
-    {"topic": "Neighbourhood-name stories (Brockton, Bellwoods, Junction, Lansdowne)", "reason": "Needs the owner's wording and sourced local history."}
+    {
+      "topic": "Raw brass vs Chrome finishes explainer",
+      "reason": "Waits on coating and patina (C-03) and the supplier's PVD confirmation (D-74)."
+    },
+    {
+      "topic": "Ring sizing (how to find your ring size)",
+      "reason": "No search evidence; must not duplicate /pages/size-guide; fit unverified (C-04)."
+    },
+    {
+      "topic": "Neighbourhood-name stories (Brockton, Bellwoods, Junction, Lansdowne)",
+      "reason": "Needs the owner's wording and sourced local history."
+    }
   ],
   "blocked_topics": [
-    {"topic": "nickel", "reason": "Health claim; no verified data until the supplier's nickel-release test (C-02). D-77 (10)."},
-    {"topic": "safety", "reason": "Health and safety claims (COMP-08); C-02."},
-    {"topic": "toxicity", "reason": "Health and safety claims; C-02."},
-    {"topic": "earrings", "reason": "We sell no earrings."},
-    {"topic": "the previous product line", "reason": "D-39, D-44, D-53: never revived."}
+    {
+      "topic": "nickel",
+      "reason": "Health claim; no verified data until the supplier's nickel-release test (C-02). D-77 (10)."
+    },
+    {
+      "topic": "safety",
+      "reason": "Health and safety claims (COMP-08); C-02."
+    },
+    {
+      "topic": "toxicity",
+      "reason": "Health and safety claims; C-02."
+    },
+    {
+      "topic": "earrings",
+      "reason": "We sell no earrings."
+    },
+    {
+      "topic": "the previous product line",
+      "reason": "D-39, D-44, D-53: never revived."
+    }
   ]
 }
