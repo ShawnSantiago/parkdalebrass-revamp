@@ -249,7 +249,7 @@
         "heading": "The next chapter.",
         "text": "Get collection news and new release updates.",
         "button_label": "Notify me",
-        "consent": "<p>By subscribing, you agree to get emails from Parkdale Brass about new collections and releases. You can unsubscribe at any time. Parkdale Brass Inc., 76 Cheever St, Hamilton, ON L8L 5R7 · Contact: shawns@parkdalebrass.com · <a href=\"/policies/privacy-policy\">Privacy policy</a></p>",
+        "consent": "<p>By subscribing, you agree to get emails from Parkdale Brass about new collections and releases, and you can unsubscribe at any time. <a href=\"/policies/terms-of-service\">Contact details</a> · <a href=\"/policies/privacy-policy\">Privacy policy</a></p>",
         "color_scheme": "scheme-3",
         "padding_top": 128,
         "padding_bottom": 120,

@@ -55,7 +55,7 @@
             "show_dynamic_checkout": false,
             "show_gift_card_recipient": false,
             "pb_notify": true,
-            "pb_notify_consent": "<p>By subscribing, you agree to get emails from Parkdale Brass about new collections and releases. You can unsubscribe at any time. Parkdale Brass Inc., 76 Cheever St, Hamilton, ON L8L 5R7 · Contact: shawns@parkdalebrass.com · <a href=\"/policies/privacy-policy\">Privacy policy</a></p>"
+            "pb_notify_consent": "<p>By subscribing, you agree to get emails from Parkdale Brass about new collections and releases, and you can unsubscribe at any time. <a href=\"/policies/terms-of-service\">Contact details</a> · <a href=\"/policies/privacy-policy\">Privacy policy</a></p>"
           }
         },
         "service": {
