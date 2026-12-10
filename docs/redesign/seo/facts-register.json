@@ -23,7 +23,9 @@
       "approved_by": null,
       "approved_on": null,
       "review_by": "2027-12-10",
-      "numbers_allowed": ["2019"]
+      "numbers_allowed": [
+        "2019"
+      ]
     },
     {
       "id": "P-002",
@@ -47,7 +49,10 @@
       "approved_by": null,
       "approved_on": null,
       "review_by": "2027-03-10",
-      "numbers_allowed": ["4", "2"]
+      "numbers_allowed": [
+        "4",
+        "2"
+      ]
     },
     {
       "id": "P-004",
@@ -119,7 +124,10 @@
       "approved_by": null,
       "approved_on": null,
       "review_by": "2027-03-10",
-      "numbers_allowed": ["5", "13"]
+      "numbers_allowed": [
+        "5",
+        "13"
+      ]
     },
     {
       "id": "P-010",
@@ -131,7 +139,12 @@
       "approved_by": null,
       "approved_on": null,
       "review_by": "2027-03-10",
-      "numbers_allowed": ["20", "50.8", "18", "45.7"]
+      "numbers_allowed": [
+        "20",
+        "50.8",
+        "18",
+        "45.7"
+      ]
     },
     {
       "id": "P-011",
@@ -305,71 +318,184 @@
       "id": "G-013",
       "part": "G",
       "candidate_for": "does-brass-rust (topic queue #1)",
-      "text": "CANDIDATE WORDING: Rust is the reddish-brown iron oxide that forms when iron or steel corrodes, so the word strictly applies to iron and its alloys.",
-      "source": "TO BE SOURCED",
-      "quote": null,
-      "needs": "A named source (for example a materials handbook, a standards body or a university materials page) with the exact quote and its location, then the owner's approval. The wording changes to match the source.",
+      "text": "Rust is the red-brown corrosion that forms when bare iron, including steel, oxidizes.",
+      "source": "Canadian Conservation Institute (Government of Canada), \"Basic care: Iron objects\", https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-iron.html ('Causes of corrosion' section); fetched and checked verbatim 2026-12-10",
+      "quote": "The corrosion products are the familiar red-brown rust.",
       "status": "proposed",
       "approved_by": null,
       "approved_on": null,
-      "review_by": null,
-      "numbers_allowed": []
+      "review_by": "2027-12-10",
+      "numbers_allowed": [],
+      "sources": [
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Iron objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-iron.html",
+          "location": "'Causes of corrosion' section",
+          "quote": "The corrosion products are the familiar red-brown rust."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Care and Cleaning of Iron, CCI Notes 9/6",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-iron.html",
+          "location": "Introduction, opening paragraph",
+          "quote": "Bare surfaces of iron oxidize rapidly. That is, a layer of corrosion, or rust, is formed."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Care and Cleaning of Iron, CCI Notes 9/6",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-iron.html",
+          "location": "Introduction, first sentence",
+          "quote": "Iron in the form of cast iron, wrought iron, or steel is abundant in museum collections."
+        }
+      ]
     },
     {
       "id": "G-014",
       "part": "G",
       "candidate_for": "does-brass-rust (topic queue #1)",
-      "text": "CANDIDATE WORDING: Brass is a copper and zinc alloy without iron as a main ingredient, so it does not rust in the strict sense.",
-      "source": "TO BE SOURCED",
-      "quote": null,
-      "needs": "A named source with the exact quote and its location, then the owner's approval. The source must cover the iron content of common brasses; our own alloy stays unstated until C-02.",
+      "text": "The Canadian Conservation Institute groups brass with copper and its alloys, separately from iron, and describes the corrosion of copper alloys as tarnish (or patina) that is black, with more serious corrosion green or blue-green, not as rust.",
+      "source": "Canadian Conservation Institute (Government of Canada), \"Basic care: Recognizing metals and their corrosion products\", https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html (Section heading over the copper corrosion list); fetched and checked verbatim 2026-12-10",
+      "quote": "Copper and Copper Alloys (Brass and Bronze)",
       "status": "proposed",
       "approved_by": null,
       "approved_on": null,
-      "review_by": null,
-      "numbers_allowed": []
+      "review_by": "2027-12-10",
+      "numbers_allowed": [],
+      "sources": [
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "Section heading over the copper corrosion list",
+          "quote": "Copper and Copper Alloys (Brass and Bronze)"
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "'Copper corrosion' summary list",
+          "quote": "tarnish (or patina) is black"
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "'Copper corrosion' summary list",
+          "quote": "more serious corrosion is green or blue-green (may be red underneath)"
+        }
+      ],
+      "note": "The plain sentence \"brass does not rust\" is not quoted by any fetched source; the article may only draw it as the reader-facing conclusion of G-013 plus G-014, worded as \"rust is the word for iron; brass tarnishes instead\". Britannica and copper.org could not be fetched (hosts not allowed in this environment)."
     },
     {
       "id": "G-015",
       "part": "G",
       "candidate_for": "does-brass-rust (topic queue #1)",
-      "text": "CANDIDATE WORDING: Brass can still corrode: the copper in it reacts with oxygen, moisture and sulphur compounds, which dulls and darkens the surface, a change usually called tarnish.",
-      "source": "TO BE SOURCED",
-      "quote": null,
-      "needs": "A named source with the exact quote and its location, then the owner's approval.",
+      "text": "Brass can still corrode. Like polished copper, polished brass can tarnish. On copper, the Canadian Conservation Institute says tarnish is a gradual darkening caused by sulphur-containing gases in the air, from sources such as pollution, rubber and wool.",
+      "source": "Canadian Conservation Institute (Government of Canada), \"Basic care: Recognizing metals and their corrosion products\", https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html ('Tarnished copper' image caption); fetched and checked verbatim 2026-12-10",
+      "quote": "Polished copper gradually tarnishes. This darkening is caused by sulfur-containing gases (e.g. from pollution, rubber, wool) in the air.",
       "status": "proposed",
       "approved_by": null,
       "approved_on": null,
-      "review_by": null,
-      "numbers_allowed": []
+      "review_by": "2027-12-10",
+      "numbers_allowed": [],
+      "sources": [
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "'Tarnished copper' image caption",
+          "quote": "Polished copper gradually tarnishes. This darkening is caused by sulfur-containing gases (e.g. from pollution, rubber, wool) in the air."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "'Tarnished brass' image caption",
+          "quote": "Polished brass can also tarnish."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Preventing and Treating the Dezincification of Brass, CCI Notes 9/13",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/dezincification-brass.html",
+          "location": "Introduction",
+          "quote": "When brass corrodes, it can undergo dezincification, a process in which zinc is lost and copper is left behind."
+        }
+      ]
     },
     {
       "id": "G-016",
       "part": "G",
       "candidate_for": "does-brass-rust (topic queue #1)",
-      "text": "CANDIDATE WORDING: On copper alloys kept damp, a green or blue-green layer, often called verdigris, can form.",
-      "source": "TO BE SOURCED",
-      "quote": null,
-      "needs": "A named source with the exact quote and its location, then the owner's approval.",
+      "text": "On brass and other copper alloys, more serious corrosion can appear green or blue-green. High relative humidity or pollutants can start many corrosion reactions, and airborne pollutants such as chlorides and acetic acid can produce a green surface layer on copper alloys. Green corrosion products also form on copper alloys left outdoors.",
+      "source": "Canadian Conservation Institute (Government of Canada), \"Basic care: Recognizing metals and their corrosion products\", https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html ('Copper corrosion' summary list); fetched and checked verbatim 2026-12-10",
+      "quote": "more serious corrosion is green or blue-green (may be red underneath)",
       "status": "proposed",
       "approved_by": null,
       "approved_on": null,
-      "review_by": null,
-      "numbers_allowed": []
+      "review_by": "2027-12-10",
+      "numbers_allowed": [],
+      "sources": [
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "'Copper corrosion' summary list",
+          "quote": "more serious corrosion is green or blue-green (may be red underneath)"
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "Section 'Green corrosion on outdoor copper alloys'",
+          "quote": "Green copper corrosion products form on copper alloys when they are exposed outdoors."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Recognizing Active Corrosion, CCI Notes 9/1",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/recognizing-active-corrosion.html",
+          "location": "Introduction, first paragraph",
+          "quote": "High relative humidity (RH) or pollutants can initiate many of the corrosion reactions."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Recognizing Active Corrosion, CCI Notes 9/1",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/recognizing-active-corrosion.html",
+          "location": "Section 'Copper and Copper Alloys: Brass and Bronze'",
+          "quote": "These corrosion layers may be induced by atmospheric pollutants, most commonly airborne chloride particles (particularly in coastal areas) and acetic acid. Both pollutants produce a green surface layer."
+        }
+      ],
+      "note": "\"Verdigris\" is dropped: no fetched source uses the word."
     },
     {
       "id": "G-017",
       "part": "G",
       "candidate_for": "does-brass-rust (topic queue #1)",
-      "text": "CANDIDATE WORDING: Moisture, salt water and chlorinated water speed up corrosion of copper alloys, brass included.",
-      "source": "TO BE SOURCED",
-      "quote": null,
-      "needs": "A named source with the exact quote and its location, then the owner's approval. No duration or rate may be added without a number in the source.",
+      "text": "Most metals corrode more quickly in moist conditions, and copper alloys, which include brass, are susceptible to corrosion by chlorides.",
+      "source": "Canadian Conservation Institute (Government of Canada), \"Storage of Metals, CCI Notes 9/2\", https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/storage-metals.html (Section 'Relative Humidity', first sentence); fetched and checked verbatim 2026-12-10",
+      "quote": "Relative humidity is a key factor in metal corrosion because most metals corrode more quickly in moist conditions.",
       "status": "proposed",
       "approved_by": null,
       "approved_on": null,
-      "review_by": null,
-      "numbers_allowed": []
+      "review_by": "2027-12-10",
+      "numbers_allowed": [],
+      "sources": [
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Storage of Metals, CCI Notes 9/2",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/storage-metals.html",
+          "location": "Section 'Relative Humidity', first sentence",
+          "quote": "Relative humidity is a key factor in metal corrosion because most metals corrode more quickly in moist conditions."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Storage of Metals, CCI Notes 9/2",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/storage-metals.html",
+          "location": "Section 'Copper', opening sentence",
+          "quote": "Copper alloys are susceptible to corrosion by ammonia, acids, strong alkalis, chlorides, and sulphide gases."
+        }
+      ],
+      "note": "Salt water and chlorinated water are dropped: no fetched source names them. No duration or rate."
     },
     {
       "id": "C-001",
