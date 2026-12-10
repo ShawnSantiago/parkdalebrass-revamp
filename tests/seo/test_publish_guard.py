@@ -339,7 +339,13 @@ class Regressions(unittest.TestCase):
 
     def test_pg01_real_themes_file_names_the_current_live_theme(self):
         data = json.loads((ROOT / "docs" / "redesign" / "seo" / "themes.json").read_text())
-        self.assertEqual(data["live_theme_ids"], ["197130846530"])
+        # exactly one live theme, never also listed as a preview or protected theme;
+        # the id itself changes with every publish (Record step updates themes.json)
+        live = data["live_theme_ids"]
+        self.assertEqual(len(live), 1)
+        self.assertTrue(live[0].isdigit())
+        self.assertNotIn(live[0], data["preview_theme_ids"])
+        self.assertNotIn(live[0], data["protected_theme_ids"])
         self.assertIn("168071168322", data["protected_theme_ids"])
 
     # PG-02: --publish on push.
