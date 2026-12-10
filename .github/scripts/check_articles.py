@@ -843,7 +843,8 @@ class Checker:
                 out.append(Finding("bad-merge", "meta.replaces_handles", f"not merges of this queue item: {', '.join(sorted(extra))}"))
         if raw_meta.get("type") == "R" and handle not in live:
             out.append(Finding("meta-type", "meta.handle", "a rewrite (R) must keep the URL of a live article"))
-        if raw_meta.get("type") == "N" and handle in live:
+        # a committed record of a new article is live under its own handle by then
+        if raw_meta.get("type") == "N" and handle in live and not record:
             out.append(Finding("meta-type", "meta.handle", "a new article (N) can't reuse a live handle"))
 
         # duplicate topics, titles and descriptions

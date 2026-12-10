@@ -1,0 +1,23 @@
+{
+  "id": "gid://shopify/Article/636296790338",
+  "handle": "does-brass-rust",
+  "blog": "news",
+  "published_at": "2026-12-10T16:41:08Z",
+  "fingerprint": "cfafcc5a8628627384f40bbb8f0fec9dc495e0fa13cacbd362fc9797b94e4a50",
+  "approved_by": "Owner",
+  "approved_on": "2026-12-10",
+  "approval": "Owner in chat, 2026-12-10: \"Approved, publish does-brass-rust\"",
+  "entries": [
+    "G-001",
+    "G-013",
+    "G-014",
+    "G-015",
+    "G-016"
+  ],
+  "live_check": {
+    "status": 200,
+    "journal_tag_listed": true,
+    "disclosure_present": true,
+    "jsonld_author_type": "Person (should be Organization; see owner-inputs E-30)"
+  }
+}

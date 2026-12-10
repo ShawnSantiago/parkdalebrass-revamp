@@ -429,3 +429,16 @@ class Cli(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RecordMode(unittest.TestCase):
+    """A committed record of a new (N) article is live under its own handle (Record step 11)."""
+
+    def test_new_article_record_may_be_live_under_its_own_handle(self):
+        cfg = ca.fixture_config(FIXTURES)
+        cfg.live["articles"].append({"id": "gid://shopify/Article/1", "handle": "does-brass-rust", "blog": "news"})
+        draft = ca.Draft(GOOD / "does-brass-rust")
+        as_draft = {f.rule for f in ca.Checker(cfg).check_draft(draft)}
+        as_record = {f.rule for f in ca.Checker(cfg).check_draft(draft, record=True)}
+        self.assertIn("meta-type", as_draft)
+        self.assertNotIn("meta-type", as_record)

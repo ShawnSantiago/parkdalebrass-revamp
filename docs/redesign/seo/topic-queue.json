@@ -39,11 +39,11 @@
         "/pages/why-brass",
         "/pages/jewelry-care"
       ],
-      "status": "in_review",
+      "status": "live",
       "depends_on": [],
       "notes": "The pilot: a new hidden article, no live page touched. Must not overlap the tarnish article.",
       "sent_to_owner_on": "2026-12-10",
-      "published_on": null
+      "published_on": "2026-12-10"
     },
     {
       "n": 2,
