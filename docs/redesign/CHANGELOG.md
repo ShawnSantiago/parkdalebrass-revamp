@@ -30,6 +30,9 @@ Records every change to this theme, and especially every edit to a **stock Dawn 
 
 ## Unreleased
 
+### Changed: Dawn files
+- `sections/main-article.liquid`, end of file (the `application/ld+json` block): when `article.author` equals `shop.name`, the section renders its own Article JSON-LD with the same fields as Shopify's `structured_data` filter but an `Organization` author (name and shop URL); every other article keeps `{{ article | structured_data }}`. Wrapped in `PB:` markers. Why: D-79 (Google guidance 2026-12-10 §4.2; Shopify types every author as `Person`). Re-apply after a Dawn upgrade by wrapping Dawn's `structured_data` script in the same `if`. Pushed to `197137957186` "Parkdale Brass · Archive · article author" for the owner to publish.
+
 ### Added (repo tooling, no theme files)
 - **SEO article pipeline P1 (D-77, D-78), 2026-12-10.** `docs/redesign/seo/` (README, facts register, rules, topic queue, live-articles list, themes list, prompts, Google guidance check); `.github/scripts/check_articles.py` and `tests/seo/` (128 tests, 103 bad fixtures); `.claude/hooks/publish_guard.py` with `.claude/settings.json` (PreToolUse guard: denies article deletes, publishing a theme and article creates without `isPublished: false`; asks on publishing, redirects and live-article edits); CI job `articles`; journal baseline backup in `docs/redesign/backup/2026-12-10/journal/` (author names removed).
 

@@ -312,9 +312,34 @@
   {%- endif -%}
 </article>
 
-<script type="application/ld+json">
-  {{ article | structured_data }}
-</script>
+{%- comment -%} PB: brand-authored articles get an Organization author (D-79, Google guidance 2026-12-10 §4.2); same fields as Shopify's structured_data {%- endcomment -%}
+{%- if article.author == shop.name -%}
+  <script type="application/ld+json">
+    {
+      "@context": "http://schema.org/",
+      "@id": {{ article.url | append: '#article' | json }},
+      "@type": "Article",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ canonical_url | json }} },
+      "articleBody": {{ article.content | strip_html | json }},
+      "headline": {{ article.title | json }},
+      {%- if article.excerpt != blank %}
+      "description": {{ article.excerpt | strip_html | strip | json }},
+      {%- endif %}
+      {%- if article.image %}
+      "image": [{{ article.image | image_url: width: 1920 | prepend: 'https:' | json }}],
+      {%- endif %}
+      "datePublished": {{ article.published_at | date: '%Y-%m-%dT%H:%M:%S%:z' | json }},
+      "dateModified": {{ article.updated_at | date: '%Y-%m-%dT%H:%M:%S%:z' | json }},
+      "author": { "@type": "Organization", "name": {{ shop.name | json }}, "url": {{ shop.url | json }} },
+      "publisher": { "@type": "Organization", "name": {{ shop.name | json }} }
+    }
+  </script>
+{%- else -%}
+  <script type="application/ld+json">
+    {{ article | structured_data }}
+  </script>
+{%- endif -%}
+{%- comment -%} /PB {%- endcomment -%}
 
 {% schema %}
 {
