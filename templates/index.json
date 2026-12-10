@@ -75,7 +75,7 @@
           "settings": {
             "name": "The Junction",
             "descriptor": "Open cuff",
-            "link": "",
+            "link": "shopify://products/the-junction-cuff",
             "image": "shopify://shop_images/pb-standin-concept-junction.jpg",
             "image_label": "Concept render"
           }
@@ -85,7 +85,7 @@
           "settings": {
             "name": "The Bellwoods",
             "descriptor": "Pendant",
-            "link": "",
+            "link": "shopify://products/the-bellwoods-pendant",
             "image": "shopify://shop_images/pb-standin-concept-bellwoods.jpg",
             "image_label": "Concept render"
           }
@@ -95,7 +95,7 @@
           "settings": {
             "name": "The Brockton",
             "descriptor": "Signet ring",
-            "link": "",
+            "link": "shopify://products/the-brockton-signet",
             "image": "shopify://shop_images/pb-standin-concept-brockton.jpg",
             "image_label": "Concept render"
           }
@@ -105,7 +105,7 @@
           "settings": {
             "name": "The Lansdowne",
             "descriptor": "Textured band",
-            "link": "",
+            "link": "shopify://products/the-lansdowne-band",
             "image": "shopify://shop_images/pb-standin-concept-lansdowne.jpg",
             "image_label": "Concept render"
           }

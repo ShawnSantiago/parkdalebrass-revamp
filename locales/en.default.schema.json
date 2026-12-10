@@ -3874,7 +3874,7 @@
             },
             "link": {
               "label": "Link",
-              "info": "Optional, e.g. #signup. Product links are ignored."
+              "info": "Optional: the piece's product page, or e.g. #signup."
             }
           }
         }
