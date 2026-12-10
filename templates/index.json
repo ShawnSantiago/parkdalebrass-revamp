@@ -164,9 +164,9 @@
         "color_scheme": "scheme-1",
         "padding_top": 120,
         "padding_bottom": 0,
-        "image": "shopify://shop_images/pb-standin-editorial-desktop.jpg",
-        "image_mobile": "shopify://shop_images/pb-standin-editorial-mobile.jpg",
-        "image_label": "Concept render"
+        "image": "shopify://shop_images/pb-ai-editorial-desktop.webp",
+        "image_mobile": "shopify://shop_images/pb-ai-editorial-mobile.webp",
+        "image_label": "AI image"
       }
     },
     "story": {

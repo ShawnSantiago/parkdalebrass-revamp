@@ -270,3 +270,8 @@ A second agent session, read-only (Admin queries; the live site logged out, pace
 | Drop Yoast | **Not done.** Still installed, embed enabled in the live theme. The pages show one set of `og:` tags and no `aggregateRating` |
 | Nothing else changed | **Pass for the clean-up.** Menus, policies, markets, pages and the 12 legacy products are unchanged; theme `196453663042` is MAIN and untouched since 2026-11-30. The four D-74 products (16:50 UTC) and the unpublished theme `197090640194` (16:53 UTC) were changed by the D-74 build, not by the clean-up |
 | Console | No theme error on 6 pages. GTM still loads (E-18) |
+
+## D-74 theme published (observed 2026-12-10)
+
+- At 03:40 UTC on 2026-12-10 the Admin theme list showed `197090640194` "Parkdale Brass · Archive · D-74 notify" as MAIN and `196453663042` as unpublished. The owner published it in Admin; the agent didn't. Before the publish, `templates/index.json` on the theme equalled the repo at `d51ca8f`.
+- Follow-ups that were waiting for this publish: the 7 D-39 redirects and the QA re-tests (`qa-results.md`).
