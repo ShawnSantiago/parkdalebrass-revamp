@@ -23,6 +23,12 @@
 {% endcomment %}
 {%- liquid
   assign product_form_id = 'product-form-' | append: section.id
+
+  # PB: a prelaunch piece's options are never called "sold out" (D-74, snippets/pb-stock-label.liquid).
+  capture pb_prelaunch
+    render 'pb-stock-label', product: product, field: 'prelaunch'
+  endcapture
+  # /PB
 -%}
 
 {%- for value in option.values -%}
@@ -60,7 +66,13 @@
 
   {%- capture label_unavailable -%}
     <span class="visually-hidden label-unavailable">
-      {{- 'products.product.variant_sold_out_or_unavailable' | t -}}
+      {%- comment -%} PB: prelaunch wording (D-74). {%- endcomment -%}
+      {%- if pb_prelaunch == 'true' -%}
+        {{- 'pb.product.notify.option_unavailable' | t -}}
+      {%- else -%}
+        {{- 'products.product.variant_sold_out_or_unavailable' | t -}}
+      {%- endif -%}
+      {%- comment -%} /PB {%- endcomment -%}
     </span>
   {%- endcapture -%}
 
@@ -105,7 +117,9 @@
         if value.variant == blank
           assign pb_note = 'pb.product.size_unavailable' | t
         elsif value.available == false
-          assign pb_note = 'products.product.sold_out' | t
+          unless pb_prelaunch == 'true'
+            assign pb_note = 'products.product.sold_out' | t
+          endunless
         elsif value.variant.inventory_management == 'shopify' and value.variant.inventory_quantity > 0
           assign pb_note = 'pb.product.in_stock' | t
           assign pb_note_class = ' pb-option__note--in-stock'

@@ -55,9 +55,10 @@
   {%- if product.quantity_price_breaks_configured? -%}
     {{ 'component-volume-pricing.css' | asset_url | stylesheet_tag }}
   {%- endif -%}
-  {%- comment -%} PB: Archive product page styles (D-23). {%- endcomment -%}
+  {%- comment -%} PB: Archive product page styles (D-23); the prose styles are for the size-guide popup's page body. {%- endcomment -%}
   {%- if pb_archive -%}
     {{ 'section-pb-product.css' | asset_url | stylesheet_tag }}
+    {{ 'component-pb-prose.css' | asset_url | stylesheet_tag }}
   {%- endif -%}
   {%- comment -%} /PB {%- endcomment -%}
 
@@ -777,6 +778,8 @@
           PB: open the resolved size-guide page (D-23). No page, no modal (its opener doesn't render either). The
           title is an h2 that names the dialog, so the product title stays the page's only h1 (D-31). As the cart
           drawer (02 §6.5), the title and the close share a fixed header row and only the page body scrolls below it.
+          The body is long-form page HTML, so it gets the page prose styles (component-pb-prose.css, loaded with the
+          section's styles above and sized down for the dialog in section-pb-product.css) and its tables go through snippets/pb-table-wrap.liquid, as on pb-page.
         {%- endcomment -%}
         {%- liquid
           assign pb_popup_page = block.settings.page
@@ -809,7 +812,9 @@
               </button>
             </div>
             <div class="product-popup-modal__content-info">
-              <div class="rte">{{ pb_popup_page.content }}</div>
+              <div class="rte pb-prose">
+                {%- render 'pb-table-wrap', html: pb_popup_page.content, offset: 0, label: pb_popup_page.title -%}
+              </div>
             </div>
           </div>
         </modal-dialog>
@@ -850,6 +855,8 @@
       data-select-size="{{ 'pb.product.select_size' | t | escape }}"
       data-added="{{ 'pb.product.added' | t | escape }}"
       data-switched="{{ 'pb.product.size_switched' | t | escape_once }}"
+      data-unavailable="{%- render 'pb-stock-label', product: product -%}"
+      data-notify-status="{{ 'pb.product.notify.status' | t | escape_once }}"
       hidden
     ></pb-product-state>
     <script src="{{ 'pb-product.js' | asset_url }}" defer="defer"></script>
@@ -1059,6 +1066,44 @@
           "default": true,
           "label": "t:sections.main-product.blocks.buy_buttons.settings.show_gift_card_recipient.label",
           "info": "t:sections.main-product.blocks.buy_buttons.settings.show_gift_card_recipient.info"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.pb_product.blocks.buy_buttons.pb_notify_header.content"
+        },
+        {
+          "type": "checkbox",
+          "id": "pb_notify",
+          "default": true,
+          "label": "t:sections.pb_product.blocks.buy_buttons.pb_notify.label",
+          "info": "t:sections.pb_product.blocks.buy_buttons.pb_notify.info"
+        },
+        {
+          "type": "text",
+          "id": "pb_notify_heading",
+          "label": "t:sections.pb_product.blocks.buy_buttons.pb_notify_heading.label",
+          "info": "t:sections.pb_product.blocks.buy_buttons.pb_notify_heading.info"
+        },
+        {
+          "type": "text",
+          "id": "pb_notify_text",
+          "label": "t:sections.pb_product.blocks.buy_buttons.pb_notify_text.label"
+        },
+        {
+          "type": "text",
+          "id": "pb_notify_button",
+          "label": "t:sections.pb_product.blocks.buy_buttons.pb_notify_button.label"
+        },
+        {
+          "type": "text",
+          "id": "pb_notify_success",
+          "label": "t:sections.pb_product.blocks.buy_buttons.pb_notify_success.label"
+        },
+        {
+          "type": "richtext",
+          "id": "pb_notify_consent",
+          "label": "t:sections.pb_product.blocks.buy_buttons.pb_notify_consent.label",
+          "info": "t:sections.pb_product.blocks.buy_buttons.pb_notify_consent.info"
         }
       ]
     },

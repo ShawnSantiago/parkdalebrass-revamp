@@ -1,0 +1,697 @@
+{
+ "exportedAt": "2026-11-30",
+ "readAtUtc": "2026-11-30, between 15:00Z and 15:07Z",
+ "source": "Shopify Admin GraphQL API via the Shopify connector (graphql_query, read-only; no mutations), parkdale-brass.myshopify.com",
+ "scope": "Every collection (collectionsCount 18, one page): state, SEO fields, seo.hidden metafield and app-catalog publications (onlyPublished:false). Rules (ruleSet is deprecated in this API version and rejected by the connector) and descriptions are in ../2026-11-27/catalog/collections.json.",
+ "notes": [
+  "Collections have no market-catalog publications: the catalogType MARKET read returned the same four app publications.",
+  "productsCount for the jewelry collections counts the two DRAFT jewelry products; on the storefront these collections are empty.",
+  "The 14 legacy collections are the 14 collection rows of changes/E-08-unpublish.csv; each is published on the same 4 publications (56 rows to unpublish in Step 5)."
+ ],
+ "summary": {
+  "collectionCount": 18,
+  "legacy": 14,
+  "jewelry": 4,
+  "legacyPublicationRows": 56,
+  "withSeoHidden": [
+   "jewelry",
+   "bracelets",
+   "necklaces",
+   "rings"
+  ]
+ },
+ "collections": [
+  {
+   "id": "gid://shopify/Collection/158879023166",
+   "handle": "metal-smoking-pipes",
+   "title": "Metal Smoking Pipes",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:46Z",
+   "productsCount": 4,
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2020-03-18T23:55:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:24Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:15Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:54Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/158888558654",
+   "handle": "shop",
+   "title": "Shop",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T02:22:06Z",
+   "productsCount": 11,
+   "seo": {
+    "title": null,
+    "description": "A place to shop for metal smoking pipes and brass accessories."
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2020-03-19T12:58:31Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:24Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:15Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:54Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/181557461054",
+   "handle": "coming-soon",
+   "title": "Coming Soon",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:46Z",
+   "productsCount": 2,
+   "seo": {
+    "title": null,
+    "description": "Find all our upcoming product, product collaboration and prototype brass accessories."
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:24Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:15Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:54Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/260616519742",
+   "handle": "accessories",
+   "title": "Accessories",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:46Z",
+   "productsCount": 1,
+   "seo": {
+    "title": null,
+    "description": "Our brass accessories products"
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-03-14T22:16:47Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:24Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261273354302",
+   "handle": "cleaning",
+   "title": "Cleaning",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:46Z",
+   "productsCount": 0,
+   "seo": {
+    "title": "Cleaning Products",
+    "description": "Cleaning product for all types of smoking accessories from pipes, bongs vapes, etc."
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:24Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261273387070",
+   "handle": "grinders",
+   "title": "Grinders",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:47Z",
+   "productsCount": 0,
+   "seo": {
+    "title": null,
+    "description": "Herb grinders"
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:25Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261273452606",
+   "handle": "vaporizers",
+   "title": "Vaporizers",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:47Z",
+   "productsCount": 0,
+   "seo": {
+    "title": null,
+    "description": "A collection of various vaporizers."
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:30Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:25Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261273583678",
+   "handle": "lighters-and-matches",
+   "title": "Lighters and Matches",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:47Z",
+   "productsCount": 0,
+   "seo": {
+    "title": null,
+    "description": "A collection of varies lighters and matches for smoking products."
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:25Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261273747518",
+   "handle": "trays",
+   "title": "Trays",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:47Z",
+   "productsCount": 0,
+   "seo": {
+    "title": null,
+    "description": "Cannabis and tobacco trays"
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:30Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:25Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261287936062",
+   "handle": "containers",
+   "title": "Containers",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:47Z",
+   "productsCount": 0,
+   "seo": {
+    "title": null,
+    "description": "Cannabis and tobacco containers"
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:25Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261361926206",
+   "handle": "pipe-accessories",
+   "title": "Pipe Accessories",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:47Z",
+   "productsCount": 2,
+   "seo": {
+    "title": null,
+    "description": "Pipe accessories like screens, wicks, brush, etc."
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-13T16:21:36Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:26Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261373624382",
+   "handle": "apparel",
+   "title": "Apparel",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:47Z",
+   "productsCount": 6,
+   "seo": {
+    "title": null,
+    "description": "Custom parkdale brass apparel like shirts, hats, sweaters, etc."
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-15T12:58:01Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:26Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261430411326",
+   "handle": "etsy",
+   "title": "Etsy",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:47Z",
+   "productsCount": 1,
+   "seo": {
+    "title": null,
+    "description": "A etsy collection"
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-23T16:28:41Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-23T16:28:41Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/266174103614",
+   "handle": "featured-products",
+   "title": "Featured Products",
+   "group": "legacy",
+   "templateSuffix": "",
+   "updatedAt": "2026-11-27T01:10:47Z",
+   "productsCount": 2,
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "seoHidden": null,
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2022-09-22T00:05:56Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2022-09-22T00:05:56Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-09-22T00:05:56Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/530340053314",
+   "handle": "jewelry",
+   "title": "Jewelry",
+   "group": "jewelry",
+   "templateSuffix": null,
+   "updatedAt": "2026-11-27T04:09:12Z",
+   "productsCount": 2,
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "seoHidden": {
+    "id": "gid://shopify/Metafield/195223040885058",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2026-11-27T04:09:12Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/530340184386",
+   "handle": "bracelets",
+   "title": "Bracelets",
+   "group": "jewelry",
+   "templateSuffix": null,
+   "updatedAt": "2026-11-27T04:09:12Z",
+   "productsCount": 0,
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "seoHidden": {
+    "id": "gid://shopify/Metafield/195223040917826",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2026-11-27T04:09:12Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/530340282690",
+   "handle": "necklaces",
+   "title": "Necklaces",
+   "group": "jewelry",
+   "templateSuffix": null,
+   "updatedAt": "2026-11-27T04:09:12Z",
+   "productsCount": 1,
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "seoHidden": {
+    "id": "gid://shopify/Metafield/195223040950594",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2026-11-27T04:09:12Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/530354471234",
+   "handle": "rings",
+   "title": "Rings",
+   "group": "jewelry",
+   "templateSuffix": null,
+   "updatedAt": "2026-11-27T04:09:12Z",
+   "productsCount": 1,
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "seoHidden": {
+    "id": "gid://shopify/Metafield/195223040983362",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2026-11-27T04:09:12Z"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "_note": "State read from the Admin GraphQL API on 2026-11-28, before E-19 changed the body. Rollback: pageUpdate with this body.",
+  "id": "gid://shopify/Page/171437949250",
+  "title": "Size Guide",
+  "handle": "size-guide",
+  "body": "<p>We're writing this page for the launch of our jewelry. Please check back soon.</p>",
+  "bodySummary": "We're writing this page for the launch of our jewelry. Please check back soon.",
+  "isPublished": true,
+  "publishedAt": "2026-11-27T11:04:47Z",
+  "updatedAt": "2026-11-27T11:04:47Z",
+  "templateSuffix": "size-guide",
+  "seo": {
+    "titleTag": null,
+    "descriptionTag": null,
+    "_note": "metafields global.title_tag and global.description_tag are not set"
+  },
+  "seoHidden": {
+    "id": "gid://shopify/Metafield/195247266169154",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+  },
+  "metafields": [
+    {
+      "id": "gid://shopify/Metafield/195247266169154",
+      "namespace": "seo",
+      "key": "hidden",
+      "type": "number_integer",
+      "value": "1"
+    }
+  ]
+}

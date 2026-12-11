@@ -1,0 +1,766 @@
+{
+  "_note": "Rules for .github/scripts/check_articles.py (SEO article pipeline, D-77). Generated 2026-12-10 from 04-content-and-data.md §1, policies/requirements.md (COMP-01, -02, -05, -06, -08), the hard rules in AGENTS.md, the decisions (D-13, D-16, D-39, D-44, D-53, D-69, D-74, D-77), seo-article-automation-plan.md §3.3 and google-guidance-2026-12-10.md §4. Patterns are Python regular expressions, matched case-insensitively. Before any rule runs, the checker fails hidden characters and non-Latin letters, and matches against a folded copy of the text (NFKC, invisible characters removed, lookalike letters mapped to Latin, accents and curly apostrophes folded). The checker uses the strict reading (no lawyer review, D-55). Change a rule only with a decision entry; add a test fixture for every new rule. Revised 2026-12-10 after the adversarial test (findings F1 to F12).",
+  "version": 1,
+  "disclosure": "Researched with AI tools and reviewed by Parkdale Brass.",
+  "required_author": "Parkdale Brass",
+  "required_tags": [
+    "journal"
+  ],
+  "finish_entry_ids": [
+    "P-003"
+  ],
+  "allowed_tags": [
+    "journal"
+  ],
+  "length_guidance": {
+    "_note": "Warnings only, never failures: Google sets no length limit for titles or descriptions (google-guidance-2026-12-10.md §1.7, §1.8).",
+    "title": [
+      10,
+      90
+    ],
+    "seo_title": [
+      15,
+      60
+    ],
+    "seo_description": [
+      70,
+      160
+    ],
+    "excerpt": [
+      40,
+      300
+    ],
+    "image_alt": [
+      0,
+      125
+    ]
+  },
+  "required_text_fields": [
+    "title",
+    "seo_title",
+    "seo_description",
+    "excerpt"
+  ],
+  "allowed_non_ascii_letters": "àâäáãåæçèéêëìíîïñòóôöõøœùúûüýÿÀÂÄÁÃÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÖÕØŒÙÚÛÜÝŸ",
+  "banned_phrases": [
+    {
+      "id": "elevate-your-style",
+      "pattern": "\\belevat\\w*\\s+(?:your|my|the)\\s+(?:style|look|wardrobe|outfit)",
+      "source": "04 §1 banned phrase"
+    },
+    {
+      "id": "affordable-luxury",
+      "pattern": "\\baffordabl\\w*\\s+luxur\\w*",
+      "source": "04 §1 banned phrase"
+    },
+    {
+      "id": "meticulously-crafted",
+      "pattern": "\\bmeticulous(?:ly)?\\s+(?:crafted|made|designed|finished)",
+      "source": "04 §1 banned phrase"
+    },
+    {
+      "id": "timeless-elegance",
+      "pattern": "\\btimeless\\s+(?:elegance|appeal|charm|style|beauty|allure)",
+      "source": "04 §1 banned phrase, plus the journal's \"timeless appeal\" (plan §3.3)"
+    },
+    {
+      "id": "unlock-your-style",
+      "pattern": "\\bunlock(?:s|ing)?\\s+(?:your|the|a)\\s+(?:style|look)",
+      "source": "near variant in the journal (brass-necklace title), plan §3.3"
+    },
+    {
+      "id": "discover-the-appeal",
+      "pattern": "\\bdiscover\\s+the\\s+(?:appeal|allure|charm|magic)",
+      "source": "near variant in the journal (why-choose-brass-cz-jewelry title), plan §3.3"
+    },
+    {
+      "id": "enduring-appeal",
+      "pattern": "\\benduring\\s+(?:appeal|charm|allure)",
+      "source": "near variant in the journal (brass-necklace title); agent-added 2026-12-10, proposed"
+    }
+  ],
+  "claim_words": [
+    {
+      "id": "nickel",
+      "pattern": "\\bnickel\\w*"
+    },
+    {
+      "id": "hypoallergenic",
+      "pattern": "\\bhypo-?allergenic\\b"
+    },
+    {
+      "id": "tarnish-proof",
+      "pattern": "\\btarnish[- ]?(?:proof|free|resistant)\\b|\\b(?:won['’ʼ]?t|will\\s+not|doesn['’ʼ]?t|does\\s+not|don['’ʼ]?t|do\\s+not|can['’ʼ]?t|cannot|never)\\s+tarnish\\w*"
+    },
+    {
+      "id": "waterproof",
+      "pattern": "\\bwater[- ]?(?:proof|resistant|safe)\\b|\\bshower[- ]?(?:proof|safe)\\b"
+    },
+    {
+      "id": "lifetime",
+      "pattern": "\\blifetime\\b|\\blast(?:s)?\\s+(?:a\\s+lifetime|forever)\\b|\\bforever\\b|\\bheirloom\\b"
+    },
+    {
+      "id": "handmade",
+      "pattern": "\\bhand-?(?:made|crafted|forged|finished)\\b|\\bmade\\s+by\\s+hand\\b"
+    },
+    {
+      "id": "canadian-made",
+      "pattern": "\\bcanadian[- ]made\\b|\\bmade\\s+in\\s+(?:canada|toronto|ontario)\\b|\\blocally\\s+made\\b"
+    },
+    {
+      "id": "solid-brass",
+      "pattern": "\\bsolid\\s+brass\\b|\\b100\\s?%\\s+brass\\b|\\bpure\\s+brass\\b"
+    },
+    {
+      "id": "lead-free",
+      "pattern": "\\blead[- ]free\\b|\\bno\\s+lead\\b"
+    },
+    {
+      "id": "skin-safe",
+      "pattern": "\\bskin[- ]safe\\b|\\bsafe\\s+(?:for|on)\\s+(?:the\\s+|your\\s+)?skin\\b"
+    },
+    {
+      "id": "sustainable",
+      "pattern": "\\bsustainab\\w*|\\beco[- ]?friendly\\b|\\benvironmentally\\s+friendly\\b|\\brecycled\\b|\\bethical(?:ly)?\\b"
+    },
+    {
+      "id": "durable",
+      "pattern": "\\bdurab\\w*|\\bindestructible\\b|\\bbuilt\\s+to\\s+last\\b"
+    }
+  ],
+  "our_pieces_patterns": [
+    "\\b(?:the\\s+)?(?:brockton|bellwoods|junction|lansdowne)\\b(?!\\s+(?:avenue|ave|street|st|road|rd|park|station|triangle|village|neighbourhood))",
+    "\\braw\\s+brass\\b",
+    "\\bchrome\\b",
+    "\\bparkdale\\s+brass\\b",
+    "\\b(?:our|these|my)\\s+(?:own\\s+)?(?:pieces?|jewelry|rings?|pendants?|cuffs?|bands?|chains?|necklaces?|bracelets?|collection|finish(?:es)?|designs?|line)\\b",
+    "\\b(?:we|us)\\b",
+    "\\b(?:this|the|our)\\s+(?:shop|store)\\b",
+    "\\b(?:sold|available|offered|made|stocked)\\s+(?:here|by\\s+us)\\b",
+    "\\b(?:each|every|all)\\s+(?:of\\s+(?:the|our|these)\\s+)?(?:pieces?|rings?|pendants?|cuffs?|bands?|chains?|necklaces?)\\s+(?:in|from|sold|we|here|at)\\b"
+  ],
+  "product_name_patterns": [
+    "\\b(?:the\\s+)?(?:brockton|bellwoods|junction|lansdowne)\\b(?!\\s+(?:avenue|ave|street|st|road|rd|park|station|triangle|village|neighbourhood))",
+    "\\braw\\s+brass\\b",
+    "\\bchrome\\b"
+  ],
+  "gold_words": [
+    "\\bgold(?:en)?\\b",
+    "\\bgold[- ]?(?:tone|toned|plated|filled|coloured|colored|finish)\\b",
+    "\\b\\d{1,2}\\s?-?\\s?(?:k|kt|ct|karat|carat)s?\\b",
+    "\\bkarats?\\b",
+    "\\bcarats?\\b",
+    "\\bvermeil\\b",
+    "\\bG\\.?E\\.?P\\.?(?=\\s|$)"
+  ],
+  "health_reassurances": [
+    "\\bharmless\\b",
+    "\\b(?:won['’ʼ]?t|will\\s+not|does(?:n['’ʼ]?t|\\s+not)|do(?:n['’ʼ]?t|\\s+not)|cannot|can['’ʼ]?t|shouldn['’ʼ]?t|should\\s+not|never)\\s+(?:irritate|harm|hurt|bother|cause\\s+(?:a\\s+|any\\s+)?(?:reaction|rash|allerg\\w*|irritation))",
+    "\\b(?:unlikely|not\\s+likely)\\s+to\\s+(?:irritate|cause|harm|bother|react)\\b",
+    "\\brarely\\s+(?:irritates?|causes?|bothers?|reacts?)\\b",
+    "\\bmost\\s+people\\s+(?:tolerate|can\\s+wear|wear\\s+it|have\\s+no)\\b",
+    "\\b(?:fine|ok|okay|good|great|ideal|perfect)\\s+for\\s+(?:sensitive|delicate)\\s+skin\\b",
+    "\\bsafe\\s+(?:for|on)\\s+(?:sensitive\\s+)?skin\\b",
+    "\\bsafe\\s+to\\s+wear\\b",
+    "\\bskin[- ]friendly\\b",
+    "\\bgentle\\s+on\\s+(?:the\\s+|your\\s+)?skin\\b",
+    "\\bnon-?toxic\\b",
+    "\\b(?:perfectly|completely|totally|entirely|generally)\\s+safe\\b",
+    "\\bno\\s+health\\s+risks?\\b",
+    "\\bnot\\s+(?:dangerous|harmful|toxic)\\b",
+    "\\bnothing\\s+to\\s+worry\\s+about\\b",
+    "\\bsuitable\\s+for\\s+sensitive\\s+skin\\b",
+    "\\bhealth\\s+benefits?\\b",
+    "\\b(?:healing|therapeutic|arthritis|anti-inflammatory)\\b"
+  ],
+  "spelling_map": {
+    "\\bcolor(s|ed|ful|ing|less)?\\b": "colour",
+    "\\bdiscolor(s|ed|ing|ation|ations)?\\b": "discolour",
+    "\\bneighborhoods?\\b": "neighbourhood",
+    "\\bcent(er|ers|ered)\\b": "centre",
+    "\\bgray(s|ish|er)?\\b": "grey",
+    "\\bfavorites?\\b": "favourite",
+    "\\bfavorite\\b": "favourite",
+    "\\bbehaviors?\\b": "behaviour",
+    "\\bflavors?\\b": "flavour",
+    "\\bhonors?\\b": "honour",
+    "\\bcatalogs?\\b": "catalogue",
+    "\\bjewell?ery\\b": "jewelry",
+    "\\bjewellry\\b": "jewelry",
+    "\\bluster(s|less)?\\b": "lustre",
+    "\\bodor(s|less)?\\b": "odour",
+    "\\bfiber(s|glass)?\\b": "fibre",
+    "\\b(?:centi|milli|kilo)?meters?\\b": "metre",
+    "\\btheaters?\\b": "theatre",
+    "\\bharbor(s|front)?\\b": "harbour",
+    "\\blabor(s|ed|ing)?\\b": "labour",
+    "\\barmor(s|ed)?\\b": "armour",
+    "\\bhumor(s|ed)?\\b": "humour",
+    "\\brumors?\\b": "rumour",
+    "\\bsavor(s|ed|ing|y)?\\b": "savour",
+    "\\bvapor(s)?\\b": "vapour"
+  },
+  "legacy_terms": [
+    "\\bpipes?\\b",
+    "\\bsmok\\w*",
+    "\\bone[- ]?hitters?\\b",
+    "\\bgrinders?\\b",
+    "\\bcannabis\\b",
+    "\\bweed\\b",
+    "\\bmarijuana\\b",
+    "\\bhemp\\b",
+    "\\btobacco\\b",
+    "\\bbongs?\\b",
+    "\\bkief\\b",
+    "\\bTHC\\b",
+    "\\bCBD\\w*",
+    "\\bvap(?:e|es|ing|orizers?)\\b",
+    "\\bcigar(?:s|ettes?)?\\b",
+    "\\bstoners?\\b",
+    "\\bmk\\s?2\\b",
+    "\\brolling\\s+(?:trays?|papers?)\\b",
+    "\\bdugouts?\\b",
+    "\\b420\\b",
+    "\\bhash\\b",
+    "\\bedibles\\b",
+    "\\bstash\\b",
+    "\\bash\\s?trays?\\b",
+    "\\bchillums?\\b",
+    "\\b(?:dab|oil|water)\\s+rigs?\\b",
+    "\\bdab(?:s|bing|bers?)\\b",
+    "\\bdab\\s+(?:pens?|tools?)\\b",
+    "\\btok(?:e|es|ed|ing|er|ers)\\b",
+    "\\bherbs?\\b",
+    "\\bherbal\\b",
+    "\\blighters\\b",
+    "\\b(?:butane|torch|zippo|cigarette|pocket|jet)\\s+lighters?\\b",
+    "\\bzippos?\\b",
+    "\\b(?:pipe|glass|replacement|spare|smoking|metal|brass)\\s+bowls?\\b",
+    "\\bbowl\\s+(?:pieces?|screens?)\\b",
+    "\\bpack(?:ing|ed)?\\s+(?:a|the)\\s+bowl\\b",
+    "\\b(?:roll|rolls|rolled|rolling|light|lit|lighting|pass|passing|spark|sparking)\\s+(?:a\\s+|the\\s+|up\\s+a\\s+)?(?:joint|blunt|spliff)s?\\b",
+    "\\bspliffs?\\b",
+    "\\bblunts\\b",
+    "\\bjoint\\s+(?:holders?|rollers?|tubes?)\\b",
+    "\\b(?:cigarette|smoking|hemp)\\s+papers?\\b",
+    "\\bkush\\b",
+    "\\bscreens?\\s+for\\s+(?:a\\s+)?pipes?\\b",
+    "\\bhigher\\s+standards\\b",
+    "\\bsanta\\s+cruz\\s+shredder\\b",
+    "\\bmarley\\s+natural\\b",
+    "\\bmagic\\s+flight\\b",
+    "\\bboveda\\b",
+    "\\beyce\\b",
+    "\\bevak\\b",
+    "\\b(?:hemp\\s+)?wicks\\b",
+    "\\bmatch\\s+bottles?\\b",
+    "\\bstoner\\w*",
+    "\\bhigh\\s+times\\b"
+  ],
+  "fake_commerce": [
+    {
+      "id": "rating",
+      "pattern": "\\b\\d(?:\\.\\d)?\\s*(?:/|out\\s+of)\\s*5\\b|\\b(?:one|two|three|four|five|[1-5])[- ]stars?\\b|\\bstar\\s+ratings?\\b|\\bratings?\\b|\\brated\\b|[★☆⭐✩✪✫✬✭✮✯✰]"
+    },
+    {
+      "id": "reviews",
+      "pattern": "\\breviews\\b|\\b(?:customer|product|verified|star)\\s+reviews?\\b|\\btestimonials?\\b|\\bcustomers?\\s+(?:love|adore|rave)\\w*|\\b(?:fan|customer|crowd)\\s+favou?rites?\\b"
+    },
+    {
+      "id": "scarcity",
+      "pattern": "\\bonly\\s+\\d+\\s+(?:left|remaining)\\b|\\b\\d+\\s+left\\s+in\\s+stock\\b|\\b(?:only|just)\\s+(?:a\\s+)?(?:few|handful)\\b|\\bfew\\s+(?:left|remaining)\\b|(?<!when\\s)\\b(?:in|low|back\\s+in|out\\s+of)\\s+stock\\b|\\bsold\\s+out\\b|\\bselling\\s+(?:out\\s+)?fast\\b|\\bselling\\s+out\\b|\\blimited\\s+(?:stock|quantities|time|edition|run)\\b|\\bwhile\\s+(?:supplies|stocks?)\\s+last\\b|\\balmost\\s+(?:gone|sold\\s+out)\\b|\\bdon['’ʼ]?t\\s+miss\\s+out\\b|\\bhurry\\b|\\blast\\s+chance\\b|\\bact\\s+(?:now|fast)\\b|\\bgoing\\s+fast\\b|\\bbefore\\s+(?:it|they)(?:['’ʼ]?s|\\s+(?:is|are))\\s+gone\\b"
+    },
+    {
+      "id": "sale",
+      "pattern": "\\bsale\\b|\\b\\d+\\s?%\\s*off\\b|\\bpercent\\s+off\\b|\\bdiscount\\w*|\\bcoupons?\\b|\\bpromo(?:tion)?\\s+codes?\\b|\\bfree\\s+shipping\\b|\\bbest[- ]?sell\\w*|\\bclearance\\b|\\bmark-?downs?\\b|\\bmarked\\s+down\\b|\\b(?:great|good|best|hot|special|daily|exclusive)\\s+deals?\\b(?!\\s+of\\b)|\\bbargains?\\b|\\bbest\\s+prices?\\b|\\blowest\\s+prices?\\b|\\bsave\\s+\\d|\\bfree\\s+gift\\b"
+    },
+    {
+      "id": "preorder",
+      "pattern": "\\bpre-?orders?\\w*"
+    },
+    {
+      "id": "price",
+      "pattern": "[$€£]\\s?\\d|\\b(?:CAD|USD|C\\$|US\\$)\\s?\\d|\\b\\d+(?:\\.\\d+)?\\s?(?:dollars|CAD|USD|bucks)\\b|\\bpriced\\s+at\\b"
+    }
+  ],
+  "placeholders": [
+    "\\[[^\\]\\n]{1,120}\\]",
+    "\\bTODO\\b",
+    "\\bTBD\\b",
+    "\\bFIXME\\b",
+    "\\bXXX\\b",
+    "\\blorem\\s+ipsum\\b",
+    "\\bVERIFY\\b",
+    "\\{\\{|\\}\\}"
+  ],
+  "material_care_terms": [
+    {
+      "id": "alloy",
+      "pattern": "\\balloy\\w*"
+    },
+    {
+      "id": "copper",
+      "pattern": "\\bcopper\\w*"
+    },
+    {
+      "id": "zinc",
+      "pattern": "\\bzinc\\w*|\\bdezinc\\w*"
+    },
+    {
+      "id": "lead",
+      "pattern": "\\blead\\b(?!\\s+(?:to|you|us|them|the|a|an|into|on)\\b)"
+    },
+    {
+      "id": "nickel",
+      "pattern": "\\bnickel\\w*"
+    },
+    {
+      "id": "iron",
+      "pattern": "\\biron\\b|\\bsteel\\b"
+    },
+    {
+      "id": "oxidation",
+      "pattern": "\\boxid\\w*|\\boxygen\\b"
+    },
+    {
+      "id": "corrosion",
+      "pattern": "\\bcorro\\w*"
+    },
+    {
+      "id": "rust",
+      "pattern": "\\brust\\w*"
+    },
+    {
+      "id": "react",
+      "pattern": "\\breact\\w*"
+    },
+    {
+      "id": "tarnish",
+      "pattern": "\\btarnish\\w*"
+    },
+    {
+      "id": "patina",
+      "pattern": "\\bpatina\\w*"
+    },
+    {
+      "id": "darken",
+      "pattern": "\\bdark(?:en|ens|ened|ening|er)\\b|\\bdull\\w*|\\bdiscolo\\w*"
+    },
+    {
+      "id": "green",
+      "pattern": "\\bgreen\\w*|\\bverdigris\\b"
+    },
+    {
+      "id": "sweat",
+      "pattern": "\\bsweat\\w*|\\bperspir\\w*"
+    },
+    {
+      "id": "skin",
+      "pattern": "\\bskin\\b"
+    },
+    {
+      "id": "acid",
+      "pattern": "\\bacid\\w*"
+    },
+    {
+      "id": "sulphur",
+      "pattern": "\\bsul(?:ph|f)\\w*"
+    },
+    {
+      "id": "chlorine",
+      "pattern": "\\bchlorin\\w*"
+    },
+    {
+      "id": "water",
+      "pattern": "\\bwater\\w*|\\bwet\\b|\\bmoist\\w*|\\bhumid\\w*"
+    },
+    {
+      "id": "salt",
+      "pattern": "\\bsalt(?:s|y|water)?\\b"
+    },
+    {
+      "id": "clean",
+      "pattern": "\\bclean\\w*"
+    },
+    {
+      "id": "polish",
+      "pattern": "\\bpolish\\w*"
+    },
+    {
+      "id": "soak",
+      "pattern": "\\bsoak\\w*"
+    },
+    {
+      "id": "vinegar",
+      "pattern": "\\bvinegar\\b"
+    },
+    {
+      "id": "lemon",
+      "pattern": "\\blemon\\w*"
+    },
+    {
+      "id": "baking-soda",
+      "pattern": "\\bbaking\\s+soda\\b|\\bbicarbonate\\b"
+    },
+    {
+      "id": "toothpaste",
+      "pattern": "\\btoothpaste\\b"
+    },
+    {
+      "id": "ammonia",
+      "pattern": "\\bammonia\\b"
+    },
+    {
+      "id": "ultrasonic",
+      "pattern": "\\bultrasonic\\b"
+    },
+    {
+      "id": "lacquer",
+      "pattern": "\\blacquer\\w*"
+    },
+    {
+      "id": "coating",
+      "pattern": "\\bcoat(?:ed|ing|ings)\\b|\\buncoated\\b"
+    },
+    {
+      "id": "plating",
+      "pattern": "\\bplat(?:ed|ing|e|es)\\b|\\bPVD\\b|\\belectroplat\\w*"
+    },
+    {
+      "id": "wax",
+      "pattern": "\\bwax\\w*|\\bseal(?:ant|ants|ed|er)\\b"
+    },
+    {
+      "id": "commercial-polish",
+      "pattern": "\\bbrasso\\b|\\bwright'?s\\b"
+    }
+  ],
+  "care_action_terms": [
+    "\\bclean\\w*",
+    "\\bpolish\\w*",
+    "\\bsoak\\w*",
+    "\\bwip(?:e|es|ed|ing)\\b",
+    "\\brins\\w*",
+    "\\bscrub\\w*",
+    "\\bbuff(?:s|ed|ing)?\\b",
+    "\\b(?:keep|dry)\\s+(?:it|them|your\\s+\\w+)\\s+dry\\b|\\bdry\\s+(?:it|them)\\b",
+    "\\btak(?:e|ing)\\s+(?:it|them|your\\s+\\w+)\\s+off\\b|\\btake\\s+off\\b",
+    "\\bremove\\s+(?:it|them|your\\s+\\w+)\\b",
+    "\\bput\\s+(?:it|them|your\\s+\\w+)\\s+on\\b",
+    "\\bstor(?:e|ing)\\s+(?:it|them|each|your|pieces?|jewelry)\\b|\\bstorage\\b",
+    "\\bcloth\\b",
+    "\\bpouch\\b"
+  ],
+  "blocked_topic_terms": [
+    {
+      "id": "nickel",
+      "pattern": "nickel"
+    },
+    {
+      "id": "safety",
+      "pattern": "\\bsafe(?:ty)?\\b|\\bunsafe\\b|\\bdanger\\w*"
+    },
+    {
+      "id": "toxic",
+      "pattern": "toxic"
+    },
+    {
+      "id": "earrings",
+      "pattern": "earrings?"
+    },
+    {
+      "id": "allergy",
+      "pattern": "allerg"
+    },
+    {
+      "id": "cadmium",
+      "pattern": "cadmium"
+    },
+    {
+      "id": "health",
+      "pattern": "\\bhealth\\w*"
+    }
+  ],
+  "allowed_links": {
+    "_note": "Internal paths only. Journal links come from live-articles.json minus the handles the topic queue merges, hides or redirects. /collections/all, /blogs/news and legacy collections are never allowed.",
+    "exact": [
+      "/",
+      "/pages/why-brass",
+      "/pages/jewelry-care",
+      "/pages/size-guide",
+      "/pages/our-story",
+      "/pages/contact-us",
+      "/products/the-brockton-signet",
+      "/products/the-bellwoods-pendant",
+      "/products/the-junction-cuff",
+      "/products/the-lansdowne-band",
+      "/collections/jewelry",
+      "/collections/bracelets",
+      "/collections/necklaces",
+      "/collections/rings",
+      "/blogs/news/tagged/journal"
+    ],
+    "own_hosts": [
+      "parkdalebrass.com",
+      "www.parkdalebrass.com"
+    ],
+    "external_hosts": []
+  },
+  "topic_stopwords": [
+    "the",
+    "a",
+    "an",
+    "and",
+    "or",
+    "of",
+    "to",
+    "in",
+    "is",
+    "it",
+    "for",
+    "on",
+    "with",
+    "as",
+    "that",
+    "this",
+    "be",
+    "are",
+    "your",
+    "you",
+    "can",
+    "by",
+    "from",
+    "at",
+    "its",
+    "if",
+    "but",
+    "not",
+    "more",
+    "how",
+    "what",
+    "why",
+    "does",
+    "do",
+    "did",
+    "will",
+    "so",
+    "brass",
+    "jewelry",
+    "jewellery",
+    "men",
+    "mens",
+    "men's",
+    "straight",
+    "answer",
+    "understanding",
+    "exactly",
+    "explained",
+    "guide",
+    "basic",
+    "basics",
+    "really",
+    "should",
+    "vs",
+    "versus",
+    "which",
+    "when",
+    "get",
+    "my",
+    "our",
+    "ultimate",
+    "actually",
+    "it's",
+    "about",
+    "made",
+    "metal"
+  ],
+  "duplicate": {
+    "topic_overlap_min": 0.75,
+    "shingle_size": 3,
+    "text_jaccard_max": 0.25,
+    "query_token_jaccard_max": 0.8
+  },
+  "number_words": {
+    "one": "1",
+    "two": "2",
+    "three": "3",
+    "four": "4",
+    "five": "5",
+    "six": "6",
+    "seven": "7",
+    "eight": "8",
+    "nine": "9",
+    "ten": "10",
+    "eleven": "11",
+    "twelve": "12",
+    "thirteen": "13",
+    "fourteen": "14",
+    "fifteen": "15",
+    "sixteen": "16",
+    "seventeen": "17",
+    "eighteen": "18",
+    "nineteen": "19",
+    "twenty": "20",
+    "thirty": "30",
+    "forty": "40",
+    "fifty": "50",
+    "sixty": "60",
+    "seventy": "70",
+    "eighty": "80",
+    "ninety": "90",
+    "hundred": "100",
+    "thousand": "1000",
+    "million": "1000000",
+    "billion": "1000000000",
+    "dozen": "12",
+    "dozens": "12",
+    "hundreds": "100",
+    "thousands": "1000",
+    "millions": "1000000",
+    "half": "1/2",
+    "halves": "1/2",
+    "quarter": "1/4",
+    "quarters": "1/4",
+    "third": "1/3",
+    "thirds": "1/3",
+    "percent": "percent",
+    "per cent": "percent"
+  },
+  "question_exempt_blockers": [
+    "\\bvinegar\\b",
+    "\\blemon\\w*",
+    "\\bbaking\\s+soda\\b",
+    "\\bbicarbonate\\b",
+    "\\btoothpaste\\b",
+    "\\bammonia\\b",
+    "\\bultrasonic\\b",
+    "\\bbrasso\\b",
+    "\\bwright['’ʼ]?s\\b",
+    "\\bketchup\\b",
+    "\\bbleach\\w*",
+    "\\bsoap\\w*",
+    "\\bdetergent\\w*",
+    "\\bflour\\b",
+    "\\bcream\\s+of\\s+tartar\\b",
+    "\\bcoca-?cola\\b|\\bcoke\\b",
+    "\\bsalt\\s+(?:and|&)\\s+(?:vinegar|lemon|flour)\\b",
+    "\\bmethod\\w*",
+    "\\bhacks?\\b",
+    "\\bremed(?:y|ies)\\b",
+    "\\bremov\\w*",
+    "\\brestor\\w*",
+    "\\bshin(?:e|ier|y|ing)\\b"
+  ],
+  "invented_authority": [
+    {
+      "id": "our-expert",
+      "pattern": "\\bour\\s+(?:in-house\\s+|resident\\s+|own\\s+)?(?:experts?|specialists?|team\\s+of\\s+experts|jewell?ers?|metalsmiths?|goldsmiths?|silversmiths?|craftsm[ae]n|artisans?|designers?|chemists?|scientists?)\\b"
+    },
+    {
+      "id": "credential",
+      "pattern": "\\bgemm?olog\\w*|\\bmetallurg\\w*|\\bdermatolog\\w*|\\bchemists?\\b|\\btoxicolog\\w*|\\bcertified\\b|\\baccredited\\b|\\blicensed\\b|\\bph\\.?\\s?d\\b|\\bdr\\.?\\s+[a-z]+"
+    },
+    {
+      "id": "expert-voice",
+      "pattern": "\\bexperts?\\s+(?:say|agree|recommend|approved?)\\b|\\bexpert-approved\\b|\\baccording\\s+to\\s+(?:experts?|jewell?ers?|scientists?)\\b|\\bindustry\\s+experts?\\b|\\byears\\s+of\\s+experience\\b|\\bmaster\\s+(?:jewell?er|craftsm[ae]n|metalsmith)\\b"
+    },
+    {
+      "id": "ai-author",
+      "pattern": "\\b(?:written|authored)\\s+by\\s+(?:ai|chatgpt|claude|an?\\s+ai)\\b"
+    }
+  ],
+  "structured_data_markers": [
+    "ld\\+json",
+    "schema\\.org",
+    "\\bFAQPage\\b",
+    "\\bHowTo\\b",
+    "\\bAggregateRating\\b",
+    "\\bitem(?:scope|type|prop)\\b",
+    "[\"']@(?:context|type|graph)[\"']",
+    "\\bvocab=",
+    "\\btypeof="
+  ],
+  "title_rules": {
+    "_note": "Titles and SEO titles (google-guidance-2026-12-10.md §1.7, §4.2 item 2). Clickbait words fail; a content word used more than max_term_repeats times in one title fails as keyword stuffing.",
+    "clickbait": [
+      "\\bshocking\\b",
+      "\\byou\\s+won't\\s+believe\\b",
+      "\\bsecrets?\\b",
+      "\\bultimate\\b",
+      "\\bbest\\s+ever\\b",
+      "\\bmust-?haves?\\b",
+      "\\bguaranteed?\\b",
+      "\\bamazing\\b",
+      "\\bincredible\\b",
+      "\\bunbelievable\\b",
+      "\\bmind-?blowing\\b",
+      "\\bjaw-?dropping\\b",
+      "\\bhacks?\\b",
+      "\\bone\\s+(?:simple\\s+)?trick\\b",
+      "\\beverything\\s+you\\s+need\\s+to\\s+know\\b",
+      "\\bnumber\\s+one\\b",
+      "#1\\b",
+      "\\brevealed\\b",
+      "\\bthe\\s+truth\\s+about\\b",
+      "\\bgame-?changer\\b",
+      "!{1,}",
+      "\\bwhat\\s+happens\\s+next\\b"
+    ],
+    "max_term_repeats": 2,
+    "ignore_words": [
+      "the",
+      "and",
+      "for",
+      "with",
+      "you",
+      "your",
+      "does",
+      "how",
+      "what",
+      "why",
+      "are",
+      "can",
+      "its",
+      "it's",
+      "not",
+      "this",
+      "that",
+      "from",
+      "into",
+      "about",
+      "when",
+      "vs"
+    ]
+  },
+  "allowed_html": {
+    "_note": "Allow-list: any other tag or attribute fails, as do on* attributes, comments, CDATA, doctype and processing instructions (F5). img src must be https on image_hosts.",
+    "tags": [
+      "p",
+      "h2",
+      "h3",
+      "ul",
+      "ol",
+      "li",
+      "a",
+      "strong",
+      "em",
+      "img",
+      "br"
+    ],
+    "attributes": {
+      "a": [
+        "href"
+      ],
+      "img": [
+        "src",
+        "alt"
+      ]
+    },
+    "image_hosts": [
+      "cdn.shopify.com",
+      "parkdalebrass.com",
+      "www.parkdalebrass.com"
+    ]
+  }
+}

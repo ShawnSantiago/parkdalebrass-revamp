@@ -1,0 +1,165 @@
+{
+  "_note": "Published articles in blog 'news' (Blog/25815515198), read 2026-12-10 with the Shopify connector (read-only). Every published article carries the journal tag; the 103 other articles in the blog are hidden. The publish guard treats a mutation on any of these IDs as a public change and asks the owner. Update this file in the Record step (plan section 3.1 step 11) whenever an article goes live or is hidden.",
+  "read_on": "2026-12-10",
+  "blog": {
+    "id": "gid://shopify/Blog/25815515198",
+    "handle": "news"
+  },
+  "articles": [
+    {
+      "id": "gid://shopify/Article/610168635714",
+      "handle": "brass-jewelry",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610168799554",
+      "handle": "does-brass-tarnish",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610168963394",
+      "handle": "does-brass-turn-your-skin-green",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610169061698",
+      "handle": "does-brass-turn-green",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610169192770",
+      "handle": "does-brass-jewelry-tarnish",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610169618754",
+      "handle": "brass-necklace",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610170339650",
+      "handle": "how-to-clean-brass-jewelry",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610172436802",
+      "handle": "brass-jewelry-tarnish",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610172764482",
+      "handle": "is-brass-good-for-jewelry",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610173059394",
+      "handle": "is-brass-jewelry-good",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610173387074",
+      "handle": "does-brass-jewelry-turn-green",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610184724802",
+      "handle": "why-your-brass-jewelry-needs-polishing",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610185085250",
+      "handle": "does-brass-jewelry-turn-skin-green",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610185642306",
+      "handle": "brass-mens-jewelry",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610186264898",
+      "handle": "why-cleaning-brass-jewelry-matters",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610187444546",
+      "handle": "what-is-brass-made-of",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610189574466",
+      "handle": "is-brass-jewelry-waterproof",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610191868226",
+      "handle": "why-cleaning-your-brass-jewelry-is-essential",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610192589122",
+      "handle": "brass-vs-gold-jewelry-choosing-right-metal",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610193080642",
+      "handle": "will-brass-jewelry-tarnish",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610194850114",
+      "handle": "importance-right-brass-cleaner",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610195538242",
+      "handle": "is-brass-good-metal-for-mens-jewelry",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610196619586",
+      "handle": "brass-tarnish-jewelry-changes-color",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610199404866",
+      "handle": "gold-plated-brass-jewelry",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610201010498",
+      "handle": "mens-brass-jewelry-durability",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610202517826",
+      "handle": "brass-jewelry-box-collection",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610210185538",
+      "handle": "importance-cleaning-brass-jewelry",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610213855554",
+      "handle": "brass-vs-bronze-jewelry-guide",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610215231810",
+      "handle": "why-choose-brass-cz-jewelry",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/610216771906",
+      "handle": "what-is-brass-jewelry-metal",
+      "blog": "news"
+    },
+    {
+      "id": "gid://shopify/Article/636296790338",
+      "handle": "does-brass-rust",
+      "blog": "news"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+ "readAtUtc": "2026-12-09T16:40:00Z",
+ "source": "Fresh read 2026-12-09 (pages.metafield seo.hidden, query only): ids, type and values identical to backup/launch-2026-11-30/pages.json; templateSuffix and updatedAt unchanged.",
+ "pages": [
+  {
+   "id": "gid://shopify/Page/171437818178",
+   "handle": "our-story",
+   "title": "Our Story",
+   "isPublished": true,
+   "templateSuffix": "our-story",
+   "updatedAt": "2026-11-28T22:52:04Z",
+   "seoHidden": {
+    "id": "gid://shopify/Metafield/195247266070850",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+   }
+  },
+  {
+   "id": "gid://shopify/Page/171437883714",
+   "handle": "why-brass",
+   "title": "Why Brass?",
+   "isPublished": true,
+   "templateSuffix": "why-brass",
+   "updatedAt": "2026-11-28T23:13:20Z",
+   "seoHidden": {
+    "id": "gid://shopify/Metafield/195247266103618",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+   }
+  },
+  {
+   "id": "gid://shopify/Page/171437916482",
+   "handle": "jewelry-care",
+   "title": "Jewelry Care",
+   "isPublished": true,
+   "templateSuffix": "jewelry-care",
+   "updatedAt": "2026-11-28T22:52:04Z",
+   "seoHidden": {
+    "id": "gid://shopify/Metafield/195247266136386",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+   }
+  },
+  {
+   "id": "gid://shopify/Page/171437949250",
+   "handle": "size-guide",
+   "title": "Size Guide",
+   "isPublished": true,
+   "templateSuffix": "size-guide",
+   "updatedAt": "2026-11-28T22:52:04Z",
+   "seoHidden": {
+    "id": "gid://shopify/Metafield/195247266169154",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1098 @@
+{
+ "exportedAt": "2026-11-30",
+ "readAtUtc": "2026-11-30, between 15:00Z and 15:07Z",
+ "source": "Shopify Admin GraphQL API via the Shopify connector (graphql_query, read-only; no mutations), parkdale-brass.myshopify.com",
+ "scope": "Every product (productsCount 16, one page, hasNextPage false): state, app-catalog publications (resourcePublicationsV2 onlyPublished:false) and market-catalog publications (catalogType MARKET). Variants, media and descriptions are not re-exported: see ../2026-11-27/catalog/products.json and the owner's Admin CSV.",
+ "notes": [
+  "No customer, order or staff data was queried.",
+  "Only four app publications exist now: Online Store, Facebook & Instagram, Inbox, Whatnot. The Concierge publication of the 2026-11-27 backup (298917691714) is gone (E-18, G-06), so each of the 12 active products is on one publication fewer than in E-08-unpublish.csv.",
+  "publishedPublicationCount = published app publications + the three market catalogs (Canada, US, International): 5 to 7 for each of the 12 active products, as the runbook says. Step 5 unpublishes products from the app publications; whether the market catalogs also need a call is checked when the mutation is looked up (rollback needs both lists).",
+  "Market-catalog isPublished is identical on all three catalogs for every product, so one flag was recorded per product and expanded here.",
+  "productsCount is 16, not 14 as on 2026-11-27: the two jewelry drafts were created on 2026-11-27 after that export."
+ ],
+ "publicationsInStore": [
+  {
+   "publicationId": "gid://shopify/Publication/31212404798",
+   "channel": "Online Store"
+  },
+  {
+   "publicationId": "gid://shopify/Publication/42672619582",
+   "channel": "Facebook & Instagram"
+  },
+  {
+   "publicationId": "gid://shopify/Publication/44203671614",
+   "channel": "Inbox"
+  },
+  {
+   "publicationId": "gid://shopify/Publication/329615475010",
+   "channel": "Whatnot"
+  }
+ ],
+ "marketCatalogs": [
+  {
+   "publicationId": "gid://shopify/Publication/113037967682",
+   "catalog": "Canada"
+  },
+  {
+   "publicationId": "gid://shopify/Publication/113038033218",
+   "catalog": "US"
+  },
+  {
+   "publicationId": "gid://shopify/Publication/113038000450",
+   "catalog": "International"
+  }
+ ],
+ "summary": {
+  "productCount": 16,
+  "byStatus": {
+   "ACTIVE": 12,
+   "DRAFT": 3,
+   "ARCHIVED": 1
+  },
+  "activeHandles": [
+   "brockton-mk2",
+   "brass-pipe-screens",
+   "brockton-mk2-special-edition",
+   "short-sleeve-unisex-t-shirt-4",
+   "short-sleeve-unisex-t-shirt-5",
+   "6-5-long-bristle-scrubbing-pipe-cleaners-3-cleaners",
+   "the-bellwoods-one-hitter",
+   "dad-hat-1",
+   "men-s-slides",
+   "men-s-slides-gold",
+   "toddler-short-sleeve-tee",
+   "parkdale-brass-mug"
+  ],
+  "activeOnOnlineStore": 12,
+  "productsPerChannel": {
+   "Online Store": 12,
+   "Facebook & Instagram": 4,
+   "Inbox": 6,
+   "Whatnot": 12
+  },
+  "publishedPublicationCountRange": [
+   5,
+   7
+  ],
+  "appPublicationRowsToUnpublish_12active": 34
+ },
+ "products": [
+  {
+   "id": "gid://shopify/Product/2145566883902",
+   "handle": "the-brockton",
+   "title": "The Brockton",
+   "status": "ARCHIVED",
+   "templateSuffix": "",
+   "productType": "pipe",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "BrocktonMK1",
+    "Metal Smoking Pipes",
+    "shop",
+    "Smoking Accessories"
+   ],
+   "totalInventory": 0,
+   "tracksInventory": true,
+   "publishedAt": null,
+   "onlineStoreUrl": null,
+   "createdAt": "2019-05-06T23:59:25Z",
+   "updatedAt": "2026-03-24T16:29:33Z",
+   "variantCount": 1,
+   "priceMin": "120.0",
+   "priceMax": "120.0",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": false,
+     "publishDate": null
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": false
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": false
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": false
+    }
+   ],
+   "publishedPublicationCount": 0,
+   "collections": [
+    "metal-smoking-pipes"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/4409295863870",
+   "handle": "brockton-mk2",
+   "title": "The Brockton Mk2",
+   "status": "ACTIVE",
+   "templateSuffix": "brocktonmk2",
+   "productType": "pipe",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "__tab1:protective-magnetic-lid",
+    "__tab2:smokes-from-the-bottom",
+    "BrocktonMk2",
+    "etsy",
+    "Metal Smoking Pipes",
+    "shop",
+    "Smoking Accessories"
+   ],
+   "totalInventory": 0,
+   "tracksInventory": true,
+   "publishedAt": "2019-12-24T16:22:24Z",
+   "onlineStoreUrl": "https://parkdalebrass.com/products/brockton-mk2",
+   "createdAt": "2019-12-24T16:24:03Z",
+   "updatedAt": "2026-10-17T14:10:20Z",
+   "variantCount": 1,
+   "priceMin": "120.0",
+   "priceMax": "120.0",
+   "seo": {
+    "title": null,
+    "description": "The Brockton Mk2 is a functional, rugged, and timeless metal smoking pipe, crafted from medical-grade chrome-plated brass. Inspired by 20th-century design, it fuses elegance with functionality. The Brockton Mk2 features a modular body, magnetic lid, and bowl that lights from the bottom. Enjoy the smoothest of clouds!"
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2019-12-24T16:22:24Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-10-12T13:30:49Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:15Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:54Z"
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": true
+    }
+   ],
+   "publishedPublicationCount": 7,
+   "collections": [
+    "metal-smoking-pipes",
+    "etsy",
+    "featured-products"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/4467093962814",
+   "handle": "brass-pipe-screens",
+   "title": "Brass Pipe Screens",
+   "status": "ACTIVE",
+   "templateSuffix": "",
+   "productType": "Screens",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "accessories",
+    "pipe accessories"
+   ],
+   "totalInventory": 0,
+   "tracksInventory": true,
+   "publishedAt": "2020-03-22T01:20:08Z",
+   "onlineStoreUrl": "https://parkdalebrass.com/products/brass-pipe-screens",
+   "createdAt": "2020-03-22T01:24:02Z",
+   "updatedAt": "2026-10-17T14:05:38Z",
+   "variantCount": 1,
+   "priceMin": "10.0",
+   "priceMax": "10.0",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2020-03-22T01:20:08Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": true
+    }
+   ],
+   "publishedPublicationCount": 6,
+   "collections": [
+    "pipe-accessories"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/4586922836030",
+   "handle": "organic-hemp-wicks",
+   "title": "Organic Hemp Wicks",
+   "status": "DRAFT",
+   "templateSuffix": "",
+   "productType": "Wicks",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "accessories",
+    "pipe accessories"
+   ],
+   "totalInventory": 96,
+   "tracksInventory": true,
+   "publishedAt": null,
+   "onlineStoreUrl": null,
+   "createdAt": "2020-06-09T10:32:22Z",
+   "updatedAt": "2026-03-24T16:29:34Z",
+   "variantCount": 1,
+   "priceMin": "10.0",
+   "priceMax": "10.0",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": false,
+     "publishDate": null
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": false,
+     "publishDate": null
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": false
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": false
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": false
+    }
+   ],
+   "publishedPublicationCount": 0,
+   "collections": [
+    "shop",
+    "accessories",
+    "pipe-accessories"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/4814543388734",
+   "handle": "brockton-mk2-special-edition",
+   "title": "The Brockton Mk2 Special Edition",
+   "status": "ACTIVE",
+   "templateSuffix": "",
+   "productType": "pipe",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "__tab1:protective-magnetic-lid",
+    "__tab2:smokes-from-the-bottom",
+    "__tab3:the-brockton-in-action",
+    "BrocktonMk2",
+    "Metal Smoking Pipes",
+    "shop",
+    "Smoking Accessories"
+   ],
+   "totalInventory": 0,
+   "tracksInventory": true,
+   "publishedAt": "2021-03-14T21:52:35Z",
+   "onlineStoreUrl": "https://parkdalebrass.com/products/brockton-mk2-special-edition",
+   "createdAt": "2021-02-13T16:26:11Z",
+   "updatedAt": "2026-10-17T14:05:36Z",
+   "variantCount": 1,
+   "priceMin": "140.0",
+   "priceMax": "140.0",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-03-14T21:52:35Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": true
+    }
+   ],
+   "publishedPublicationCount": 6,
+   "collections": [
+    "metal-smoking-pipes",
+    "coming-soon"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/6583968563262",
+   "handle": "short-sleeve-unisex-t-shirt-4",
+   "title": "Short-Sleeve Unisex T-Shirt",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "productType": "",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "apparel"
+   ],
+   "totalInventory": 469953,
+   "tracksInventory": true,
+   "publishedAt": "2021-05-15T12:55:13Z",
+   "onlineStoreUrl": "https://parkdalebrass.com/products/short-sleeve-unisex-t-shirt-4",
+   "createdAt": "2021-05-15T12:55:10Z",
+   "updatedAt": "2026-09-23T14:17:55Z",
+   "variantCount": 48,
+   "priceMin": "17.5",
+   "priceMax": "30.5",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-15T12:55:13Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:19Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": true
+    }
+   ],
+   "publishedPublicationCount": 7,
+   "collections": [
+    "shop",
+    "apparel"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/6583968596030",
+   "handle": "short-sleeve-unisex-t-shirt-5",
+   "title": "Short-Sleeve Unisex T-Shirt",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "productType": "",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "apparel"
+   ],
+   "totalInventory": 79992,
+   "tracksInventory": true,
+   "publishedAt": "2021-05-15T12:55:23Z",
+   "onlineStoreUrl": "https://parkdalebrass.com/products/short-sleeve-unisex-t-shirt-5",
+   "createdAt": "2021-05-15T12:55:20Z",
+   "updatedAt": "2026-09-23T14:17:56Z",
+   "variantCount": 8,
+   "priceMin": "19.5",
+   "priceMax": "23.5",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-15T12:55:23Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:19Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:56Z"
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": true
+    }
+   ],
+   "publishedPublicationCount": 7,
+   "collections": [
+    "shop",
+    "apparel"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/6868860141630",
+   "handle": "6-5-long-bristle-scrubbing-pipe-cleaners-3-cleaners",
+   "title": "6.5\" Long Bristle Scrubbing Pipe Cleaners - 3 Cleaners",
+   "status": "ACTIVE",
+   "templateSuffix": "",
+   "productType": "",
+   "vendor": "Parkdale Brass",
+   "tags": [],
+   "totalInventory": -28,
+   "tracksInventory": true,
+   "publishedAt": "2022-02-23T11:59:38Z",
+   "onlineStoreUrl": "https://parkdalebrass.com/products/6-5-long-bristle-scrubbing-pipe-cleaners-3-cleaners",
+   "createdAt": "2022-02-23T11:59:27Z",
+   "updatedAt": "2026-10-17T14:05:38Z",
+   "variantCount": 1,
+   "priceMin": "5.0",
+   "priceMax": "5.0",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2022-02-23T11:59:38Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2022-02-23T11:59:38Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-23T11:59:38Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:56Z"
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": true
+    }
+   ],
+   "publishedPublicationCount": 7,
+   "collections": []
+  },
+  {
+   "id": "gid://shopify/Product/7069355540542",
+   "handle": "the-bellwoods-one-hitter",
+   "title": "The Bellwoods One-Hitter",
+   "status": "ACTIVE",
+   "templateSuffix": "bellwoods",
+   "productType": "",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "Metal Smoking Pipes"
+   ],
+   "totalInventory": 125,
+   "tracksInventory": true,
+   "publishedAt": "2022-09-07T02:07:21Z",
+   "onlineStoreUrl": "https://parkdalebrass.com/products/the-bellwoods-one-hitter",
+   "createdAt": "2022-09-06T01:00:42Z",
+   "updatedAt": "2026-10-17T14:05:45Z",
+   "variantCount": 2,
+   "priceMin": "30.0",
+   "priceMax": "50.0",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2022-09-07T02:07:21Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:56Z"
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": true
+    }
+   ],
+   "publishedPublicationCount": 5,
+   "collections": [
+    "metal-smoking-pipes",
+    "shop",
+    "coming-soon",
+    "featured-products"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/7076480286782",
+   "handle": "dad-hat-1",
+   "title": "Dad hat",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "productType": "",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "apparel"
+   ],
+   "totalInventory": 69993,
+   "tracksInventory": true,
+   "publishedAt": "2022-09-13T13:56:38Z",
+   "onlineStoreUrl": "https://parkdalebrass.com/products/dad-hat-1",
+   "createdAt": "2022-09-13T13:56:24Z",
+   "updatedAt": "2026-09-23T14:17:56Z",
+   "variantCount": 7,
+   "priceMin": "30.0",
+   "priceMax": "30.0",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2022-09-13T13:56:38Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:56Z"
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": true
+    }
+   ],
+   "publishedPublicationCount": 5,
+   "collections": [
+    "shop",
+    "apparel"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/9657319850306",
+   "handle": "men-s-slides",
+   "title": "Men’s slides",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "productType": "Slides",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "apparel"
+   ],
+   "totalInventory": 179982,
+   "tracksInventory": true,
+   "publishedAt": "2024-07-30T13:12:18Z",
+   "onlineStoreUrl": "https://parkdalebrass.com/products/men-s-slides",
+   "createdAt": "2024-07-30T13:11:50Z",
+   "updatedAt": "2026-09-23T14:17:56Z",
+   "variantCount": 18,
+   "priceMin": "40.0",
+   "priceMax": "40.0",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2024-07-30T13:12:18Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:56Z"
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": true
+    }
+   ],
+   "publishedPublicationCount": 5,
+   "collections": [
+    "shop",
+    "apparel"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/9657330172226",
+   "handle": "men-s-slides-gold",
+   "title": "Men’s slides (Gold)",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "productType": "Slides",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "apparel"
+   ],
+   "totalInventory": 179982,
+   "tracksInventory": true,
+   "publishedAt": "2024-07-30T13:47:15Z",
+   "onlineStoreUrl": "https://parkdalebrass.com/products/men-s-slides-gold",
+   "createdAt": "2024-07-30T13:46:50Z",
+   "updatedAt": "2026-09-23T14:17:57Z",
+   "variantCount": 18,
+   "priceMin": "40.0",
+   "priceMax": "40.0",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2024-07-30T13:47:15Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:57Z"
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": true
+    }
+   ],
+   "publishedPublicationCount": 5,
+   "collections": [
+    "shop",
+    "apparel"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/9657335251266",
+   "handle": "toddler-short-sleeve-tee",
+   "title": "Toddler Short Sleeve Tee",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "productType": "T Shirt",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "apparel"
+   ],
+   "totalInventory": 79992,
+   "tracksInventory": true,
+   "publishedAt": "2024-07-30T14:03:43Z",
+   "onlineStoreUrl": "https://parkdalebrass.com/products/toddler-short-sleeve-tee",
+   "createdAt": "2024-07-30T14:03:25Z",
+   "updatedAt": "2026-09-23T14:17:57Z",
+   "variantCount": 8,
+   "priceMin": "28.5",
+   "priceMax": "28.5",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2024-07-30T14:03:43Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:57Z"
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": true
+    }
+   ],
+   "publishedPublicationCount": 5,
+   "collections": [
+    "shop",
+    "apparel"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/9657337348418",
+   "handle": "parkdale-brass-mug",
+   "title": "Parkdale Brass Mug",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "productType": "",
+   "vendor": "Parkdale Brass",
+   "tags": [],
+   "totalInventory": 9999,
+   "tracksInventory": true,
+   "publishedAt": "2024-07-30T14:08:56Z",
+   "onlineStoreUrl": "https://parkdalebrass.com/products/parkdale-brass-mug",
+   "createdAt": "2024-07-30T14:08:45Z",
+   "updatedAt": "2026-09-23T14:17:57Z",
+   "variantCount": 1,
+   "priceMin": "14.5",
+   "priceMax": "14.5",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2024-07-30T14:08:56Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:57Z"
+    }
+   ],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": true
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": true
+    }
+   ],
+   "publishedPublicationCount": 5,
+   "collections": [
+    "shop"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/15570782617922",
+   "handle": "the-brockton-signet",
+   "title": "The Brockton",
+   "status": "DRAFT",
+   "templateSuffix": null,
+   "productType": "Ring",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "jewelry"
+   ],
+   "totalInventory": 0,
+   "tracksInventory": false,
+   "publishedAt": null,
+   "onlineStoreUrl": null,
+   "createdAt": "2026-11-27T02:21:21Z",
+   "updatedAt": "2026-11-27T02:21:26Z",
+   "variantCount": 1,
+   "priceMin": "0.0",
+   "priceMax": "0.0",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": false
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": false
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": false
+    }
+   ],
+   "publishedPublicationCount": 0,
+   "collections": [
+    "shop",
+    "jewelry",
+    "rings"
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/15570782748994",
+   "handle": "the-bellwoods-pendant",
+   "title": "The Bellwoods",
+   "status": "DRAFT",
+   "templateSuffix": null,
+   "productType": "Necklace",
+   "vendor": "Parkdale Brass",
+   "tags": [
+    "jewelry"
+   ],
+   "totalInventory": 0,
+   "tracksInventory": false,
+   "publishedAt": null,
+   "onlineStoreUrl": null,
+   "createdAt": "2026-11-27T02:21:22Z",
+   "updatedAt": "2026-11-27T02:21:26Z",
+   "variantCount": 1,
+   "priceMin": "0.0",
+   "priceMax": "0.0",
+   "seo": {
+    "title": null,
+    "description": null
+   },
+   "publications": [],
+   "marketCatalogPublications": [
+    {
+     "publicationId": "gid://shopify/Publication/113037967682",
+     "catalog": "Canada",
+     "isPublished": false
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038033218",
+     "catalog": "US",
+     "isPublished": false
+    },
+    {
+     "publicationId": "gid://shopify/Publication/113038000450",
+     "catalog": "International",
+     "isPublished": false
+    }
+   ],
+   "publishedPublicationCount": 0,
+   "collections": [
+    "shop",
+    "jewelry",
+    "necklaces"
+   ]
+  }
+ ]
+}

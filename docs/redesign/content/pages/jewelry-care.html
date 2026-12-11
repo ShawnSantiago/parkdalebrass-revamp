@@ -1,0 +1,100 @@
+<!--
+  Page: jewelry-care ("Jewelry Care", /pages/jewelry-care, template page.jewelry-care)
+  Date: 2026-11-28
+  Status: draft body for the owner's "Update content pages" request. Body HTML only, below this comment.
+          Don't paste this comment into the Shopify page body.
+
+  What the template already renders around this body (not repeated here):
+  - H1 title "Jewelry Care" and diamond (sections/pb-page.liquid head).
+  - A "Care" accordion (collapsible-content) with rows per finish, Storage and What to avoid. Every row
+    still holds a [bracketed placeholder], so the storefront hides them (pb_hide_placeholders) until
+    C-05 is answered. This body therefore carries the general guidance on its own, and the finish rows
+    can be filled later without rewriting it.
+  - The template's own "body_outline" text block is a bracketed placeholder and is hidden on the storefront.
+
+  Sources for every fact
+  - Brass is an alloy of copper and zinc; uncoated brass darkens and softens with wear; coated and plated
+    finishes behave differently; every piece lists its actual finish and how to care for it:
+    approved Material text, 04-content-and-data.md §1 (tense changed to "will list": nothing is on sale yet).
+  - Darkening of uncoated brass is called patina, comes from air, moisture and skin, and is expected:
+    general, uncontroversial material fact (allowed by the task brief). Stated about uncoated brass in
+    general, not about our Raw brass finish, because C-03 (coated or not) is still open.
+  - Keep dry; take off before swimming, showering, cleaning products and exercise; put on after lotion
+    and perfume; wipe with a soft dry cloth; store dry and separately: general good practice for brass
+    and plated jewelry (task brief). Not owner-tested steps; the intro says so in plain words, and no
+    line promises a result.
+  - First pieces The Brockton (signet ring) and The Bellwoods (pendant): D-39, D-40, D-41.
+  - Two finishes on both pieces, Raw brass and Chrome (plated): D-44; product-data/the-brockton-signet.md,
+    product-data/the-bellwoods-pendant.md.
+  - Tagline "Made to wear. Made to age.": B-06, D-53. Not used in this body (chrome copy never says it ages, D-53).
+  - Prelaunch, nothing for sale; call to action is the launch list (/#signup): 04 §1 announcement copy.
+  - Page outline (head; per-finish care; storage; what to avoid): 02-design-spec.md §7.
+  - No abrasive polish, acid or soaking advice without supplier approval: templates/page.jewelry-care.json
+    outline note. No polishing recipes or chemical cleaning steps are given.
+  - No banned claims (tarnish-proof, waterproof, hypoallergenic, nickel-free, lifetime, skin-safe): 04 §1.
+    No mention of the previous product line: D-39, D-44.
+  - Every product page will list materials, finish and care: 04 §2 (material, finish and
+    care_instructions are required product fields) and the approved Material text.
+
+  Review, 2026-11-28 (changes from the first draft)
+  - Intro: dropped "will keep a piece in good shape" (a result promise) and now says the habits are
+    general, not yet tested on our pieces.
+  - Heading "Brass darkens, and that is expected" became "How uncoated brass changes": the old heading
+    read as a statement about every piece, including Chrome (plated) and a Raw brass finish whose
+    coating is still open (C-03).
+  - "We are confirming the care steps on finished samples" became future tense: no supplier is chosen
+    (G-25), so no samples exist yet.
+  - Removed "Until then, treat any piece gently ... nothing abrasive": nobody has a piece yet, and
+    abrasive or polish advice waits for C-05.
+  - Skin note: no longer points to "the materials listed", which aren't listed yet (C-02); it says the
+    product pages will list them.
+
+  Waiting on owner facts (left out of the body, not published as placeholders)
+  - C-05: care steps per finish (Raw brass, Chrome), confirmed on samples. They go in the template's
+    finish rows and on each product page (care_instructions metafield, 04 §2).
+  - C-03: whether our Raw brass finish is uncoated or clear-coated, and so whether it patinas. Until
+    then the body speaks about uncoated brass in general.
+  - C-03: how the Chrome plating wears, its thickness, and what is under it.
+  - C-05: whether and how patina on our raw brass may be polished back (cloth, polish, frequency).
+    No polishing method is given until it is tested on a sample.
+  - C-05: supplier-approved "what to avoid" list and storage advice specific to our pieces and to the
+    Bellwoods chain (template rows "Storage" and "What to avoid").
+  - C-02: alloy composition and the nickel test result. Until then no hypoallergenic, nickel-free or
+    skin-safe wording, and no skin discolouration copy beyond the neutral "stop wearing" note.
+  - G-25: supplier not chosen yet; it blocks C-02 to C-05.
+-->
+<p>Brass is an alloy of copper and zinc, and it responds to how it is worn and kept. The habits below are general guidance for brass and plated jewelry. They are not yet steps tested on our own pieces.</p>
+
+<h2>Everyday habits</h2>
+<ul>
+  <li>Keep your jewelry dry. If it gets wet, dry it with a soft cloth.</li>
+  <li>Take it off before swimming, showering or bathing.</li>
+  <li>Take it off before exercise, and before using cleaning products.</li>
+  <li>Put it on last, after lotion, perfume and hair products.</li>
+  <li>Wipe it with a soft, dry cloth after wearing.</li>
+</ul>
+
+<h2>Storage</h2>
+<ul>
+  <li>Store each piece somewhere dry, away from bathroom steam.</li>
+  <li>Keep pieces apart, in a pouch or a separate compartment, so they don't scratch each other.</li>
+  <li>Fasten the clasp on a chain before you put it away, so it doesn't tangle.</li>
+</ul>
+
+<h2>How uncoated brass changes</h2>
+<p>Uncoated brass darkens and softens with wear. Air, moisture and skin slowly darken the bright surface, and the layer that forms is called patina. It is a normal part of the metal, not a fault.</p>
+<p>Coated and plated finishes behave differently, so the care for one finish isn't always right for another.</p>
+
+<h2>Care for each finish</h2>
+<p>Our first two pieces, The Brockton signet ring and The Bellwoods pendant, are planned in two finishes: Raw brass and Chrome (plated).</p>
+<p>We will confirm the care steps for each finish on samples before the pieces go on sale. Every product page will then list the actual finish of the piece and how to care for it, and this page will carry the same steps.</p>
+
+<h2>If you react to metals</h2>
+<p>Every product page will list the materials of the piece. If you react to certain metals, check that list before you choose a piece. If a piece irritates your skin, stop wearing it.</p>
+
+<h2>Read more</h2>
+<ul>
+  <li><a href="/pages/why-brass">Why Brass?</a>: the metal, and how it changes.</li>
+  <li><a href="/pages/size-guide">Size Guide</a>: ring sizes and chain length.</li>
+</ul>
+<p>The first collection is still in development. <a href="/#signup">Join the launch list</a> to hear when it is ready.</p>

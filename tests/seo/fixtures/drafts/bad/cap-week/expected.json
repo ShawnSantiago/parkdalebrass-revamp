@@ -1,0 +1,7 @@
+{
+  "rule": "cap-week",
+  "config": {
+    "queue": "queue-cap-month.json",
+    "date": "2027-01-27"
+  }
+}

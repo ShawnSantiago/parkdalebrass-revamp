@@ -8,7 +8,7 @@
           "settings": {
             "heading": "Support for previous orders",
             "heading_style": "eyebrow",
-            "text": "<p>Questions about an order placed before [launch date]? Include your order number and we'll help.</p>",
+            "text": "<p>Questions about an order placed before November 30, 2026? Include your order number and we'll help.</p>",
             "anchor": "previous-orders"
           }
         }

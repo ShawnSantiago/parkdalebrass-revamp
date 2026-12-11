@@ -1,0 +1,520 @@
+{
+ "readAtUtc": "2026-12-09T16:40:00Z",
+ "source": "Fresh read 2026-12-09 (collections.resourcePublications, query only): each of the 14 is published on the same 4 publications as in backup/launch-2026-11-30/collections.json; publication ids and publish dates compared and equal. The 4 jewelry collections: Online Store only, seo.hidden = 1 (untouched).",
+ "count": 14,
+ "publicationRows": 56,
+ "collections": [
+  {
+   "id": "gid://shopify/Collection/158879023166",
+   "handle": "metal-smoking-pipes",
+   "title": "Metal Smoking Pipes",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2020-03-18T23:55:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:24Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:15Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:54Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/158888558654",
+   "handle": "shop",
+   "title": "Shop",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2020-03-19T12:58:31Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:24Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:15Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:54Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/181557461054",
+   "handle": "coming-soon",
+   "title": "Coming Soon",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:24Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:15Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:54Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/260616519742",
+   "handle": "accessories",
+   "title": "Accessories",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-03-14T22:16:47Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:24Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261273354302",
+   "handle": "cleaning",
+   "title": "Cleaning",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:24Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261273387070",
+   "handle": "grinders",
+   "title": "Grinders",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:25Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261273452606",
+   "handle": "vaporizers",
+   "title": "Vaporizers",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:30Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:25Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261273583678",
+   "handle": "lighters-and-matches",
+   "title": "Lighters and Matches",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:25Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261273747518",
+   "handle": "trays",
+   "title": "Trays",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:30Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:25Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261287936062",
+   "handle": "containers",
+   "title": "Containers",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-12T12:20:29Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:25Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261361926206",
+   "handle": "pipe-accessories",
+   "title": "Pipe Accessories",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-13T16:21:36Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:26Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261373624382",
+   "handle": "apparel",
+   "title": "Apparel",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-15T12:58:01Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-15T19:48:26Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/261430411326",
+   "handle": "etsy",
+   "title": "Etsy",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2021-05-23T16:28:41Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2021-05-23T16:28:41Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-02-12T15:22:16Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/266174103614",
+   "handle": "featured-products",
+   "title": "Featured Products",
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2022-09-22T00:05:56Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/42672619582",
+     "channel": "Facebook & Instagram",
+     "isPublished": true,
+     "publishDate": "2022-09-22T00:05:56Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/44203671614",
+     "channel": "Inbox",
+     "isPublished": true,
+     "publishDate": "2022-09-22T00:05:56Z"
+    },
+    {
+     "publicationId": "gid://shopify/Publication/329615475010",
+     "channel": "Whatnot",
+     "isPublished": true,
+     "publishDate": "2026-09-23T14:17:55Z"
+    }
+   ]
+  }
+ ],
+ "jewelryUntouched": [
+  {
+   "id": "gid://shopify/Collection/530340053314",
+   "handle": "jewelry",
+   "seoHidden": {
+    "id": "gid://shopify/Metafield/195223040885058",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2026-11-27T04:09:12Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/530340184386",
+   "handle": "bracelets",
+   "seoHidden": {
+    "id": "gid://shopify/Metafield/195223040917826",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2026-11-27T04:09:12Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/530340282690",
+   "handle": "necklaces",
+   "seoHidden": {
+    "id": "gid://shopify/Metafield/195223040950594",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2026-11-27T04:09:12Z"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Collection/530354471234",
+   "handle": "rings",
+   "seoHidden": {
+    "id": "gid://shopify/Metafield/195223040983362",
+    "namespace": "seo",
+    "key": "hidden",
+    "type": "number_integer",
+    "value": "1"
+   },
+   "publications": [
+    {
+     "publicationId": "gid://shopify/Publication/31212404798",
+     "channel": "Online Store",
+     "isPublished": true,
+     "publishDate": "2026-11-27T04:09:12Z"
+    }
+   ]
+  }
+ ]
+}

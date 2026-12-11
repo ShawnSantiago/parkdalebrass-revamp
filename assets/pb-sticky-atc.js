@@ -3,7 +3,8 @@
  *
  * Shows under 750px only, when all of these hold:
  * - the main Add to bag button has scrolled up out of view (not while it's still below the fold);
- * - the main button can add a variant: not disabled, and not in the "Select a size" state (assets/pb-product.js);
+ * - the main button can add a variant: not disabled, not in the "Select a size" state and not hidden behind
+ *   the "Email me when in stock" form (assets/pb-product.js, D-74);
  * - no product form error is showing, so the bar never covers one;
  * - the cart drawer is closed.
  * The bar's button submits the main product form, so Dawn's cart logic, errors and drawer stay in charge.
@@ -97,11 +98,13 @@ if (!customElements.get('pb-sticky-atc')) {
         this.mutations.observe(main, { attributes: true, attributeFilter: ['disabled', 'aria-disabled', 'class', 'data-pb-select-size'] });
         if (this.errorWrapper) this.mutations.observe(this.errorWrapper, { attributes: true, attributeFilter: ['hidden'] });
         if (this.drawer) this.mutations.observe(this.drawer, { attributes: true, attributeFilter: ['class'] });
+        const productForm = main.closest('product-form');
+        if (productForm) this.mutations.observe(productForm, { attributes: true, attributeFilter: ['hidden'] });
       }
 
       canAdd() {
         const main = this.mainButton;
-        if (!main || main.disabled || main.hasAttribute('data-pb-select-size')) return false;
+        if (!main || main.disabled || main.hasAttribute('data-pb-select-size') || main.closest('[hidden]')) return false;
         // Dawn sets aria-disabled while it adds to the bag; keep the bar steady during that request.
         return main.getAttribute('aria-disabled') !== 'true' || main.classList.contains('loading');
       }

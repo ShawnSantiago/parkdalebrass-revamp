@@ -77,7 +77,8 @@
           </span>
         {%- endif -%}
         {%- if card_product.available == false -%}
-          <span class="pb-card__badge pb-card__badge--muted">{{ 'products.product.sold_out' | t }}</span>
+          {%- comment -%} "Coming soon" for a prelaunch piece, never "Sold out" (D-74). {%- endcomment -%}
+          <span class="pb-card__badge pb-card__badge--muted">{%- render 'pb-stock-label', product: card_product -%}</span>
         {%- endif -%}
       </div>
       <div class="pb-card__row">

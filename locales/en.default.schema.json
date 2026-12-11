@@ -39,6 +39,10 @@
         "image_mobile": {
           "label": "Mobile image"
         },
+        "image_label": {
+          "label": "Image label",
+          "info": "A small label shown on the image, for example \"Concept render\" on a 3D render. Leave empty for real photography."
+        },
         "placeholder_note": {
           "label": "Placeholder caption",
           "info": "Describes the photo still needed. Shown only while no image is chosen."
@@ -3870,7 +3874,7 @@
             },
             "link": {
               "label": "Link",
-              "info": "Optional, e.g. #signup. Product links are ignored."
+              "info": "Optional: the piece's product page, or e.g. #signup."
             }
           }
         }
@@ -4026,6 +4030,32 @@
           "pb_size_legend": {
             "label": "Show in the Size legend",
             "info": "Puts this link on the Size row when the variant picker uses buttons in the Archive layout; otherwise it stays here. A product's custom.size_guide page replaces the page above."
+          }
+        },
+        "buy_buttons": {
+          "pb_notify_header": {
+            "content": "Email me when in stock (D-74)"
+          },
+          "pb_notify": {
+            "label": "Show the email form when a variant can't be bought",
+            "info": "Archive layout only. Replaces the button while the selected variant has no stock. It uses Shopify's customer form: the address is subscribed to email marketing and tagged \"newsletter\" and \"notify-\" plus the product handle. The form needs the consent wording below."
+          },
+          "pb_notify_heading": {
+            "label": "Heading",
+            "info": "Leave a label blank to use the theme's default wording. The default heading is \"Not for sale yet\" for a piece that has never been on sale and \"Out of stock\" otherwise."
+          },
+          "pb_notify_text": {
+            "label": "Text"
+          },
+          "pb_notify_button": {
+            "label": "Button label"
+          },
+          "pb_notify_success": {
+            "label": "Success message"
+          },
+          "pb_notify_consent": {
+            "label": "Consent wording",
+            "info": "The approved CASL line, the same as on the home page signup. The form isn't shown without it."
           }
         },
         "variant_picker": {

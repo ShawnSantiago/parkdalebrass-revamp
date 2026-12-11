@@ -1,0 +1,35 @@
+{%- comment -%}
+  PB: the word for a product nobody can buy (D-74). Prints "Coming soon" for a prelaunch piece and Dawn's
+  "Sold out" for everything else, so a piece that has never been on sale is never called sold out.
+
+  A product is prelaunch when no variant is available and either
+  - its first image is a concept render (alt text starts "Concept render:", D-74 (6)), or
+  - it has the tag "coming-soon" (for the days between the real photos and the first stock).
+  Once any variant can be bought, the product is an ordinary one again and nothing here applies.
+
+  Accepts:
+  - product: {Object} Product (required)
+  - field: {String} 'label' (default) prints the word; 'prelaunch' prints "true" for a prelaunch product
+
+  Usage:
+  {%- capture pb_unavailable_label -%}{% render 'pb-stock-label', product: product %}{%- endcapture -%}
+{%- endcomment -%}
+{%- liquid
+  assign pb_prelaunch = false
+  if product.available == false
+    assign pb_alt_start = product.featured_media.alt | downcase | slice: 0, 15
+    if pb_alt_start == 'concept render:' or product.tags contains 'coming-soon'
+      assign pb_prelaunch = true
+    endif
+  endif
+
+  if field == 'prelaunch'
+    if pb_prelaunch
+      echo 'true'
+    endif
+  elsif pb_prelaunch
+    echo 'pb.product.notify.coming_soon' | t
+  else
+    echo 'products.product.sold_out' | t
+  endif
+-%}

@@ -1,0 +1,114 @@
+{
+ "exportedAt": "2026-11-30",
+ "readAtUtc": "2026-11-30, between 15:00Z and 15:07Z",
+ "store": "parkdale-brass.myshopify.com",
+ "source": "Shopify Admin GraphQL API via the Shopify connector (graphql_query, read-only; no mutations), parkdale-brass.myshopify.com",
+ "scope": "shop.shopPolicies: every policy the shop has (4). Bodies are in the sibling <TYPE>.html files.",
+ "notes": [
+  "Personal data in the bodies (a person's name, a named personal mailbox and a street address with postal code) is replaced by [REDACTED: ...] markers, with the same markers as ../2026-11-27/config/policies/. Nothing else was changed.",
+  "All four are still the 2019 text (updatedAt unchanged since 2019). The store holds the unredacted originals; the owner keeps an unredacted copy (copy each policy from Settings > Policies before Step 3 pastes over it).",
+  "Decided 2026-11-30 (owner, in chat): the NEW privacy policy is held until the Admin clean-up is verified, so the PRIVACY_POLICY body saved here stays live after launch."
+ ],
+ "policies": [
+  {
+   "id": "gid://shopify/ShopPolicy/8071938110",
+   "type": "PRIVACY_POLICY",
+   "title": "Privacy policy",
+   "url": "https://checkout.shopify.com/9975070782/policies/8071938110.html?locale=en",
+   "createdAt": "2019-07-18T01:44:45Z",
+   "updatedAt": "2019-10-04T23:15:26Z",
+   "file": "PRIVACY_POLICY.html",
+   "bodyLength": 6455,
+   "bodySha256Original": "0c6ac1588fc974ec9617bfe2cc369039a2df61c0947be85ce788b36f4593b27f",
+   "redactions": [
+    {
+     "marker": "[REDACTED: personal contact email]",
+     "count": 1
+    },
+    {
+     "marker": "[REDACTED: street address]",
+     "count": 1
+    },
+    {
+     "marker": "[REDACTED: person name]",
+     "count": 1
+    },
+    {
+     "marker": "[REDACTED: postal code]",
+     "count": 1
+    }
+   ],
+   "sameAsBackup2026-11-27_whitespaceAside": true
+  },
+  {
+   "id": "gid://shopify/ShopPolicy/8071905342",
+   "type": "REFUND_POLICY",
+   "title": "Refund policy",
+   "url": "https://checkout.shopify.com/9975070782/policies/8071905342.html?locale=en",
+   "createdAt": "2019-07-18T01:44:45Z",
+   "updatedAt": "2019-10-04T23:13:31Z",
+   "file": "REFUND_POLICY.html",
+   "bodyLength": 3191,
+   "bodySha256Original": "b09871531e344b51ee8915c5da29a476bd9cf04107bb03b1c5bdc54088ae27b2",
+   "redactions": [
+    {
+     "marker": "[REDACTED: personal contact email]",
+     "count": 2
+    },
+    {
+     "marker": "[REDACTED: street address]",
+     "count": 1
+    },
+    {
+     "marker": "[REDACTED: person name]",
+     "count": 1
+    },
+    {
+     "marker": "[REDACTED: postal code]",
+     "count": 1
+    }
+   ],
+   "sameAsBackup2026-11-27_whitespaceAside": true
+  },
+  {
+   "id": "gid://shopify/ShopPolicy/8072003646",
+   "type": "SHIPPING_POLICY",
+   "title": "Shipping",
+   "url": "https://checkout.shopify.com/9975070782/policies/8072003646.html?locale=en",
+   "createdAt": "2019-07-18T01:44:45Z",
+   "updatedAt": "2019-10-04T23:15:26Z",
+   "file": "SHIPPING_POLICY.html",
+   "bodyLength": 872,
+   "bodySha256Original": "c6e505e044496ad32c4784502d699666776dccdb5de616f9b25c25f785cbc362",
+   "redactions": [
+    {
+     "marker": "[REDACTED: street address]",
+     "count": 1
+    },
+    {
+     "marker": "[REDACTED: postal code]",
+     "count": 1
+    }
+   ],
+   "sameAsBackup2026-11-27_whitespaceAside": true
+  },
+  {
+   "id": "gid://shopify/ShopPolicy/8071970878",
+   "type": "TERMS_OF_SERVICE",
+   "title": "Terms of service",
+   "url": "https://checkout.shopify.com/9975070782/policies/8071970878.html?locale=en",
+   "createdAt": "2019-07-18T01:44:45Z",
+   "updatedAt": "2019-07-18T01:44:45Z",
+   "file": "TERMS_OF_SERVICE.html",
+   "bodyLength": 19520,
+   "bodySha256Original": "69a6912508dd305128dad97344f97756c83b70765e8d534e8dec2451e9923e85",
+   "redactions": [
+    {
+     "marker": "[REDACTED: personal contact email]",
+     "count": 1
+    }
+   ],
+   "sameAsBackup2026-11-27_whitespaceAside": true
+  }
+ ]
+}

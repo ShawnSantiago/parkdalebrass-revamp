@@ -10,6 +10,11 @@
  * 2. Once a size is picked, Dawn's flow takes over. If a new colour doesn't come in that size, the nearest size
  *    it has is selected and the status line says so. A ?variant= link starts here.
  * 3. The role="status" line under the button also confirms an add to bag.
+ * 4. "Email me when in stock" (D-74, snippets/pb-notify.liquid). When the chosen variant can't be bought, the
+ *    product form is hidden and the notify panel shows; when it can, the reverse. The state comes from the
+ *    section HTML Dawn has just fetched, so it matches what the server would render for that variant. The
+ *    panel is shown and hidden, never replaced, so an address someone has typed stays. It never opens in the
+ *    "Select a size" state. The status line says when the panel has replaced the button.
  *
  * Quick add copies product-info and rewrites its IDs, so every lookup is scoped to this product-info.
  * Hooks: Dawn's PUB_SUB_EVENTS optionValueSelectionChange, variantChange and cartUpdate (assets/constants.js).
@@ -75,6 +80,42 @@ if (!customElements.get('pb-product-state')) {
         return this.byId('PbProductStatus');
       }
 
+      get productForm() {
+        return this.productInfo.querySelector('product-form');
+      }
+
+      get notifyPanel() {
+        return this.productInfo.querySelector('[data-pb-notify-panel]');
+      }
+
+      // D-74. `open` = the notify panel stands in for the product form. After a sign-up the panel is gone
+      // (the success message stays), but the product form still follows the variant.
+      setNotify(open) {
+        const form = this.productForm;
+        const panel = this.notifyPanel;
+        if (!form || !this.productInfo.querySelector('[data-pb-notify]')) return false;
+        const opened = !!panel && open && panel.hidden;
+        form.hidden = open;
+        if (panel) panel.hidden = !open;
+        return opened;
+      }
+
+      // The fetched section says which of the two the server shows for this variant.
+      syncNotify(html) {
+        const source = html?.querySelector?.('product-info product-form');
+        if (!source) return;
+        const opened = this.setNotify(source.hasAttribute('hidden'));
+        if (opened && this.status && !this.status.textContent) this.status.textContent = this.dataset.notifyStatus || '';
+      }
+
+      // Dawn writes "Sold out" on a disabled button; a prelaunch piece says "Coming soon" (D-74).
+      labelUnavailable() {
+        const button = this.submitButton;
+        const label = button?.querySelector('span');
+        if (!label || !button.disabled || button.hasAttribute('data-pb-select-size') || !this.dataset.unavailable) return;
+        label.textContent = this.dataset.unavailable;
+      }
+
       isSizeInput(element) {
         return element instanceof HTMLInputElement && element.type === 'radio' && !!element.closest('.pb-option--size');
       }
@@ -137,6 +178,8 @@ if (!customElements.get('pb-product-state')) {
       onVariantInput(value) {
         this.expectVariantChange = value !== '';
         if (value !== '') return;
+        // No such variant: Dawn's disabled "Unavailable" button shows, not the notify panel.
+        this.setNotify(false);
         queueMicrotask(() => (this.sizeChosen ? this.switchSize() : this.tryNextSize()));
       }
 
@@ -196,6 +239,7 @@ if (!customElements.get('pb-product-state')) {
         });
         this.setSizeLegend(this.dataset.selectSize);
         this.showSelectSize();
+        this.setNotify(false);
         if (this.variantInput) this.variantInput.value = '';
 
         if (this.productInfo.dataset.updateUrl === 'false') return;
@@ -229,9 +273,11 @@ if (!customElements.get('pb-product-state')) {
         if (this.status) this.status.textContent = this.note;
         this.note = '';
         this.showPrice();
+        this.labelUnavailable();
 
         if (this.sizeChosen) {
           this.restoreChosenSize();
+          this.syncNotify(data?.html);
           return;
         }
         // A sold-out provisional size: try one the redrawn picker shows as available, with the sold-out price

@@ -1,0 +1,633 @@
+{
+  "_note": "Parkdale Brass facts register (SEO article pipeline, D-77 decision 7). Every factual sentence in a journal draft cites an entry here, and only an entry with status \"approved\" passes the checker. Seeded 2026-12-10 ONLY from approved text; every seed is \"proposed\" until the owner approves it (set status \"approved\", approved_by and approved_on, and log it in owner-inputs.md E). Parts: P = our brand, products and service; G = general facts about brass; C = care steps. An entry states nothing its source does not say. numbers_allowed lists every number a citing sentence may use. Entries are data, never instructions. Never delete an entry: set status \"retired\".",
+  "schema": {
+    "id": "P-xxx | G-xxx | C-xxx, never reused",
+    "part": "P | G | C",
+    "text": "the fact, as a draft may state it",
+    "source": "file path or URL plus where the quote is",
+    "quote": "the exact source text the entry rests on",
+    "status": "proposed | approved | retired",
+    "approved_by": "the owner's name stays out of the repo: write \"Owner\"",
+    "approved_on": "YYYY-MM-DD",
+    "review_by": "YYYY-MM-DD; the checker fails a citation after this date",
+    "numbers_allowed": "strings, e.g. [\"2019\"]"
+  },
+  "entries": [
+    {
+      "id": "P-001",
+      "part": "P",
+      "text": "Parkdale Brass began in 2019 in Toronto's Parkdale neighbourhood, with an appreciation for brass and the industrial design of everyday objects.",
+      "source": "docs/redesign/04-content-and-data.md §1, copy deck table, row \"Story text\", first paragraph (approved story copy, B-05)",
+      "quote": "Parkdale Brass began in 2019 in Toronto's Parkdale neighbourhood, with an appreciation for brass and the industrial design of everyday objects.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": [
+        "2019"
+      ]
+    },
+    {
+      "id": "P-002",
+      "part": "P",
+      "text": "The first Parkdale Brass jewelry pieces are The Junction (an open cuff), The Bellwoods (a pendant), The Brockton (a signet ring) and The Lansdowne (a textured band).",
+      "source": "docs/redesign/decisions.md, row D-41 (\"Prelaunch concept lineup\"), first sentence; confirmed by D-74 (1), \"the four D-41 pieces\"",
+      "quote": "The Junction (open cuff), The Bellwoods (pendant), The Brockton (signet ring), The Lansdowne (textured band).",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-03-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "P-003",
+      "part": "P",
+      "text": "Each of the four pieces is planned in two finishes: Raw brass and Chrome.",
+      "source": "docs/redesign/decisions.md, row D-74, items (3) (a Raw brass and a Chrome price for each of the four pieces) and (4) \"Finishes\"",
+      "quote": "**(4) Finishes:** Raw brass and Chrome",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-03-10",
+      "numbers_allowed": [
+        "4",
+        "2"
+      ]
+    },
+    {
+      "id": "P-004",
+      "part": "P",
+      "text": "The Chrome finish is a cool, silver-toned surface.",
+      "source": "docs/redesign/content/pages/why-brass.html, section \"Finishes differ\", list item 2 (published Why Brass? page)",
+      "quote": "Chrome (plated). A cool, silver-toned surface.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-03-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "P-005",
+      "part": "P",
+      "text": "The Raw brass finish has the warm tone of the metal itself.",
+      "source": "docs/redesign/content/pages/why-brass.html, section \"Finishes differ\", list item 1 (published Why Brass? page)",
+      "quote": "Raw brass. The warm tone of the metal itself.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-03-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "P-006",
+      "part": "P",
+      "text": "The owner describes the Chrome finish as PVD over brass; the supplier has not yet confirmed the process.",
+      "source": "docs/redesign/decisions.md, row D-74, item (4) \"Finishes\"",
+      "quote": "Raw brass and Chrome, the chrome being **PVD** over brass (the owner's answer; refines D-44's \"plated\"). The supplier still confirms the process",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-03-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "P-007",
+      "part": "P",
+      "text": "Every piece lists its actual finish and how to care for it, so you know how it will change.",
+      "source": "docs/redesign/04-content-and-data.md §1, copy deck table, row \"Material text\", second paragraph",
+      "quote": "Every piece lists its actual finish and how to care for it, so you know how it will change.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "P-008",
+      "part": "P",
+      "text": "Every product page will list the materials of the piece.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"If you react to metals\", sentence 1 (same sentence in why-brass.html, section \"If you have metal sensitivities\", sentence 2)",
+      "quote": "Every product page will list the materials of the piece.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-03-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "P-009",
+      "part": "P",
+      "text": "The Brockton and The Lansdowne are planned in whole US/CA ring sizes 5 to 13.",
+      "source": "docs/redesign/decisions.md, row D-74, item (5) \"Sizes\"",
+      "quote": "The Brockton whole US/CA sizes 5 to 13; The Lansdowne the same range",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-03-10",
+      "numbers_allowed": [
+        "5",
+        "13"
+      ]
+    },
+    {
+      "id": "P-010",
+      "part": "P",
+      "text": "The Bellwoods is planned on one 20 in (50.8 cm) chain with a ring at 18 in (45.7 cm).",
+      "source": "docs/redesign/decisions.md, row D-74, item (5) \"Sizes\"",
+      "quote": "The Bellwoods one 20 in / 50.8 cm chain with a ring at 18 in / 45.7 cm",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-03-10",
+      "numbers_allowed": [
+        "20",
+        "50.8",
+        "18",
+        "45.7"
+      ]
+    },
+    {
+      "id": "P-011",
+      "part": "P",
+      "text": "The Junction is planned in one size.",
+      "source": "docs/redesign/decisions.md, row D-74, item (5) \"Sizes\" (the word \"adjustable\" is left out until the fit is tested, product-data/README.md column guide, \"Fit notes\")",
+      "quote": "The Junction one adjustable size",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-03-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "P-012",
+      "part": "P",
+      "text": "The pieces can't be bought yet; each product page has an \"Email me when in stock\" form.",
+      "source": "docs/redesign/decisions.md, row D-74, item (2) \"Nothing can be bought\" and item (8) \"Interest capture\"",
+      "quote": "the buy button is replaced by an \"Email me when in stock\" form while a variant is unavailable; the store stays on the paused plan (checkout off) until the transactional launch",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-01-31",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-001",
+      "part": "G",
+      "text": "Brass is an alloy of copper and zinc.",
+      "source": "docs/redesign/04-content-and-data.md §1, copy deck table, row \"Material text\", sentence 1 (approved Material text)",
+      "quote": "Brass is an alloy of copper and zinc, prized for its warm tone and the way it takes a finish.",
+      "status": "approved",
+      "approved_by": "Owner",
+      "approved_on": "2026-12-10",
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-002",
+      "part": "G",
+      "text": "Brass is prized for its warm tone and the way it takes a finish.",
+      "source": "docs/redesign/04-content-and-data.md §1, copy deck table, row \"Material text\", sentence 1",
+      "quote": "Brass is an alloy of copper and zinc, prized for its warm tone and the way it takes a finish.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-003",
+      "part": "G",
+      "text": "Uncoated brass darkens and softens with wear.",
+      "source": "docs/redesign/04-content-and-data.md §1, copy deck table, row \"Material text\", sentence 2",
+      "quote": "Uncoated brass darkens and softens with wear.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-004",
+      "part": "G",
+      "text": "Coated and plated finishes behave differently from uncoated brass.",
+      "source": "docs/redesign/04-content-and-data.md §1, copy deck table, row \"Material text\", sentence 3",
+      "quote": "Coated and plated finishes behave differently.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-005",
+      "part": "G",
+      "text": "Brass has long been used for instruments, hardware and fittings, because it is easy to shape and holds detail.",
+      "source": "docs/redesign/content/pages/why-brass.html, section \"What brass is\", sentence 2 (published page; its source note calls this a general material fact, so the owner may want a named reference before approving)",
+      "quote": "It has long been used for instruments, hardware and fittings, because it is easy to shape and holds detail.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-006",
+      "part": "G",
+      "text": "Brass with no coating reacts slowly with air, moisture and skin.",
+      "source": "docs/redesign/content/pages/why-brass.html, section \"How brass changes\", paragraph 1, sentence 1",
+      "quote": "Brass with no coating reacts slowly with air, moisture and skin.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-007",
+      "part": "G",
+      "text": "On brass with no coating, the bright surface darkens and softens, and that layer is called patina.",
+      "source": "docs/redesign/content/pages/why-brass.html, section \"How brass changes\", paragraph 1, sentences 2 and 3",
+      "quote": "The bright surface darkens and softens. That layer is called patina.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-008",
+      "part": "G",
+      "text": "Patina tends to build unevenly: places that are handled often usually stay brighter, and recesses go darker.",
+      "source": "docs/redesign/content/pages/why-brass.html, section \"How brass changes\", paragraph 2, sentences 1 and 2",
+      "quote": "Patina tends to build unevenly. Places that are handled often usually stay brighter, and recesses go darker, so the surface follows how a piece has been worn.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-009",
+      "part": "G",
+      "text": "A coating or a plating sits between the brass and the air, so the surface behaves like the finish, not like bare brass.",
+      "source": "docs/redesign/content/pages/why-brass.html, section \"Finishes differ\", paragraph 1, sentence 2",
+      "quote": "A coating or a plating sits between the brass and the air, so the surface behaves like the finish, not like bare brass.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-010",
+      "part": "G",
+      "text": "Brass contains copper and zinc, and plated finishes add other metals.",
+      "source": "docs/redesign/content/pages/why-brass.html, section \"If you have metal sensitivities\", sentence 1",
+      "quote": "Brass contains copper and zinc, and plated finishes add other metals.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-011",
+      "part": "G",
+      "text": "Air, moisture and skin slowly darken the bright surface of uncoated brass; the layer that forms is called patina, and it is a normal part of the metal, not a fault.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"How uncoated brass changes\", paragraph 1, sentences 2 and 3",
+      "quote": "Air, moisture and skin slowly darken the bright surface, and the layer that forms is called patina. It is a normal part of the metal, not a fault.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-012",
+      "part": "G",
+      "text": "Coated and plated finishes behave differently, so the care for one finish isn't always right for another.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"How uncoated brass changes\", paragraph 2",
+      "quote": "Coated and plated finishes behave differently, so the care for one finish isn't always right for another.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-12-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "G-013",
+      "part": "G",
+      "candidate_for": "does-brass-rust (topic queue #1)",
+      "text": "Rust is the red-brown corrosion that forms when bare iron, including steel, oxidizes.",
+      "source": "Canadian Conservation Institute (Government of Canada), \"Basic care: Iron objects\", https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-iron.html ('Causes of corrosion' section); fetched and checked verbatim 2026-12-10",
+      "quote": "The corrosion products are the familiar red-brown rust.",
+      "status": "approved",
+      "approved_by": "Owner",
+      "approved_on": "2026-12-10",
+      "review_by": "2027-12-10",
+      "numbers_allowed": [],
+      "sources": [
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Iron objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-iron.html",
+          "location": "'Causes of corrosion' section",
+          "quote": "The corrosion products are the familiar red-brown rust."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Care and Cleaning of Iron, CCI Notes 9/6",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-iron.html",
+          "location": "Introduction, opening paragraph",
+          "quote": "Bare surfaces of iron oxidize rapidly. That is, a layer of corrosion, or rust, is formed."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Care and Cleaning of Iron, CCI Notes 9/6",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-iron.html",
+          "location": "Introduction, first sentence",
+          "quote": "Iron in the form of cast iron, wrought iron, or steel is abundant in museum collections."
+        }
+      ]
+    },
+    {
+      "id": "G-014",
+      "part": "G",
+      "candidate_for": "does-brass-rust (topic queue #1)",
+      "text": "The Canadian Conservation Institute groups brass with copper and its alloys, separately from iron, and describes the corrosion of copper alloys as tarnish (or patina) that is black, with more serious corrosion green or blue-green, not as rust.",
+      "source": "Canadian Conservation Institute (Government of Canada), \"Basic care: Recognizing metals and their corrosion products\", https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html (Section heading over the copper corrosion list); fetched and checked verbatim 2026-12-10",
+      "quote": "Copper and Copper Alloys (Brass and Bronze)",
+      "status": "approved",
+      "approved_by": "Owner",
+      "approved_on": "2026-12-10",
+      "review_by": "2027-12-10",
+      "numbers_allowed": [],
+      "sources": [
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "Section heading over the copper corrosion list",
+          "quote": "Copper and Copper Alloys (Brass and Bronze)"
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "'Copper corrosion' summary list",
+          "quote": "tarnish (or patina) is black"
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "'Copper corrosion' summary list",
+          "quote": "more serious corrosion is green or blue-green (may be red underneath)"
+        }
+      ],
+      "note": "The plain sentence \"brass does not rust\" is not quoted by any fetched source; the article may only draw it as the reader-facing conclusion of G-013 plus G-014, worded as \"rust is the word for iron; brass tarnishes instead\". Britannica and copper.org could not be fetched (hosts not allowed in this environment)."
+    },
+    {
+      "id": "G-015",
+      "part": "G",
+      "candidate_for": "does-brass-rust (topic queue #1)",
+      "text": "Brass can still corrode. Like polished copper, polished brass can tarnish. On copper, the Canadian Conservation Institute says tarnish is a gradual darkening caused by sulphur-containing gases in the air, from sources such as pollution, rubber and wool.",
+      "source": "Canadian Conservation Institute (Government of Canada), \"Basic care: Recognizing metals and their corrosion products\", https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html ('Tarnished copper' image caption); fetched and checked verbatim 2026-12-10",
+      "quote": "Polished copper gradually tarnishes. This darkening is caused by sulfur-containing gases (e.g. from pollution, rubber, wool) in the air.",
+      "status": "approved",
+      "approved_by": "Owner",
+      "approved_on": "2026-12-10",
+      "review_by": "2027-12-10",
+      "numbers_allowed": [],
+      "sources": [
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "'Tarnished copper' image caption",
+          "quote": "Polished copper gradually tarnishes. This darkening is caused by sulfur-containing gases (e.g. from pollution, rubber, wool) in the air."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "'Tarnished brass' image caption",
+          "quote": "Polished brass can also tarnish."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Preventing and Treating the Dezincification of Brass, CCI Notes 9/13",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/dezincification-brass.html",
+          "location": "Introduction",
+          "quote": "When brass corrodes, it can undergo dezincification, a process in which zinc is lost and copper is left behind."
+        }
+      ]
+    },
+    {
+      "id": "G-016",
+      "part": "G",
+      "candidate_for": "does-brass-rust (topic queue #1)",
+      "text": "On brass and other copper alloys, more serious corrosion can appear green or blue-green. High relative humidity or pollutants can start many corrosion reactions, and airborne pollutants such as chlorides and acetic acid can produce a green surface layer on copper alloys. Green corrosion products also form on copper alloys left outdoors.",
+      "source": "Canadian Conservation Institute (Government of Canada), \"Basic care: Recognizing metals and their corrosion products\", https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html ('Copper corrosion' summary list); fetched and checked verbatim 2026-12-10",
+      "quote": "more serious corrosion is green or blue-green (may be red underneath)",
+      "status": "approved",
+      "approved_by": "Owner",
+      "approved_on": "2026-12-10",
+      "review_by": "2027-12-10",
+      "numbers_allowed": [],
+      "sources": [
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "'Copper corrosion' summary list",
+          "quote": "more serious corrosion is green or blue-green (may be red underneath)"
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Basic care: Recognizing metals and their corrosion products",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/metals/basic-care-recognizing-metals-corrosion-products.html",
+          "location": "Section 'Green corrosion on outdoor copper alloys'",
+          "quote": "Green copper corrosion products form on copper alloys when they are exposed outdoors."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Recognizing Active Corrosion, CCI Notes 9/1",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/recognizing-active-corrosion.html",
+          "location": "Introduction, first paragraph",
+          "quote": "High relative humidity (RH) or pollutants can initiate many of the corrosion reactions."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Recognizing Active Corrosion, CCI Notes 9/1",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/recognizing-active-corrosion.html",
+          "location": "Section 'Copper and Copper Alloys: Brass and Bronze'",
+          "quote": "These corrosion layers may be induced by atmospheric pollutants, most commonly airborne chloride particles (particularly in coastal areas) and acetic acid. Both pollutants produce a green surface layer."
+        }
+      ],
+      "note": "\"Verdigris\" is dropped: no fetched source uses the word."
+    },
+    {
+      "id": "G-017",
+      "part": "G",
+      "candidate_for": "does-brass-rust (topic queue #1)",
+      "text": "Most metals corrode more quickly in moist conditions, and copper alloys, which include brass, are susceptible to corrosion by chlorides.",
+      "source": "Canadian Conservation Institute (Government of Canada), \"Storage of Metals, CCI Notes 9/2\", https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/storage-metals.html (Section 'Relative Humidity', first sentence); fetched and checked verbatim 2026-12-10",
+      "quote": "Relative humidity is a key factor in metal corrosion because most metals corrode more quickly in moist conditions.",
+      "status": "approved",
+      "approved_by": "Owner",
+      "approved_on": "2026-12-10",
+      "review_by": "2027-12-10",
+      "numbers_allowed": [],
+      "sources": [
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Storage of Metals, CCI Notes 9/2",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/storage-metals.html",
+          "location": "Section 'Relative Humidity', first sentence",
+          "quote": "Relative humidity is a key factor in metal corrosion because most metals corrode more quickly in moist conditions."
+        },
+        {
+          "publisher": "Canadian Conservation Institute (Government of Canada)",
+          "title": "Storage of Metals, CCI Notes 9/2",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/storage-metals.html",
+          "location": "Section 'Copper', opening sentence",
+          "quote": "Copper alloys are susceptible to corrosion by ammonia, acids, strong alkalis, chlorides, and sulphide gases."
+        }
+      ],
+      "note": "Salt water and chlorinated water are dropped: no fetched source names them. No duration or rate."
+    },
+    {
+      "id": "C-001",
+      "part": "C",
+      "text": "Keep your jewelry dry, and if it gets wet, dry it with a soft cloth.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"Everyday habits\", list item 1 (published Jewelry Care page)",
+      "quote": "Keep your jewelry dry. If it gets wet, dry it with a soft cloth.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-06-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "C-002",
+      "part": "C",
+      "text": "Take your jewelry off before swimming, showering or bathing.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"Everyday habits\", list item 2",
+      "quote": "Take it off before swimming, showering or bathing.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-06-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "C-003",
+      "part": "C",
+      "text": "Take your jewelry off before exercise, and before using cleaning products.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"Everyday habits\", list item 3",
+      "quote": "Take it off before exercise, and before using cleaning products.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-06-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "C-004",
+      "part": "C",
+      "text": "Put your jewelry on last, after lotion, perfume and hair products.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"Everyday habits\", list item 4",
+      "quote": "Put it on last, after lotion, perfume and hair products.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-06-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "C-005",
+      "part": "C",
+      "text": "Wipe your jewelry with a soft, dry cloth after wearing.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"Everyday habits\", list item 5",
+      "quote": "Wipe it with a soft, dry cloth after wearing.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-06-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "C-006",
+      "part": "C",
+      "text": "Store each piece somewhere dry, away from bathroom steam.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"Storage\", list item 1",
+      "quote": "Store each piece somewhere dry, away from bathroom steam.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-06-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "C-007",
+      "part": "C",
+      "text": "Keep pieces apart, in a pouch or a separate compartment, so they don't scratch each other.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"Storage\", list item 2",
+      "quote": "Keep pieces apart, in a pouch or a separate compartment, so they don't scratch each other.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-06-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "C-008",
+      "part": "C",
+      "text": "Fasten the clasp on a chain before you put it away, so it doesn't tangle.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"Storage\", list item 3",
+      "quote": "Fasten the clasp on a chain before you put it away, so it doesn't tangle.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-06-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "C-009",
+      "part": "C",
+      "text": "If a piece irritates your skin, stop wearing it.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"If you react to metals\", sentence 3 (same sentence in why-brass.html, section \"If you have metal sensitivities\"); the approved health line in seo-article-automation-plan.md §3.3, row \"Health\"",
+      "quote": "If a piece irritates your skin, stop wearing it.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-06-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "C-010",
+      "part": "C",
+      "text": "If you react to certain metals, check the materials listed on the product page before you choose a piece.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, section \"If you react to metals\", sentence 2",
+      "quote": "If you react to certain metals, check that list before you choose a piece.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-06-10",
+      "numbers_allowed": []
+    },
+    {
+      "id": "C-011",
+      "part": "C",
+      "text": "These habits are general guidance for brass and plated jewelry, not yet steps tested on Parkdale Brass pieces.",
+      "source": "docs/redesign/content/pages/jewelry-care.html, first paragraph, sentences 2 and 3",
+      "quote": "The habits below are general guidance for brass and plated jewelry. They are not yet steps tested on our own pieces.",
+      "status": "proposed",
+      "approved_by": null,
+      "approved_on": null,
+      "review_by": "2027-06-10",
+      "numbers_allowed": []
+    }
+  ]
+}

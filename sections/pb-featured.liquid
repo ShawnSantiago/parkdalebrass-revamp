@@ -1,7 +1,8 @@
 {%- comment -%}
   PB · Featured (03 §4.3, 02 §2.2, §4.3). One section for both homepage states, so launch is one setting (D-06):
-  - concepts: editorial concept cards from blocks. A "Concept" badge, no price element, no product link,
-    no Product JSON-LD and no add to cart (D-05). A block link is optional and never a product URL.
+  - concepts: editorial concept cards from blocks. A "Concept" badge, no price element, no Product JSON-LD and
+    no add to cart. A block link is optional; since D-74 it may be the piece's product page (the whole card is
+    the link), which shows the price and the "Email me when in stock" form, never a buy button.
   - collection: real products from a collection as 02 §2.2 product cards, then "View all jewelry".
     Renders nothing at all when the collection is unset or has no published products.
     Each card is one link: the 4:5 image (second image on hover), the name and gold price on one row, then the
@@ -75,12 +76,7 @@
             {%- assign pb_b = block.settings -%}
             {%- if pb_b.name == blank and pb_b.image == blank -%}{%- continue -%}{%- endif -%}
             {%- liquid
-              assign pb_link = ''
-              if pb_b.link != blank
-                unless pb_b.link contains '/products/'
-                  assign pb_link = pb_b.link
-                endunless
-              endif
+              assign pb_link = pb_b.link
             -%}
             <li class="pb-featured__item" {{ block.shopify_attributes }}>
               <article
@@ -101,6 +97,9 @@
                         loading: 'lazy',
                         alt: pb_b.image.alt
                     }}
+                    {%- if pb_b.image_label != blank -%}
+                      <span class="pb-image-label" aria-hidden="true">{{ pb_b.image_label | escape }}</span>
+                    {%- endif -%}
                   {%- else -%}
                     <span class="pb-placeholder pb-concept__placeholder" aria-hidden="true">
                       {{- 'image' | placeholder_svg_tag: 'placeholder-svg' -}}
@@ -350,6 +349,12 @@
           "type": "image_picker",
           "id": "image",
           "label": "t:pb.home.settings.image.label"
+        },
+        {
+          "type": "text",
+          "id": "image_label",
+          "label": "t:pb.home.settings.image_label.label",
+          "info": "t:pb.home.settings.image_label.info"
         },
         {
           "type": "text",

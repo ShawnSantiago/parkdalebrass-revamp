@@ -1,0 +1,7 @@
+{
+  "_note": "Test fixture for tests/seo/test_publish_guard.py. Not real store data.",
+  "articles": [
+    {"id": "gid://shopify/Article/111", "handle": "does-brass-tarnish", "blog": "news"},
+    {"id": "gid://shopify/Article/222", "handle": "is-brass-jewelry-waterproof", "blog": "news"}
+  ]
+}

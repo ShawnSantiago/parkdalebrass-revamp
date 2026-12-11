@@ -10,10 +10,13 @@
   - section_id: {String} The main-product section ID (required)
   - pb_archive: {Boolean} The Archive layout is on. Without it the snippet renders nothing (required)
 
+  D-74: a product with nothing to buy (every variant unavailable) gets no bar at all, so "Add to bag" is never
+  in its page. For a product with some stock, the bar hides while an unavailable variant is selected.
+
   Usage:
   {% render 'pb-sticky-atc', product: product, section_id: section.id, pb_archive: pb_archive %}
 {%- endcomment -%}
-{%- if pb_archive -%}
+{%- if pb_archive and product.available -%}
 {%- liquid
   assign pb_variant = product.selected_or_first_available_variant
   assign pb_options = ''

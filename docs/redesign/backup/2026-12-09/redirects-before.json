@@ -1,0 +1,133 @@
+{
+ "readAtUtc": "2026-12-09T16:40:00Z",
+ "source": "Shopify Admin GraphQL urlRedirects (query only), fresh read 2026-12-09; 21 rows, every id, path and target identical to backup/launch-2026-11-30/redirects.csv",
+ "count": 21,
+ "redirects": [
+  {
+   "id": "gid://shopify/UrlRedirect/163826073662",
+   "path": "/collections/shop/products/the-brockton",
+   "target": "/collections/shop/products/brockton-mk2",
+   "group": "brockton (D-72, delete in Step 7.2)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/163826106430",
+   "path": "/products/brockton",
+   "target": "/products/brockton-mk2",
+   "group": "brockton (D-72, delete in Step 7.2)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/164128325694",
+   "path": "/products/the-brockton",
+   "target": "/products/brockton-mk2",
+   "group": "brockton (D-72, delete in Step 7.2)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/251188641854",
+   "path": "/products/copy-of-the-brockton-mk2-special-edition",
+   "target": "/products/brockton-mk2-special-edition",
+   "group": "brockton (D-72, delete in Step 7.2)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/254614110270",
+   "path": "/collections/coming-soon/products/dark-fire-cigar-spills",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/254614143038",
+   "path": "/products/dark-fire-cigar-spills",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/261592252478",
+   "path": "/pages/stocklist",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/262445432894",
+   "path": "/en-us/pages/stocklist",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/441243042114",
+   "path": "/products/aerospaced-by-higher-standards-4-piece-grinder-2-5",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/441243074882",
+   "path": "/collections/grinders/products/santa-cruz-shredder-2-piece-grinder-2",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/441243107650",
+   "path": "/products/santa-cruz-shredder-2-piece-grinder-2",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/441243140418",
+   "path": "/pages/follow-us-on-instagram-parkdale_brass",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/441243205954",
+   "path": "/pages/contests",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/441243238722",
+   "path": "/pages/the-brockton-in-action",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/441243271490",
+   "path": "/pages/smokes-from-the-bottom",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/441243337026",
+   "path": "/pages/store-locator",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/441243369794",
+   "path": "/pages/sca-affiliate-empty-page",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/441243402562",
+   "path": "/pages/parkdale",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/441243435330",
+   "path": "/pages/sitemap",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/441243468098",
+   "path": "/pages/protective-magnetic-lid",
+   "target": "/",
+   "group": "legacy-to-home (OD-3, delete in Step 7.1)"
+  },
+  {
+   "id": "gid://shopify/UrlRedirect/491969675586",
+   "path": "/blogs/news/blog-post",
+   "target": "/blogs/news/fathers-day-24",
+   "group": "legacy blog-post (OD-3, delete in Step 7.1)"
+  }
+ ]
+}

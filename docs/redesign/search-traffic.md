@@ -3,7 +3,7 @@
 For the owner. This report covers what the traffic data shows and what the plan does with every public URL, and records the decisions you made on 2026-11-28 (§6, D-69). The only store change from this plan so far is the 24 articles hidden on 2026-11-28 (OD-7, OD-8); everything else happens at launch. The files:
 
 - [`url-inventory.csv`](url-inventory.csv): all 279 URLs (the 167 originals plus 112 added from the traffic data), each with its 16-month and 3-month Search Console numbers, Shopify sessions and orders, final action and destination. Every row now has an approver: the rows your 2026-11-28 answers decided read "Owner (in chat, D-69)".
-- [`changes/E-08-unpublish.csv`](changes/E-08-unpublish.csv): 103 items to archive, unpublish or hide at launch steps 6.1 and 6.2 (12 products, 14 collections, 77 articles), then 17 legacy redirects to delete at step 6 (`type` = `redirect`, action `delete-redirect`). Nothing in it is deleted except those 17 redirects.
+- [`changes/E-08-unpublish.csv`](changes/E-08-unpublish.csv): 103 items to archive, unpublish or hide at launch steps 6.1 and 6.2 (12 products, 14 collections, 77 articles), then 17 legacy redirects to delete at step 6 (`type` = `redirect`, action `delete-redirect`). Nothing in it is deleted except those 17 redirects. **Added 2026-11-29 (D-72), for the coming-soon launch:** one more article (`the-bright-history-of-brass`, hidden until rewritten), the page `ccpa-opt-out` (unpublished) and 4 more `delete-redirect` rows (the existing Brockton redirects, re-created later by the D-39 rows), so the file now has 78 article rows, 1 page row and 21 redirect rows. The steps are in [`coming-soon-runbook.md`](coming-soon-runbook.md).
 - [`changes/E-09-redirects.csv`](changes/E-09-redirects.csv): 45 redirects in Shopify's import format, imported at launch step 6.3, after E-08 ([`phase-5-brief.md`](phase-5-brief.md) step 6). Some rows wait on a condition first (§6, "When each E-09 row can go live").
 
 ## 1. What the data covers
@@ -130,7 +130,7 @@ The record of the 24 articles hidden now (backups, IDs, verification and rollbac
 | Articles hidden at launch step 6.2 | 77 | 72 (OD-9) + 4 (OD-8) + the-parkdale-brass-story (OD-13); E-08 |
 | Legacy articles published after launch | 0 of 101 | |
 | Jewelry articles merged and hidden at step 7 | 15 | 10 at the E-07 rewrite, 5 after the cleaning-guide rewrite |
-| Articles kept after launch | 16 | 15 jewelry canonicals plus the-bright-history-of-brass (still untagged until its B-05 rewrite, G-18) |
+| Articles kept after launch | 16 | 15 jewelry canonicals plus the-bright-history-of-brass (still untagged until its B-05 rewrite, G-18). 2026-11-29 (D-72): the-bright-history-of-brass is hidden at the coming-soon launch until that rewrite, so 15 of the 16 stay published |
 | Pipe products archived | 3 | D-39; E-08 |
 | Products taken off every channel | 9 | 7 merch (OD-2) + 2 pipe accessories (OD-5); E-08 |
 | Collections unpublished | 14 | 13 legacy + apparel; E-08 |
