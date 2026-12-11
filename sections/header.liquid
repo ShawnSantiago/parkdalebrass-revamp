@@ -487,6 +487,16 @@
     "@context": "http://schema.org",
     "@type": "Organization",
     "name": {{ shop.name | json }},
+    {%- comment -%} PB: strengthen the existing brand entity; verified Our Story and public support contact (SEO baseline 2026-12-11). {%- endcomment -%}
+    "@id": {{ shop.url | append: '/#organization' | json }},
+    "description": {{ 'pb.seo.organization_description' | t | json }},
+    "foundingDate": "2019",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "email": "info@parkdalebrass.com"
+    },
+    {%- comment -%} /PB {%- endcomment -%}
     {% if settings.logo %}
       "logo": {{ settings.logo | image_url: width: 500 | prepend: "https:" | json }},
     {% endif %}
@@ -504,6 +514,9 @@
       "@context": "http://schema.org",
       "@type": "WebSite",
       "name": {{ shop.name | json }},
+      {%- comment -%} PB: link WebSite to the existing Organization entity (SEO baseline 2026-12-11). {%- endcomment -%}
+      "publisher": { "@id": {{ shop.url | append: '/#organization' | json }} },
+      {%- comment -%} /PB {%- endcomment -%}
       "potentialAction": {
         "@type": "SearchAction",
         "target": {{ potential_action_target | json }},
